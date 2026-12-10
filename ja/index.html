@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>私の DNS は何ですか？ DNS サーバー、リーク テスト、 DoH 速度をチェック</title>
+  <meta name="description" content="現在使用している DNS サーバーを確認します。ブラウザ DNS リゾルバー チェック、 DNS と WebRTC リーク テスト、ライブ DoH 速度ベンチマーク、A/MX/TXT ルックアップ、OS 設定コマンドを提供します。">
+  <meta name="theme-color" content="#f9fafb">
+  <link rel="canonical" href="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="en" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismydns.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismydns.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismydns.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismydns.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismydns.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismydns.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismydns.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismydns.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismydns.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismydns.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismydns.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismydns.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismydns.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismydns.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismydns.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismydns.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismydns.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismydns.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismydns.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismydns.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismydns.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismydns.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismydns.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismydns.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismydns.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismydns.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismydns.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismydns.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismydns.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismydns.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismydns.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismydns.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismydns.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismydns.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismydns.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismydns.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismydns.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismydns.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismydns.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismydns.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismydns.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismydns.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismydns.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismydns.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismydns.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismydns.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismydns.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismydns.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismydns.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismydns.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismydns.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismydns.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismydns.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismydns.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismydns.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismydns.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismydns.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismydns.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismydns.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismydns.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismydns.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismydns.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismydns.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismydns.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="私の DNS は何ですか？ DNS サーバー、リーク テスト、 DoH 速度をチェック">
+  <meta property="og:description" content="現在使用している DNS サーバーを確認します。ブラウザ DNS リゾルバー チェック、 DNS と WebRTC リーク テスト、ライブ DoH 速度ベンチマーク、A/MX/TXT ルックアップ、OS 設定コマンドを提供します。">
+  <meta property="og:url" content="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <meta property="og:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="私の DNS は何ですか？ DNS サーバー、リーク テスト、 DoH 速度をチェック">
+  <meta name="twitter:description" content="現在使用している DNS サーバーを確認します。ブラウザ DNS リゾルバー チェック、 DNS と WebRTC リーク テスト、ライブ DoH 速度ベンチマーク、A/MX/TXT ルックアップ、OS 設定コマンドを提供します。">
+  <meta name="twitter:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233730a3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='19' fill='none' stroke='%232dd4bf' stroke-width='3.5'/%3E%3Cpath d='M14 25h36M14 39h36' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='49' cy='15' r='5.5' fill='%232dd4bf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismydns.maharashtraboardsolutions.net/#website", "name": "WhatIsMyDNS", "url": "https://whatismydns.maharashtraboardsolutions.net/", "inLanguage": "ja"}, {"@type": "ImageObject", "@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/ja/#webpage", "url": "https://whatismydns.maharashtraboardsolutions.net/ja/", "name": "私の DNS は何ですか？ DNS サーバー、リーク テスト、 DoH 速度をチェック", "inLanguage": "ja", "isPartOf": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "現在使用している DNS サーバーを確認します。ブラウザ DNS リゾルバー チェック、 DNS と WebRTC リーク テスト、ライブ DoH 速度ベンチマーク、A/MX/TXT ルックアップ、OS 設定コマンドを提供します。"}, {"@type": "BreadcrumbList", "@id": "https://whatismydns.maharashtraboardsolutions.net/ja/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://whatismydns.maharashtraboardsolutions.net/ja/"}]}, {"@type": "WebApplication", "@id": "https://whatismydns.maharashtraboardsolutions.net/ja/#app", "name": "私の DNS は何ですか？ 即時 DNS サーバー、リーク & 速度チェック", "url": "https://whatismydns.maharashtraboardsolutions.net/ja/", "inLanguage": "ja", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "現在使用している DNS サーバーを確認します。ブラウザ DNS リゾルバー チェック、 DNS と WebRTC リーク テスト、ライブ DoH 速度ベンチマーク、A/MX/TXT ルックアップ、OS 設定コマンドを提供します。"}, {"@type": "HowTo", "@id": "https://whatismydns.maharashtraboardsolutions.net/ja/#howto", "name": "DNS サーバーを確認しリークを修正する 3 つのステップ", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "ページ上部の My DNS & Leak Check タイルを検査し、アクティブなリゾルバー IP、上流プロバイダ、 EDNS Client Subnet のステータスを確認します。"}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "VPN を使用している場合は Re-Run Extended 3x Leak Check をクリックし、3 つのプローブと WebRTC ICE 候補が予期する暗号化トンネルと一致することを確認します。"}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "DNS Speed Test に切り替えて地域で最速の DoH サーバーを見つけ、Check & Change DNS から正確な設定とフラッシュ コマンドをコピーします。"}]}, {"@type": "FAQPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/ja/#faq", "mainEntity": [{"@type": "Question", "name": "現在の DNS サーバーは何ですか？また、 DNS がリークまたはハイジャックされているか確認する方法は？", "acceptedAnswer": {"@type": "Answer", "text": "ページ読み込み直後に WhatIsMyDNS の上部にある「Active DNS Resolver IP」と「 DNS Provider」のタイルを確認してください。 VPN や Cloudflare 1.1.1.1 や Quad9 9.9.9.9 などのカスタム プロバイダを有効にしている場合は、「Re-Run Extended 3x Leak Check」をクリックしてください。 ISP 名や予期しない混在プロバイダが表示された場合は、 DNS リークまたはルーターのオーバーライドを示しています。"}}, {"@type": "Question", "name": "1.1.1.1 (Cloudflare) と 8.8.8.8 (Google) のどちらが速く、プライバシーに安全ですか？", "acceptedAnswer": {"@type": "Answer", "text": "Cloudflare 1.1.1.1 と Google 8.8.8.8 はどちらも、高い稼働率と DNSSEC 検証を備えた安全な anycast ルーティングのパブリック DNS リゾルバーです。 Cloudflare 1.1.1.1 は EDNS Client Subnet データを削除し、プライバシー強化のため 24 時間ログ削除を約束しています。一方、Google 8.8.8.8 は CDN のロケーションとグローバルな一貫性を重視しています。Live DNS Speed Test を実行して、お客様の場所からどちらが低遅延かを測定してください。"}}, {"@type": "Question", "name": "Windows 11 (cmd)、Mac、 Linux 、 Android 、 iPhone で DNS 設定を確認する方法は？", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11 のコマンドプロンプトで ipconfig /all | findstr /i \"DNS Servers\" を実行します。 macOS のターミナルで scutil --dns を実行します。 Linux では resolvectl status を実行します。 Android では [設定] > [ネットワークとインターネット] > [プライベート DNS] を確認し、 iPhone では [設定] > [Wi-Fi] > (i) > [DNS を構成] をタップするか、モバイルブラウザで WhatIsMyDNS を開いて現在のリゾルバーを即座に検出してください。"}}, {"@type": "Question", "name": "VPN をオンにしてもブラウザが ISP の DNS を表示する理由は？", "acceptedAnswer": {"@type": "Answer", "text": "アクティブな VPN で ISP の DNS リゾルバーが表示される場合、 DNS クエリは暗号化された VPN トンネルをバイパスしています。原因は、Windows スマートマルチホーム名解決、ルーティングされていない IPv6 トラフィック、ルーターがプッシュする DHCP DNS 、またはブラウザのセキュア DNS オーバーライドです。 VPN アプリ内で DNS リーク保護を有効にし、 VPN がサポートしていない場合は IPv6 を無効にし、3 回のリークチェックを再実行してください。"}}, {"@type": "Question", "name": "DNS サーバーを変更するとインターネット速度が向上したり、ゲームのピングが下がったりしますか？", "acceptedAnswer": {"@type": "Answer", "text": "1.1.1.1 や 8.8.8.8 などのより高速な DNS サーバーに変更すると、接続が開く前の名前解決遅延が減少し、Web サイトの初期ルックアップとページの開始時間が短縮されます。ゲームクライアントがすでにマッチサーバー IP に接続している場合、生のダウンロード Mbps 帯域幅を増やしたり、安定状態のゲーム内 ping を下げたりすることはありません。"}}, {"@type": "Question", "name": "DNS-over-HTTPS (DoH) と Android Private DNS (DoT) はどのようにクエリを保護しますか？", "acceptedAnswer": {"@type": "Answer", "text": "従来の UDP ポート 53 DNS は、ローカル Wi-Fi 運用者や ISP が読み取ったり改ざんしたりできる平文でドメイン名を送信します。 DNS-over-HTTPS (DoH, ポート 443) と Android Private DNS で使用される DNS-over-TLS (DoT, ポート 853) は、デバイスとリゾルバー間のクエリを暗号化し、盗聴や経路上の DNS 改ざんを防ぎます。"}}, {"@type": "Question", "name": "A、 MX 、 CNAME 、 TXT レコード変更後の DNS プロパゲーションにはどのくらい時間がかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "DNS の変更は、古いレコードの Time To Live (TTL) 値に従って世界中に伝播します。一般的には 5 分 (300s) から 24 時間 (86400s) ですが、最新のパブリックリゾルバのほとんどは 15 分から 60 分以内に更新されます。Propagation タブを使用して、6 つの独立したグローバル DoH リゾルバ間のライブコンセンサスを確認してください。"}}, {"@type": "Question", "name": "ウェブサイトが読み込まれない場合、 DNS キャッシュをフラッシュしてリセットするにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11/10 ではコマンドプロンプトを開き ipconfig /flushdns を実行します。 macOS では sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder を実行します。 systemd-resolved を使用する Linux では sudo resolvectl flush-caches を実行します。 Chrome または Edge では chrome://net-internals/#dns を開き Clear host cache をクリックし、スマートフォンでは機内モードを 5 秒間オンに切り替えてください。"}}]}]}</script>
+</head>
+<body data-default-mode="mydns">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/ja/" class="brand" aria-label="WhatIsMyDNS Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><ellipse cx="16" cy="16" rx="5.5" ry="12" stroke="#0f766e" stroke-width="1.9"/><path d="M5 12h22M5 20h22" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="8" r="3" fill="#0f766e"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyDNS</strong>
+          <small>即時 DNS リゾルバー、リーク テスト、 DoH 速度チェック</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/ja/" aria-current="page">ホーム</a>
+        <a href="/tools/">DNS ツール</a>
+        <a href="#guide">ガイド</a>
+        <a href="/contact/">お問い合わせ</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja" selected>日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/ja/">ホーム</a>
+      <a href="/tools/">DNS ツール</a>
+      <a href="#guide">ガイド</a>
+      <a href="/contact/">お問い合わせ</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">私の DNS は何ですか？ 即時 DNS サーバー、リーク &amp; 速度チェック</h1>
+      <p class="hero-subtitle">アクティブな再帰 DNS リゾルバー IP、 ISP と 1.1.1.1 / 8.8.8.8 プロバイダー、 EDNS プライバシー、 WebRTC リーク、ライブ DoH レイテンシを数秒で自動検出します。</p>
+      <div class="hero-pills" aria-label="Dedicated DNS diagnostic tools">
+        <a href="/dns-leak-test/" class="hero-pill">My DNS &amp; リークチェック</a>
+        <a href="/dns-speed-test/" class="hero-pill">DNS スピードテスト</a>
+        <a href="/dns-lookup/" class="hero-pill">DNS ルックアップ</a>
+        <a href="/dns-propagation-checker/" class="hero-pill">プロパゲーション</a>
+        <a href="/reverse-dns-lookup/" class="hero-pill">逆引き PTR</a>
+        <a href="/how-to-check-and-change-dns/" class="hero-pill">DNS の確認と変更</a>
+      </div>
+    </div>
+
+    <section id="dnsConsole" class="console-card" data-default-mode="mydns" aria-label="Interactive DNS Resolver, Leak Test, Speed Benchmark and Lookup Console">
+      <div class="mode-tabs" role="tablist" aria-label="DNS diagnostic modes">
+        <button type="button" class="mode-tab active" data-mode="mydns" role="tab" aria-selected="true">My DNS &amp; リークチェック</button>
+        <button type="button" class="mode-tab" data-mode="speed" role="tab" aria-selected="false">DNS スピードテスト</button>
+        <button type="button" class="mode-tab" data-mode="lookup" role="tab" aria-selected="false">DNS ルックアップ</button>
+        <button type="button" class="mode-tab" data-mode="propagation" role="tab" aria-selected="false">プロパゲーション</button>
+        <button type="button" class="mode-tab" data-mode="reverse" role="tab" aria-selected="false">逆引き PTR</button>
+        <button type="button" class="mode-tab" data-mode="osguide" role="tab" aria-selected="false">DNS の確認と変更</button>
+      </div>
+
+      <div data-panel="mydns">
+        <div class="panel-head-row">
+          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">アクティブな DNS リゾルバー IP</span>
+            <span id="resolverIpVal" class="metric-value">Detecting...</span>
+            <span id="resolverGeoSub" class="metric-sub">Querying recursive resolver</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">DNS プロバイダ / ISP</span>
+            <span id="resolverOrgVal" class="metric-value">Detecting...</span>
+            <span class="metric-sub">Detected upstream DNS</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">お客様のパブリック IP</span>
+            <span id="clientIpVal" class="metric-value">Detecting...</span>
+            <span id="clientLocSub" class="metric-sub">Browser egress IP</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">EDNS Client Subnet</span>
+            <span id="ednsSubnetVal" class="metric-value">Checking...</span>
+            <span id="ednsGeoSub" class="metric-sub">ECS forwarding status</span>
+          </div>
+        </div>
+
+        <div id="leakVerdictBanner" class="verdict-banner" role="status">Querying live recursive DNS resolver and public egress IP...</div>
+
+        <div class="webrtc-box">
+          <div><strong>WebRTC ICE Leak Check:</strong> <span id="webrtcStatusVal" class="status-badge">Ready (Click 3x Check)</span></div>
+          <span id="webrtcIpsVal" class="webrtc-ips">Click 'Re-Run Extended 3x Leak Check' to inspect WebRTC ICE IPv4/IPv6 candidates.</span>
+        </div>
+
+        <div class="action-row">
+          <button id="recheckDnsBtn" type="button" class="btn btn-primary">DNS を再チェック</button>
+          <button id="extendedLeakBtn" type="button" class="btn btn-accent">拡張 3 回リークチェックを再実行</button>
+          <button id="copyDiagJsonBtn" type="button" class="btn btn-secondary">診断 JSON をコピー</button>
+        </div>
+
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Probe</th>
+                <th>Resolver IP</th>
+                <th>Provider</th>
+                <th>Geo / Org</th>
+                <th>EDNS Subnet</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="resolverProbeBody">
+              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="speed" hidden>
+        <div class="panel-head-row">
+          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
+        </div>
+        <div class="summary-strip">
+          <button id="runSpeedTestBtn" type="button" class="btn btn-primary">ライブ DNS 速度テストを実行</button>
+          <span id="speedStatusText" style="font-size:0.86rem;color:var(--text-muted);">Measure real HTTPS latency across Cloudflare, Google, Quad9, AdGuard, and Control D from your browser.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>IP</th>
+                <th>Min</th>
+                <th>Avg</th>
+                <th>Latency Bar</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="speedResultsBody">
+              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="lookup" hidden>
+        <div class="panel-head-row">
+          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+        </div>
+        <div class="input-row">
+          <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
+          <button id="runLookupBtn" type="button" class="btn btn-primary">レコードを検索</button>
+          <button id="copyLookupJsonBtn" type="button" class="btn btn-secondary">JSON をコピー</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Samples:</span>
+          <button type="button" class="sample-chip" data-domain="example.com">example.com</button>
+          <button type="button" class="sample-chip" data-domain="cloudflare.com">cloudflare.com</button>
+          <button type="button" class="sample-chip" data-domain="google.com">google.com</button>
+          <button type="button" class="sample-chip" data-domain="github.com">github.com</button>
+        </div>
+        <div class="record-pills">
+          <span class="chip-label">Record Type:</span>
+          <button type="button" class="record-pill active" data-rtype="ALL" aria-pressed="true">ALL</button>
+          <button type="button" class="record-pill" data-rtype="A" aria-pressed="false">A</button>
+          <button type="button" class="record-pill" data-rtype="AAAA" aria-pressed="false">AAAA</button>
+          <button type="button" class="record-pill" data-rtype="MX" aria-pressed="false">MX</button>
+          <button type="button" class="record-pill" data-rtype="TXT" aria-pressed="false">TXT</button>
+          <button type="button" class="record-pill" data-rtype="CNAME" aria-pressed="false">CNAME</button>
+          <button type="button" class="record-pill" data-rtype="NS" aria-pressed="false">NS</button>
+          <button type="button" class="record-pill" data-rtype="SOA" aria-pressed="false">SOA</button>
+          <button type="button" class="record-pill" data-rtype="CAA" aria-pressed="false">CAA</button>
+        </div>
+        <div class="summary-strip">
+          <span id="lookupDnssecBadge" class="status-badge">DNSSEC: Pending</span>
+          <span id="lookupSpfBadge" class="status-badge">SPF: Pending</span>
+          <span id="lookupDmarcBadge" class="status-badge">DMARC: Pending</span>
+          <span id="lookupStatusText" style="font-size:0.85rem;color:var(--text-muted);">Enter a domain above and click Lookup Records.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Record Name</th>
+                <th>Type</th>
+                <th>TTL</th>
+                <th>Priority</th>
+                <th>Answer Value</th>
+              </tr>
+            </thead>
+            <tbody id="lookupResultsBody">
+              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="propagation" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+        </div>
+        <div class="input-row">
+          <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
+          <select id="propTypeSelect" class="select-input" aria-label="DNS record type">
+            <option value="A">A (IPv4)</option>
+            <option value="AAAA">AAAA (IPv6)</option>
+            <option value="MX">MX (Mail)</option>
+            <option value="TXT">TXT (SPF/DMARC)</option>
+            <option value="CNAME">CNAME (Alias)</option>
+            <option value="NS">NS (Nameserver)</option>
+          </select>
+          <button id="runPropBtn" type="button" class="btn btn-primary">伝播をチェック</button>
+        </div>
+        <div class="summary-strip">
+          <span id="propConsensusBadge" class="status-badge">Consensus: Pending</span>
+          <span id="propStatusText" style="font-size:0.85rem;color:var(--text-muted);">Compare answers concurrently across 6 global DoH resolvers.</span>
+        </div>
+        <div class="prop-track" style="margin-bottom:10px;">
+          <div id="propConsensusBar" class="prop-fill"></div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Resolver</th>
+                <th>Location / IP</th>
+                <th>Status</th>
+                <th>Answers</th>
+                <th>TTL</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="propResultsBody">
+              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="reverse" hidden>
+        <div class="panel-head-row">
+          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+        </div>
+        <div class="input-row">
+          <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
+          <button id="useMyIpBtn" type="button" class="btn btn-secondary">自分の IP を使用</button>
+          <button id="runReverseBtn" type="button" class="btn btn-primary">PTR レコードをチェック</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">ARPA Pointer:</span>
+          <code id="reverseArpaVal">8.8.8.8.in-addr.arpa</code>
+          <span id="fcrdnsBadge" class="status-badge">FCrDNS: Pending</span>
+          <span id="reverseStatusText" style="font-size:0.85rem;color:var(--text-muted);">Ready for PTR and forward-confirmed reverse DNS check.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IP Address</th>
+                <th>PTR Hostname</th>
+                <th>TTL</th>
+                <th>FCrDNS Status</th>
+              </tr>
+            </thead>
+            <tbody id="reverseResultsBody">
+              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="osguide" hidden>
+        <div class="panel-head-row">
+          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+        </div>
+        <div class="os-controls-grid">
+          <div class="ctrl-box">
+            <label for="osSelect">デバイス / オペレーティングシステム</label>
+            <select id="osSelect">
+              <option value="windows11">Windows 11 / 10</option>
+              <option value="macos">macOS (MacBook / iMac)</option>
+              <option value="linux">Linux (systemd-resolved)</option>
+              <option value="android">Android (Private DNS / DoT)</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="chrome">Chrome / Edge (Secure DNS)</option>
+              <option value="router">Wi-Fi Router (Whole Network)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="dnsPresetSelect">ターゲット DNS プロバイダ</label>
+            <select id="dnsPresetSelect">
+              <option value="cloudflare">Cloudflare (1.1.1.1)</option>
+              <option value="google">Google Public DNS (8.8.8.8)</option>
+              <option value="quad9">Quad9 Security (9.9.9.9)</option>
+              <option value="adguard">AdGuard DNS (94.140.14.14)</option>
+            </select>
+          </div>
+        </div>
+        <div id="osGuideOutput" class="os-guide-output">Select an OS and DNS provider above to generate copy-ready check, setup, and flush commands.</div>
+      </div>
+
+      <p class="privacy-sla">100% ブラウザサイド DNS-over-HTTPS (RFC 8484) と WebRTC ICE チェック: 履歴ログなし、インストール不要。</p>
+      <script>window.DNS_CONFIG = {"defaultMode": "mydns", "pageSlug": "/ja/", "lang": "ja"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">スポンサー / AdSense 対応スロット (DNS コンソール下、レイアウトシフトゼロ)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>「what is my dns」や「what is my dns server」で検索すると、ドメインを入力するまで空白のままのドメイン伝播テーブルや、ガイドゼロの生のターミナルダンプにたどり着くことが多いです。 WhatIsMyDNS は、現在有効な再帰 DNS リゾルバー IP を即座に検出し、クエリが ISP か Cloudflare 1.1.1.1 、Google 8.8.8.8 、 Quad9 9.9.9.9 、 AdGuard 、 NextDNS などのパブリックプロバイダを経由しているかを特定し、 EDNS Client Subnet の露出をチェックし、 DoH 速度テスト、 DNS ルックアップ、伝播、OS 設定コマンドを一つのクリーンな Light-first ワークスペースにまとめます。</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>DNS サーバー チェック、リーク検出、 DoH 速度の完全ガイド</h2>
+        <div class="aeo-capsule">ページ読み込み時に、 WhatIsMyDNS はブラウザからノンキャッシュの再帰プローブと Cloudflare エッジトレースを実行し、現在の DNS リゾルバ IP、上流プロバイダ、公開エグレス IP、 EDNS クライアントサブネット転送ステータスを明らかにします。検出されたリゾルバを VPN または暗号化 DNS 設定と比較し、クエリがプライベートかリークしているかを確認してください。</div>
+
+        <h3>1. 当社の即時 DNS チェッカーがアクティブな DNS サーバーと EDNS プライバシーを検出する仕組み</h3>
+        <p>ウェブサイトを開くたびに、オペレーティングシステムまたはブラウザがホスト名を再帰 DNS リゾルバに渡し、ドメイン名を IPv4または IPv6アドレスに変換します。セキュリティ上の理由からブラウザはローカル OS ソケットテーブルを直接読み取ることができないため、WhatIsMyDNS は HTTPS 経由で一意のランダム化されたサブドメインを解決し、権威サーバーがルックアップを処理する再帰 DNS サーバーの正確なパブリック IP アドレスを確認できるようにします。</p>
+
+        <h3>2. DNS リーク、 WebRTC IP 公開、リゾルバー乗っ取りを見分ける方法</h3>
+        <p>VPN を実行しても、暗号化トンネル内への DNS リクエストのルーティングは自動的に行われません。 Windows 11 、 macOS 、およびデュアルスタック IPv6ネットワークでは、ネットワークアダプターの設定ミスやスマートマルチホーム名解決により、Web トラフィックが VPN ゲートウェイ経由で送信されていても、DNS クエリが直接 ISP のリゾルバーに送信される場合があります。拡張3回リークチェックを再実行をクリックすると、3回の新規キャッシュなしルックアップとライブ WebRTC ICE 候補スキャンが同時に実行され、分割 DNS リークやブラウザー IP の不一致を即座に検出できます。</p>
+
+        <h3>3. Windows 11 、Mac、 Linux 、 Android 、 iPhone で DNS を確認・変更・フラッシュする方法</h3>
+        <p>使用している DNS サーバーを確認したら、遅い ISP の DNS から暗号化された DNS-over-HTTPS （ DoH ）または DNS-over-TLS（ DoT ）への切り替えは2分以内で完了します。上記の「Check &amp; Change DNS 」コマンドビルダーを使用するか、以下のプラットフォームに合わせて ipconfig 、 scutil 、resolvectl でアクティブなリゾルバーを確認し、 1.1.1.1 、 8.8.8.8 、 9.9.9.9 、または AdGuard DNS を適用して、古くなったローカル DNS キャッシュエントリをフラッシュしてください。</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyDNS</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>RFC 8484 DoH &amp; WebRTC ICE Diagnostics</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">DNS ツール</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>高速ネットワーク診断のためのブラウザ組み込み DNS ツール</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>自動再帰 DNS および EDNS 検出ツール</h3><p>読み込み時に、アクティブな DNS リゾルバー IP、プロバイダ名、地理的エッジ、公開エグレス IP、 EDNS クライアントサブネット プライバシーを自動的に明らかにします。</p></div>
+          <div class="mini-card"><h3>3 回 DNS リークおよび WebRTC ICE 監査ツール</h3><p>キャッシュなしの再帰プローブを 3 回実行し、ブラウザの RTCPeerConnection ICE 検査を行うことで、 ISP の DNS リークと WebRTC IP 公開を検出します。</p></div>
+          <div class="mini-card"><h3>ライブブラウザ DoH 速度ベンチマーク</h3><p>Cloudflare 、Google、 Quad9 、 AdGuard 、 Control D の各プロバイダに対して、ライブ HTTPS DNS クエリを 3 回ずつ計測し、最も遅延の少ないリゾルバーを特定します。</p></div>
+          <div class="mini-card"><h3>DNS ルックアップ、プロパゲーション、逆引き PTR</h3><p>A, AAAA, MX, TXT, SPF, DMARC, DNSSEC AD フラグ、6 リゾルバー伝播コンセンサス、 FCrDNS 逆 PTR レコードを 1 つのコンソールで検査します。</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>DNS サーバーを確認しリークを修正する 3 つのステップ</h2>
+        <ol>
+          <li>ページ上部の My DNS &amp; Leak Check タイルを検査し、アクティブなリゾルバー IP、上流プロバイダ、 EDNS Client Subnet のステータスを確認します。</li>
+          <li>VPN を使用している場合は Re-Run Extended 3x Leak Check をクリックし、3 つのプローブと WebRTC ICE 候補が予期する暗号化トンネルと一致することを確認します。</li>
+          <li>DNS Speed Test に切り替えて地域で最速の DoH サーバーを見つけ、Check &amp; Change DNS から正確な設定とフラッシュ コマンドをコピーします。</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>ネットワーク エンジニアと一般ユーザーが WhatIsMyDNS を信頼する理由</h2>
+        <ul>
+          <li>折り返し直上に実際の再帰 DNS リゾルバーを表示し、空の伝播フォームや生のモノスペース ダンプを表示しません。</li>
+          <li>Clean Light-first Network Slate インターフェースと Day/Night 切り替え、ファーストビュー広告ゼロ、 RFC 8484 ワイヤフォーマット + JSON DoH 検証。</li>
+          <li>統合 6 モードワークスペースと、 DNS リーク テスト、スピード テスト、レコード ルックアップ、プロパゲーション、逆引き PTR 、OS ガイド用の専用分割ツール、72 言語対応。</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>よくある質問</h2>
+        <details open>
+          <summary>現在の DNS サーバーは何ですか？また、 DNS がリークまたはハイジャックされているか確認する方法は？</summary>
+          <p>ページ読み込み直後に WhatIsMyDNS の上部にある「Active DNS Resolver IP」と「 DNS Provider」のタイルを確認してください。 VPN や Cloudflare 1.1.1.1 や Quad9 9.9.9.9 などのカスタム プロバイダを有効にしている場合は、「Re-Run Extended 3x Leak Check」をクリックしてください。 ISP 名や予期しない混在プロバイダが表示された場合は、 DNS リークまたはルーターのオーバーライドを示しています。</p>
+        </details>
+        <details>
+          <summary>1.1.1.1 (Cloudflare) と 8.8.8.8 (Google) のどちらが速く、プライバシーに安全ですか？</summary>
+          <p>Cloudflare 1.1.1.1 と Google 8.8.8.8 はどちらも、高い稼働率と DNSSEC 検証を備えた安全な anycast ルーティングのパブリック DNS リゾルバーです。 Cloudflare 1.1.1.1 は EDNS Client Subnet データを削除し、プライバシー強化のため 24 時間ログ削除を約束しています。一方、Google 8.8.8.8 は CDN のロケーションとグローバルな一貫性を重視しています。Live DNS Speed Test を実行して、お客様の場所からどちらが低遅延かを測定してください。</p>
+        </details>
+        <details>
+          <summary>Windows 11 (cmd)、Mac、 Linux 、 Android 、 iPhone で DNS 設定を確認する方法は？</summary>
+          <p>Windows 11 のコマンドプロンプトで ipconfig /all | findstr /i &quot;DNS Servers&quot; を実行します。 macOS のターミナルで scutil --dns を実行します。 Linux では resolvectl status を実行します。 Android では [設定] &gt; [ネットワークとインターネット] &gt; [プライベート DNS] を確認し、 iPhone では [設定] &gt; [Wi-Fi] &gt; (i) &gt; [DNS を構成] をタップするか、モバイルブラウザで WhatIsMyDNS を開いて現在のリゾルバーを即座に検出してください。</p>
+        </details>
+        <details>
+          <summary>VPN をオンにしてもブラウザが ISP の DNS を表示する理由は？</summary>
+          <p>アクティブな VPN で ISP の DNS リゾルバーが表示される場合、 DNS クエリは暗号化された VPN トンネルをバイパスしています。原因は、Windows スマートマルチホーム名解決、ルーティングされていない IPv6 トラフィック、ルーターがプッシュする DHCP DNS 、またはブラウザのセキュア DNS オーバーライドです。 VPN アプリ内で DNS リーク保護を有効にし、 VPN がサポートしていない場合は IPv6 を無効にし、3 回のリークチェックを再実行してください。</p>
+        </details>
+        <details>
+          <summary>DNS サーバーを変更するとインターネット速度が向上したり、ゲームのピングが下がったりしますか？</summary>
+          <p>1.1.1.1 や 8.8.8.8 などのより高速な DNS サーバーに変更すると、接続が開く前の名前解決遅延が減少し、Web サイトの初期ルックアップとページの開始時間が短縮されます。ゲームクライアントがすでにマッチサーバー IP に接続している場合、生のダウンロード Mbps 帯域幅を増やしたり、安定状態のゲーム内 ping を下げたりすることはありません。</p>
+        </details>
+        <details>
+          <summary>DNS-over-HTTPS (DoH) と Android Private DNS (DoT) はどのようにクエリを保護しますか？</summary>
+          <p>従来の UDP ポート 53 DNS は、ローカル Wi-Fi 運用者や ISP が読み取ったり改ざんしたりできる平文でドメイン名を送信します。 DNS-over-HTTPS (DoH, ポート 443) と Android Private DNS で使用される DNS-over-TLS (DoT, ポート 853) は、デバイスとリゾルバー間のクエリを暗号化し、盗聴や経路上の DNS 改ざんを防ぎます。</p>
+        </details>
+        <details>
+          <summary>A、 MX 、 CNAME 、 TXT レコード変更後の DNS プロパゲーションにはどのくらい時間がかかりますか？</summary>
+          <p>DNS の変更は、古いレコードの Time To Live (TTL) 値に従って世界中に伝播します。一般的には 5 分 (300s) から 24 時間 (86400s) ですが、最新のパブリックリゾルバのほとんどは 15 分から 60 分以内に更新されます。Propagation タブを使用して、6 つの独立したグローバル DoH リゾルバ間のライブコンセンサスを確認してください。</p>
+        </details>
+        <details>
+          <summary>ウェブサイトが読み込まれない場合、 DNS キャッシュをフラッシュしてリセットするにはどうすればよいですか？</summary>
+          <p>Windows 11/10 ではコマンドプロンプトを開き ipconfig /flushdns を実行します。 macOS では sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder を実行します。 systemd-resolved を使用する Linux では sudo resolvectl flush-caches を実行します。 Chrome または Edge では chrome://net-internals/#dns を開き Clear host cache をクリックし、スマートフォンでは機内モードを 5 秒間オンに切り替えてください。</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% ブラウザサイド DNS-over-HTTPS (RFC 8484) と WebRTC ICE チェック: 履歴ログなし、インストール不要。</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyDNS</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser DNS Resolver, Leak Test &amp; DoH Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/dns-modes.js" defer></script>
+  <script src="/assets/js/dns-engine.js" defer></script>
+</body>
+</html>

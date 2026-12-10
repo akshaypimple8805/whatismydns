@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ku" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>DNSê Min Çi ye? Serverê DNSê Min, testê leak û speedê DoH</title>
+  <meta name="description" content="Bibinê xwe bêje ku serverê DNSê çi ye ku ji alî hêj dikî. Checkê veşartinê DNSê browser, testê leakê DNS û WebRTC, speed benchmarkê zîndê DoH, lookupê A/MX/TXT, û amûrên kurdanê OS.">
+  <meta name="theme-color" content="#f9fafb">
+  <link rel="canonical" href="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="en" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismydns.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismydns.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismydns.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismydns.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismydns.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismydns.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismydns.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismydns.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismydns.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismydns.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismydns.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismydns.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismydns.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismydns.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismydns.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismydns.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismydns.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismydns.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismydns.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismydns.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismydns.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismydns.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismydns.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismydns.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismydns.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismydns.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismydns.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismydns.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismydns.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismydns.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismydns.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismydns.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismydns.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismydns.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismydns.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismydns.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismydns.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismydns.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismydns.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismydns.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismydns.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismydns.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismydns.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismydns.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismydns.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismydns.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismydns.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismydns.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismydns.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismydns.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismydns.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismydns.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismydns.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismydns.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismydns.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismydns.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismydns.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismydns.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismydns.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismydns.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismydns.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismydns.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismydns.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismydns.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DNSê Min Çi ye? Serverê DNSê Min, testê leak û speedê DoH">
+  <meta property="og:description" content="Bibinê xwe bêje ku serverê DNSê çi ye ku ji alî hêj dikî. Checkê veşartinê DNSê browser, testê leakê DNS û WebRTC, speed benchmarkê zîndê DoH, lookupê A/MX/TXT, û amûrên kurdanê OS.">
+  <meta property="og:url" content="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <meta property="og:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DNSê Min Çi ye? Serverê DNSê Min, testê leak û speedê DoH">
+  <meta name="twitter:description" content="Bibinê xwe bêje ku serverê DNSê çi ye ku ji alî hêj dikî. Checkê veşartinê DNSê browser, testê leakê DNS û WebRTC, speed benchmarkê zîndê DoH, lookupê A/MX/TXT, û amûrên kurdanê OS.">
+  <meta name="twitter:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233730a3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='19' fill='none' stroke='%232dd4bf' stroke-width='3.5'/%3E%3Cpath d='M14 25h36M14 39h36' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='49' cy='15' r='5.5' fill='%232dd4bf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismydns.maharashtraboardsolutions.net/#website", "name": "WhatIsMyDNS", "url": "https://whatismydns.maharashtraboardsolutions.net/", "inLanguage": "ku"}, {"@type": "ImageObject", "@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/ku/#webpage", "url": "https://whatismydns.maharashtraboardsolutions.net/ku/", "name": "DNSê Min Çi ye? Serverê DNSê Min, testê leak û speedê DoH", "inLanguage": "ku", "isPartOf": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "Bibinê xwe bêje ku serverê DNSê çi ye ku ji alî hêj dikî. Checkê veşartinê DNSê browser, testê leakê DNS û WebRTC, speed benchmarkê zîndê DoH, lookupê A/MX/TXT, û amûrên kurdanê OS."}, {"@type": "BreadcrumbList", "@id": "https://whatismydns.maharashtraboardsolutions.net/ku/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Malbata", "item": "https://whatismydns.maharashtraboardsolutions.net/ku/"}]}, {"@type": "WebApplication", "@id": "https://whatismydns.maharashtraboardsolutions.net/ku/#app", "name": "DNSê Min Çi ye? Serverê DNSê veşartin, leak & speed check", "url": "https://whatismydns.maharashtraboardsolutions.net/ku/", "inLanguage": "ku", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Bibinê xwe bêje ku serverê DNSê çi ye ku ji alî hêj dikî. Checkê veşartinê DNSê browser, testê leakê DNS û WebRTC, speed benchmarkê zîndê DoH, lookupê A/MX/TXT, û amûrên kurdanê OS."}, {"@type": "HowTo", "@id": "https://whatismydns.maharashtraboardsolutions.net/ku/#howto", "name": "Çawa DNS Serverê Xwe Bibeşin û Leak-an Dixwazin 3 Ademê", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "Tile-ên My DNS & Leak Check ji sere safhê bibînin ku IPê çavkaniyê fa'îf, dawiyekî berî, û statusê EDNS Client Subnet bibinî."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "Li vir Re-Run Extended 3x Leak Check bixwîne ji alî VPN bidî ku tiştên hêjê 3 probe û WebRTC ICE candidates bi naverê kêrîya şifrekirî yê xwe hêj dibin."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "Li vir DNS Speed Test bixwîne ku çavkaniyê DoH-ê zîtrîn li herêma xwe bibin, paşî amûrê rast û amûrên flush ji Check & Change DNS kopî bikin."}]}, {"@type": "FAQPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/ku/#faq", "mainEntity": [{"@type": "Question", "name": "Server-ê DNS-ê min çi ye û ez çê bikin ku DNS-ê min leak dike an hijack kiriye?", "acceptedAnswer": {"@type": "Answer", "text": "Li ser WhatIsMyDNS, paqijî tê ve, IP-ya Resolverê Aktîf û têkiliya DNS li ser têlên serkeve bixwîne. Ji bo VPN û têkiliyên xwezendekî jî, bêhêj Cloudflare 1.1.1.1 hêj Quad9 9.9.9.9, Re-Run Extended 3x Leak Check bixwîne. Navê ISP-ê ya têkiliyên nêzîkî mêzûn dibin, hêj DNS leak ya router override dibe."}}, {"@type": "Question", "name": "1.1.1.1 (Cloudflare) an 8.8.8.8 (Google) zîtr û xweşter e ji bo pirsgirêkê?", "acceptedAnswer": {"@type": "Answer", "text": "Cloudflare 1.1.1.1 û Google 8.8.8.8 herduwan çareserên DNS-ê navnetewî yên emîn û anycast-routed ne, ku veşartî û DNSSEC validation têkî hene. Cloudflare 1.1.1.1 verî EDNS Client Subnet dike û wêkî 24 saet log purge têvajî dike ji bo pirsgirêkî zêde, herweha Google 8.8.8.8 hêj dikî CDN locality û hevpeyvînîya herêmî; testê hêzîya DNS-ê jî bixwîne ji bo veşartinî ku çi yekê zêde îstekî kamtir ji navê xwe tê."}}, {"@type": "Question", "name": "Ez çê bikin settings-ên DNS-ê min di Windows 11 (cmd), Mac, Linux, Android, û iPhone de?", "acceptedAnswer": {"@type": "Answer", "text": "Li Windows 11 Command Prompt, ipconfig /all | findstr /i \"DNS Servers\" bixwîne. Li macOS Terminal, scutil --dns bixwîne. Li Linux, resolvectl status bixwîne. Li Android, Settings > Network & internet > Private DNS bixwîne, û li iPhone Settings > Wi-Fi > (i) > Configure DNS digihîne, ya WhatIsMyDNS ji bo vê çareserîya faîzê di navbera mobîlê de bixwîne."}}, {"@type": "Question", "name": "Çima browser-ê min DNS-ê ISP-ê min dikare bixwaze her tiha VPN-ê min on bûye?", "acceptedAnswer": {"@type": "Answer", "text": "VPN-êk ku ji bo veşartî ye û çareserî DNS-ê navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirt"}}, {"@type": "Question", "name": "Server-ê DNS-ê min biguherîne dikare internet-ê zîtr bike an ping-ê gaming-ê kêm bike?", "acceptedAnswer": {"@type": "Answer", "text": "Li ser gotinê ji bo serwerê DNSê zêde bi xweşî ji alîyê 1.1.1.1 yê 8.8.8.8, gotarên peyda kirina websîte û awîra destpêkê wekî xweş dibin, ji ber ku giranîya navê-peyda (name-resolution) bidawîye piştî ku rêvebîna gotinê dikare bi xweşî bibin. Ev bandwîthê raw download Mbpsê nêzîk dikare û pingê hêjmarê wekî xweş nake ji bo gotinê hêjmarê wekî xweş, ji ber ku klîyentê gotinê hêjî bi IPê serwerê gotinê re bibijîne."}}, {"@type": "Question", "name": "DNS-over-HTTPS (DoH) û Android Private DNS (DoT) çêdike queries-ên min?", "acceptedAnswer": {"@type": "Answer", "text": "DNSê rastên xweşî (Traditional UDP port 53) navên domenê bi xweşî (plaintext) kirin, ku operatêrên Wi-Fi yê naverê û ISP dikarin bibin û biguherrin. DNS-over-HTTPS (DoH, port 443) û Private DNS yê Androidê ku DNS-over-TLS (DoT, port 853) tê, gotarên DNS ji bo gotinê hêjmarê wekî xweş bibin, ku ji bo gotinê hêjmarê wekî xweş bibin û gotinê hêjmarê wekî xweş bibin."}}, {"@type": "Question", "name": "Çêndî dem hene ji bo propagation-ê DNS paşî biguherînin A, MX, CNAME, û TXT records?", "acceptedAnswer": {"@type": "Answer", "text": "Gorîngirîyên DNS ji aliyê amûrê xwe (TTL) re ji bo herî jîyana navnetewîkî hatiye xistin, ji 5 minîtek (300s) ta 24 saet (86400s), herduha îro çareserkên navnetewîkî navnetewîkî jîyana 15 ta 60 minîtek hene. Tabê Propagation bixwîne ji bo bibînî hevpeyvîkirina jîyana sê çareserkê navnetewîkî DoH."}}, {"@type": "Question", "name": "Li vir dikarin DNS cache bikevin û reset bikin, ji bo ku webeynên xwe bibin ke naverokên xwe nakin?", "acceptedAnswer": {"@type": "Answer", "text": "Li Windows 11/10, Command Prompt vekir û `ipconfig /flushdns` bihere. Li macOS, `sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder` bihere. Li Linux bi systemd-resolved, `sudo resolvectl flush-caches` bihere. Li Chrome an Edge, `chrome://net-internals/#dns` vekir û li Clear host cache klik bike. Li telefonan jî, ji bo deh lêkdan Mode Hevrav vekir û paşê biçûkkir vekir."}}]}]}</script>
+</head>
+<body data-default-mode="mydns">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/ku/" class="brand" aria-label="WhatIsMyDNS Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><ellipse cx="16" cy="16" rx="5.5" ry="12" stroke="#0f766e" stroke-width="1.9"/><path d="M5 12h22M5 20h22" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="8" r="3" fill="#0f766e"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyDNS</strong>
+          <small>Resolverê DNSê veşartin, testê leak û speed checkê DoH</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/ku/" aria-current="page">Malbata</a>
+        <a href="/tools/">Gorîştên DNS</a>
+        <a href="#guide">Rehber</a>
+        <a href="/contact/">Rêxistina</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku" selected>Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/ku/">Malbata</a>
+      <a href="/tools/">Gorîştên DNS</a>
+      <a href="#guide">Rehber</a>
+      <a href="/contact/">Rêxistina</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">DNSê Min Çi ye? Serverê DNSê veşartin, leak &amp; speed check</h1>
+      <p class="hero-subtitle">Auto-detect IPê resolverê DNSê rekursî aktîf, providerê ISP vs 1.1.1.1 / 8.8.8.8, privaciyê EDNS, leakên WebRTC, û latencyê zîndê DoH li ser saniyên kêm.</p>
+      <div class="hero-pills" aria-label="Dedicated DNS diagnostic tools">
+        <a href="/dns-leak-test/" class="hero-pill">DNS û Kontrola Lîstekî</a>
+        <a href="/dns-speed-test/" class="hero-pill">Testê Têkiliyê DNS</a>
+        <a href="/dns-lookup/" class="hero-pill">Pêşkeftinê DNS</a>
+        <a href="/dns-propagation-checker/" class="hero-pill">Pêşxistina DNS</a>
+        <a href="/reverse-dns-lookup/" class="hero-pill">PTR Terast</a>
+        <a href="/how-to-check-and-change-dns/" class="hero-pill">Kontrol û Biguherezinê DNS</a>
+      </div>
+    </div>
+
+    <section id="dnsConsole" class="console-card" data-default-mode="mydns" aria-label="Interactive DNS Resolver, Leak Test, Speed Benchmark and Lookup Console">
+      <div class="mode-tabs" role="tablist" aria-label="DNS diagnostic modes">
+        <button type="button" class="mode-tab active" data-mode="mydns" role="tab" aria-selected="true">DNS û Kontrola Lîstekî</button>
+        <button type="button" class="mode-tab" data-mode="speed" role="tab" aria-selected="false">Testê Têkiliyê DNS</button>
+        <button type="button" class="mode-tab" data-mode="lookup" role="tab" aria-selected="false">Pêşkeftinê DNS</button>
+        <button type="button" class="mode-tab" data-mode="propagation" role="tab" aria-selected="false">Pêşxistina DNS</button>
+        <button type="button" class="mode-tab" data-mode="reverse" role="tab" aria-selected="false">PTR Terast</button>
+        <button type="button" class="mode-tab" data-mode="osguide" role="tab" aria-selected="false">Kontrol û Biguherezinê DNS</button>
+      </div>
+
+      <div data-panel="mydns">
+        <div class="panel-head-row">
+          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">IPê Resolverê DNSê Aktîf</span>
+            <span id="resolverIpVal" class="metric-value">Detecting...</span>
+            <span id="resolverGeoSub" class="metric-sub">Querying recursive resolver</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Pêşkêşkarê DNS / ISP</span>
+            <span id="resolverOrgVal" class="metric-value">Detecting...</span>
+            <span class="metric-sub">Detected upstream DNS</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">IPê Herîma Xwe</span>
+            <span id="clientIpVal" class="metric-value">Detecting...</span>
+            <span id="clientLocSub" class="metric-sub">Browser egress IP</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">EDNS Client Subnet</span>
+            <span id="ednsSubnetVal" class="metric-value">Checking...</span>
+            <span id="ednsGeoSub" class="metric-sub">ECS forwarding status</span>
+          </div>
+        </div>
+
+        <div id="leakVerdictBanner" class="verdict-banner" role="status">Querying live recursive DNS resolver and public egress IP...</div>
+
+        <div class="webrtc-box">
+          <div><strong>WebRTC ICE Leak Check:</strong> <span id="webrtcStatusVal" class="status-badge">Ready (Click 3x Check)</span></div>
+          <span id="webrtcIpsVal" class="webrtc-ips">Click 'Re-Run Extended 3x Leak Check' to inspect WebRTC ICE IPv4/IPv6 candidates.</span>
+        </div>
+
+        <div class="action-row">
+          <button id="recheckDnsBtn" type="button" class="btn btn-primary">DNS-êya Min Tekayê</button>
+          <button id="extendedLeakBtn" type="button" class="btn btn-accent">Tekirî 3x Leak Check Tekayê</button>
+          <button id="copyDiagJsonBtn" type="button" class="btn btn-secondary">JSON-ê Diagnostîkê Kopê Bikê</button>
+        </div>
+
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Probe</th>
+                <th>Resolver IP</th>
+                <th>Provider</th>
+                <th>Geo / Org</th>
+                <th>EDNS Subnet</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="resolverProbeBody">
+              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="speed" hidden>
+        <div class="panel-head-row">
+          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
+        </div>
+        <div class="summary-strip">
+          <button id="runSpeedTestBtn" type="button" class="btn btn-primary">Testê Zimanê DNS-êya Jîyî Tekayê</button>
+          <span id="speedStatusText" style="font-size:0.86rem;color:var(--text-muted);">Measure real HTTPS latency across Cloudflare, Google, Quad9, AdGuard, and Control D from your browser.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>IP</th>
+                <th>Min</th>
+                <th>Avg</th>
+                <th>Latency Bar</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="speedResultsBody">
+              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="lookup" hidden>
+        <div class="panel-head-row">
+          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+        </div>
+        <div class="input-row">
+          <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
+          <button id="runLookupBtn" type="button" class="btn btn-primary">Rekordên Bikujî</button>
+          <button id="copyLookupJsonBtn" type="button" class="btn btn-secondary">JSON Kopê Bikê</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Samples:</span>
+          <button type="button" class="sample-chip" data-domain="example.com">example.com</button>
+          <button type="button" class="sample-chip" data-domain="cloudflare.com">cloudflare.com</button>
+          <button type="button" class="sample-chip" data-domain="google.com">google.com</button>
+          <button type="button" class="sample-chip" data-domain="github.com">github.com</button>
+        </div>
+        <div class="record-pills">
+          <span class="chip-label">Record Type:</span>
+          <button type="button" class="record-pill active" data-rtype="ALL" aria-pressed="true">ALL</button>
+          <button type="button" class="record-pill" data-rtype="A" aria-pressed="false">A</button>
+          <button type="button" class="record-pill" data-rtype="AAAA" aria-pressed="false">AAAA</button>
+          <button type="button" class="record-pill" data-rtype="MX" aria-pressed="false">MX</button>
+          <button type="button" class="record-pill" data-rtype="TXT" aria-pressed="false">TXT</button>
+          <button type="button" class="record-pill" data-rtype="CNAME" aria-pressed="false">CNAME</button>
+          <button type="button" class="record-pill" data-rtype="NS" aria-pressed="false">NS</button>
+          <button type="button" class="record-pill" data-rtype="SOA" aria-pressed="false">SOA</button>
+          <button type="button" class="record-pill" data-rtype="CAA" aria-pressed="false">CAA</button>
+        </div>
+        <div class="summary-strip">
+          <span id="lookupDnssecBadge" class="status-badge">DNSSEC: Pending</span>
+          <span id="lookupSpfBadge" class="status-badge">SPF: Pending</span>
+          <span id="lookupDmarcBadge" class="status-badge">DMARC: Pending</span>
+          <span id="lookupStatusText" style="font-size:0.85rem;color:var(--text-muted);">Enter a domain above and click Lookup Records.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Record Name</th>
+                <th>Type</th>
+                <th>TTL</th>
+                <th>Priority</th>
+                <th>Answer Value</th>
+              </tr>
+            </thead>
+            <tbody id="lookupResultsBody">
+              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="propagation" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+        </div>
+        <div class="input-row">
+          <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
+          <select id="propTypeSelect" class="select-input" aria-label="DNS record type">
+            <option value="A">A (IPv4)</option>
+            <option value="AAAA">AAAA (IPv6)</option>
+            <option value="MX">MX (Mail)</option>
+            <option value="TXT">TXT (SPF/DMARC)</option>
+            <option value="CNAME">CNAME (Alias)</option>
+            <option value="NS">NS (Nameserver)</option>
+          </select>
+          <button id="runPropBtn" type="button" class="btn btn-primary">Pêşvebirina Tekayê</button>
+        </div>
+        <div class="summary-strip">
+          <span id="propConsensusBadge" class="status-badge">Consensus: Pending</span>
+          <span id="propStatusText" style="font-size:0.85rem;color:var(--text-muted);">Compare answers concurrently across 6 global DoH resolvers.</span>
+        </div>
+        <div class="prop-track" style="margin-bottom:10px;">
+          <div id="propConsensusBar" class="prop-fill"></div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Resolver</th>
+                <th>Location / IP</th>
+                <th>Status</th>
+                <th>Answers</th>
+                <th>TTL</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="propResultsBody">
+              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="reverse" hidden>
+        <div class="panel-head-row">
+          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+        </div>
+        <div class="input-row">
+          <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
+          <button id="useMyIpBtn" type="button" class="btn btn-secondary">IP-ê Min Bikar Bîn</button>
+          <button id="runReverseBtn" type="button" class="btn btn-primary">Rekordê PTR Tekayê</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">ARPA Pointer:</span>
+          <code id="reverseArpaVal">8.8.8.8.in-addr.arpa</code>
+          <span id="fcrdnsBadge" class="status-badge">FCrDNS: Pending</span>
+          <span id="reverseStatusText" style="font-size:0.85rem;color:var(--text-muted);">Ready for PTR and forward-confirmed reverse DNS check.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IP Address</th>
+                <th>PTR Hostname</th>
+                <th>TTL</th>
+                <th>FCrDNS Status</th>
+              </tr>
+            </thead>
+            <tbody id="reverseResultsBody">
+              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="osguide" hidden>
+        <div class="panel-head-row">
+          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+        </div>
+        <div class="os-controls-grid">
+          <div class="ctrl-box">
+            <label for="osSelect">Cihaz / Sistemê Perwerdeyê</label>
+            <select id="osSelect">
+              <option value="windows11">Windows 11 / 10</option>
+              <option value="macos">macOS (MacBook / iMac)</option>
+              <option value="linux">Linux (systemd-resolved)</option>
+              <option value="android">Android (Private DNS / DoT)</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="chrome">Chrome / Edge (Secure DNS)</option>
+              <option value="router">Wi-Fi Router (Whole Network)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="dnsPresetSelect">Pêkhatê DNS</label>
+            <select id="dnsPresetSelect">
+              <option value="cloudflare">Cloudflare (1.1.1.1)</option>
+              <option value="google">Google Public DNS (8.8.8.8)</option>
+              <option value="quad9">Quad9 Security (9.9.9.9)</option>
+              <option value="adguard">AdGuard DNS (94.140.14.14)</option>
+            </select>
+          </div>
+        </div>
+        <div id="osGuideOutput" class="os-guide-output">Select an OS and DNS provider above to generate copy-ready check, setup, and flush commands.</div>
+      </div>
+
+      <p class="privacy-sla">100% DNS-over-HTTPS (RFC 8484) û WebRTC ICE checks ji bo browserê: loggingê hêjê ne, hêjê kirinê ne.</p>
+      <script>window.DNS_CONFIG = {"defaultMode": "mydns", "pageSlug": "/ku/", "lang": "ku"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">Slotê Sponsor / AdSense (Nîşanê DNS Console, Shiftê Layoutê Zero)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>Li ser &#x27;what is my dns&#x27; bi xwe bikin, hêj dikarin li ser cîhên propagation domain bikin ke bi sifirê hatiye nîşan didin her weka xwe domain tînin, ya li ser destpêkên terminal ke bi rehêya sifirê hene. WhatIsMyDNS rastahiya IP resolver DNS ku te herî fa&#x27;îl e, dikare bibîne ji alîkê queries te ji alîkê ISP ya ya provider-ên pêşîbûnê bêjandin, ji ber ku Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9, AdGuard, ya NextDNS, EDNS Client Subnet têkçûnîya xwe têkçûn dike, û DoH speed testing, DNS lookup, propagation, û amûrên kurdanê OS li ser yek workspace-ê têkî û rojên li ser rojê têkî dike.</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>Rehbera Tama ku Serverê DNSê Bikirin, Deteksiyona Leak û Speedê DoH</h2>
+        <div class="aeo-capsule">Di dema barkirina rûpelê, WhatIsMyDNS ji tarayenda we re probe rekursîva ne-cachekirî û trace edge-a Cloudflare lê dike da ku IP-a resolver-a DNS-a zindana we, peşkardana jor, IP-a derveya giştî û rewşa veguhandinê EDNS Client Subnet aşkere bike.Resolver-a hatûye bi nirxandinê re li hemberî sêwiran VPN an jî sêwiran DNS-a şifrekirî bidin berawirdkirin da ku bihêjirê ku pirsamên we taybet in an jî diçin.</div>
+
+        <h3>1. Ji bo ke Checkerê DNSê Ji Nû ve Ji xwe Têkayî Serverê DNSê Fa&#x27;îk û Pîrsekirina EDNS Dike</h3>
+        <p>Her kes ku yek siteyekî bikîrî, sistemê operasyonî ya browser navê hostê ji bo çareserkirîya DNSê diguhêstinê, ku navên domenê bi IPêkî IPv4 ya IPv6 bibîne. Ji alîyê ku browserên dikarin cîhê socketê ya OSê bi şekê direktê bibînin ji bo sebebên parastinê, WhatIsMyDNS yek subdomainekî rastî veşartîkî bi HTTPS çêdike, ku serwerê amadekirinê IPêkî publekî ya serwerê DNSê ku têkayê te diguhêstinê bibîne.</p>
+
+        <h3>2. Ji bo ke Lihevhatên DNS, Pîrsekirina IPê WebRTC û Hêjdanê Resolverê Bibinî</h3>
+        <p>Çalêkirina VPN têkîna DNS-ê ji bo navbera naverokê ve têkîna şifrekirî nake. Li Windows 11, macOS, û şebekeyên dual-stack IPv6, adaptorên şebekê ku hêj dikin ya Smart Multi-Homed Name Resolution dikarin hêj bikin ku pêşxistina DNS-ê rastî bi çareserkê ya ISP-ê re bibin, her weha trafikê ya webyê li ser geyha VPN-ê biçê. Li ser Re-Run Extended 3x Leak Check dikirin, sê parêzka nû û bikarhêna nû têkîna DNS-ê ji bo parêzka WebRTC ICE candidate-ê re têkîna DNS-ê û bikaranîna IP-ê ya browser-ê di nav de bibin, ta leak-ên split-DNS û farqên IP-ê ya browser-ê rastî bibinî.</p>
+
+        <h3>3. Ji bo ke DNSê Bibinî, Biguherî û Biguherî bikin Windows 11, Mac, Linux, Android û iPhone</h3>
+        <p>Ji kerema xwe, li ser DNS serwerê ku dixwazî bixwîndî, li vir binivîse: WhatIsMyDNS</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyDNS</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>RFC 8484 DoH &amp; WebRTC ICE Diagnostics</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">Gorîştên DNS</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>Guhertina DNSê Browserê Ji bo Têkayîya Têkiliya Netzêkê</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>Pîrsekirîya DNSê Recursive û EDNSê Ji Xwe ve</h3><p>IPê Resolverê DNSê Fa&#x27;îk, navê pêşketin, navê xweşgehê, IPê egressê pêşve û Pîrsekirina EDNS Client Subnet ji bo pirsgirêkê di nav xweşgehê de dixwaze.</p></div>
+          <div class="mini-card"><h3>Pîrsekirîya Lihevhatê DNS û WebRTC ICE 3x</h3><p>Sê pîrsekirîya recursive ji nû ve di nav browserê de RTCPeerConnection ICE inspection dike ji bo lihevhatên DNSê ISP û pîrsekirina IPê WebRTC bibinî.</p></div>
+          <div class="mini-card"><h3>Pîrsekirîya Sûpedayî DoHê Browserê Ji Nû ve</h3><p>Sê pirsên HTTPS DNS ji her pêşketin di nav Cloudflare, Google, Quad9, AdGuard, û Control D de dixwaze ji bo têne pêşkeftin Resolverê kêmakamtrîn.</p></div>
+          <div class="mini-card"><h3>Liştirkirina DNS, Belgekirin û Pêşveçûna PTR</h3><p>Rekordên A, AAAA, MX, TXT, SPF, DMARC, DNSSEC AD flags, konsensusê 6 çavkaniyê propagation, û rekordên reverse PTR FCrDNS yên yek konsolê bibînin.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Çawa DNS Serverê Xwe Bibeşin û Leak-an Dixwazin 3 Ademê</h2>
+        <ol>
+          <li>Tile-ên My DNS &amp; Leak Check ji sere safhê bibînin ku IPê çavkaniyê fa&#x27;îf, dawiyekî berî, û statusê EDNS Client Subnet bibinî.</li>
+          <li>Li vir Re-Run Extended 3x Leak Check bixwîne ji alî VPN bidî ku tiştên hêjê 3 probe û WebRTC ICE candidates bi naverê kêrîya şifrekirî yê xwe hêj dibin.</li>
+          <li>Li vir DNS Speed Test bixwîne ku çavkaniyê DoH-ê zîtrîn li herêma xwe bibin, paşî amûrê rast û amûrên flush ji Check &amp; Change DNS kopî bikin.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>Li kê Mûhendîsên Şebekê û Karwanekan WhatIsMyDNS-ê bidestxwazin</h2>
+        <ul>
+          <li>Çavkaniyê recursivê DNS-ê rast ji sere safhê nîşan dide, ji bo formên propagation-ê ku boş neyîn û nîşanên monospace raw.</li>
+          <li>Navên interface-yê Network Slate tê veşartinê bi rojê/şevê û toggle, bi zero reklamên navbera fold û verification-ê JSON DoH + wireformat-ê RFC 8484.</li>
+          <li>Workspace-ê 6-mode yekî û tools-ên split ji bo DNS Leak Test, Speed Test, Record Lookup, Propagation, Reverse PTR, û OS Guides di nav 72 zimanê de.</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>Pirsênên Pirsîkirî</h2>
+        <details open>
+          <summary>Server-ê DNS-ê min çi ye û ez çê bikin ku DNS-ê min leak dike an hijack kiriye?</summary>
+          <p>Li ser WhatIsMyDNS, paqijî tê ve, IP-ya Resolverê Aktîf û têkiliya DNS li ser têlên serkeve bixwîne. Ji bo VPN û têkiliyên xwezendekî jî, bêhêj Cloudflare 1.1.1.1 hêj Quad9 9.9.9.9, Re-Run Extended 3x Leak Check bixwîne. Navê ISP-ê ya têkiliyên nêzîkî mêzûn dibin, hêj DNS leak ya router override dibe.</p>
+        </details>
+        <details>
+          <summary>1.1.1.1 (Cloudflare) an 8.8.8.8 (Google) zîtr û xweşter e ji bo pirsgirêkê?</summary>
+          <p>Cloudflare 1.1.1.1 û Google 8.8.8.8 herduwan çareserên DNS-ê navnetewî yên emîn û anycast-routed ne, ku veşartî û DNSSEC validation têkî hene. Cloudflare 1.1.1.1 verî EDNS Client Subnet dike û wêkî 24 saet log purge têvajî dike ji bo pirsgirêkî zêde, herweha Google 8.8.8.8 hêj dikî CDN locality û hevpeyvînîya herêmî; testê hêzîya DNS-ê jî bixwîne ji bo veşartinî ku çi yekê zêde îstekî kamtir ji navê xwe tê.</p>
+        </details>
+        <details>
+          <summary>Ez çê bikin settings-ên DNS-ê min di Windows 11 (cmd), Mac, Linux, Android, û iPhone de?</summary>
+          <p>Li Windows 11 Command Prompt, ipconfig /all | findstr /i &quot;DNS Servers&quot; bixwîne. Li macOS Terminal, scutil --dns bixwîne. Li Linux, resolvectl status bixwîne. Li Android, Settings &gt; Network &amp; internet &gt; Private DNS bixwîne, û li iPhone Settings &gt; Wi-Fi &gt; (i) &gt; Configure DNS digihîne, ya WhatIsMyDNS ji bo vê çareserîya faîzê di navbera mobîlê de bixwîne.</p>
+        </details>
+        <details>
+          <summary>Çima browser-ê min DNS-ê ISP-ê min dikare bixwaze her tiha VPN-ê min on bûye?</summary>
+          <p>VPN-êk ku ji bo veşartî ye û çareserî DNS-ê navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirtin, ya override-ên Secure DNS-ê porgramê weşandin. Parastina leak-ê DNS didinînin wekî navnetê xizgêrê ISP dikare wekî rêxistinên DNS ji nav tûnela şifrekirî ya VPN geş bikin, hêjî li ser Windows Smart Multi-Homed Name Resolution, trafikên IPv6 ku navbend nakin, DNS-ê DHCP ku ji roterê digirt</p>
+        </details>
+        <details>
+          <summary>Server-ê DNS-ê min biguherîne dikare internet-ê zîtr bike an ping-ê gaming-ê kêm bike?</summary>
+          <p>Li ser gotinê ji bo serwerê DNSê zêde bi xweşî ji alîyê 1.1.1.1 yê 8.8.8.8, gotarên peyda kirina websîte û awîra destpêkê wekî xweş dibin, ji ber ku giranîya navê-peyda (name-resolution) bidawîye piştî ku rêvebîna gotinê dikare bi xweşî bibin. Ev bandwîthê raw download Mbpsê nêzîk dikare û pingê hêjmarê wekî xweş nake ji bo gotinê hêjmarê wekî xweş, ji ber ku klîyentê gotinê hêjî bi IPê serwerê gotinê re bibijîne.</p>
+        </details>
+        <details>
+          <summary>DNS-over-HTTPS (DoH) û Android Private DNS (DoT) çêdike queries-ên min?</summary>
+          <p>DNSê rastên xweşî (Traditional UDP port 53) navên domenê bi xweşî (plaintext) kirin, ku operatêrên Wi-Fi yê naverê û ISP dikarin bibin û biguherrin. DNS-over-HTTPS (DoH, port 443) û Private DNS yê Androidê ku DNS-over-TLS (DoT, port 853) tê, gotarên DNS ji bo gotinê hêjmarê wekî xweş bibin, ku ji bo gotinê hêjmarê wekî xweş bibin û gotinê hêjmarê wekî xweş bibin.</p>
+        </details>
+        <details>
+          <summary>Çêndî dem hene ji bo propagation-ê DNS paşî biguherînin A, MX, CNAME, û TXT records?</summary>
+          <p>Gorîngirîyên DNS ji aliyê amûrê xwe (TTL) re ji bo herî jîyana navnetewîkî hatiye xistin, ji 5 minîtek (300s) ta 24 saet (86400s), herduha îro çareserkên navnetewîkî navnetewîkî jîyana 15 ta 60 minîtek hene. Tabê Propagation bixwîne ji bo bibînî hevpeyvîkirina jîyana sê çareserkê navnetewîkî DoH.</p>
+        </details>
+        <details>
+          <summary>Li vir dikarin DNS cache bikevin û reset bikin, ji bo ku webeynên xwe bibin ke naverokên xwe nakin?</summary>
+          <p>Li Windows 11/10, Command Prompt vekir û `ipconfig /flushdns` bihere. Li macOS, `sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder` bihere. Li Linux bi systemd-resolved, `sudo resolvectl flush-caches` bihere. Li Chrome an Edge, `chrome://net-internals/#dns` vekir û li Clear host cache klik bike. Li telefonan jî, ji bo deh lêkdan Mode Hevrav vekir û paşê biçûkkir vekir.</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% DNS-over-HTTPS (RFC 8484) û WebRTC ICE checks ji bo browserê: loggingê hêjê ne, hêjê kirinê ne.</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyDNS</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser DNS Resolver, Leak Test &amp; DoH Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/dns-modes.js" defer></script>
+  <script src="/assets/js/dns-engine.js" defer></script>
+</body>
+</html>

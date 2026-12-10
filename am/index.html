@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="am" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>የእኔ DNS ምንድል? የእኔ DNS ሰርቨር ያረጋግጡ፣ ልብ ማስታወቂያ እና DoH ፍጥነት</title>
+  <meta name="description" content="አሁን የሚጠቀሙትን DNS ሰርቨር ይክሱ። ወዲያዊ የአሳሳይ አሳሳይ DNS ሪሶልቨር ምልክት፣ DNS እና WebRTC ልብ ማስታወቂያ ምልክት፣ ቀጥታ DoH ፍጥነት ምዘና፣ A/MX/TXT ፍለጋ እና የኦፕሬቲንግ ሲስተም ትዕዛዞች።">
+  <meta name="theme-color" content="#f9fafb">
+  <link rel="canonical" href="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="en" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismydns.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismydns.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismydns.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismydns.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismydns.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismydns.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismydns.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismydns.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismydns.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismydns.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismydns.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismydns.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismydns.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismydns.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismydns.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismydns.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismydns.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismydns.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismydns.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismydns.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismydns.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismydns.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismydns.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismydns.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismydns.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismydns.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismydns.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismydns.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismydns.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismydns.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismydns.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismydns.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismydns.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismydns.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismydns.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismydns.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismydns.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismydns.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismydns.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismydns.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismydns.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismydns.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismydns.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismydns.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismydns.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismydns.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismydns.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismydns.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismydns.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismydns.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismydns.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismydns.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismydns.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismydns.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismydns.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismydns.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismydns.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismydns.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismydns.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismydns.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismydns.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismydns.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismydns.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismydns.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="የእኔ DNS ምንድል? የእኔ DNS ሰርቨር ያረጋግጡ፣ ልብ ማስታወቂያ እና DoH ፍጥነት">
+  <meta property="og:description" content="አሁን የሚጠቀሙትን DNS ሰርቨር ይክሱ። ወዲያዊ የአሳሳይ አሳሳይ DNS ሪሶልቨር ምልክት፣ DNS እና WebRTC ልብ ማስታወቂያ ምልክት፣ ቀጥታ DoH ፍጥነት ምዘና፣ A/MX/TXT ፍለጋ እና የኦፕሬቲንግ ሲስተም ትዕዛዞች።">
+  <meta property="og:url" content="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <meta property="og:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="የእኔ DNS ምንድል? የእኔ DNS ሰርቨር ያረጋግጡ፣ ልብ ማስታወቂያ እና DoH ፍጥነት">
+  <meta name="twitter:description" content="አሁን የሚጠቀሙትን DNS ሰርቨር ይክሱ። ወዲያዊ የአሳሳይ አሳሳይ DNS ሪሶልቨር ምልክት፣ DNS እና WebRTC ልብ ማስታወቂያ ምልክት፣ ቀጥታ DoH ፍጥነት ምዘና፣ A/MX/TXT ፍለጋ እና የኦፕሬቲንግ ሲስተም ትዕዛዞች።">
+  <meta name="twitter:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233730a3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='19' fill='none' stroke='%232dd4bf' stroke-width='3.5'/%3E%3Cpath d='M14 25h36M14 39h36' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='49' cy='15' r='5.5' fill='%232dd4bf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismydns.maharashtraboardsolutions.net/#website", "name": "WhatIsMyDNS", "url": "https://whatismydns.maharashtraboardsolutions.net/", "inLanguage": "am"}, {"@type": "ImageObject", "@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/am/#webpage", "url": "https://whatismydns.maharashtraboardsolutions.net/am/", "name": "የእኔ DNS ምንድል? የእኔ DNS ሰርቨር ያረጋግጡ፣ ልብ ማስታወቂያ እና DoH ፍጥነት", "inLanguage": "am", "isPartOf": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "አሁን የሚጠቀሙትን DNS ሰርቨር ይክሱ። ወዲያዊ የአሳሳይ አሳሳይ DNS ሪሶልቨር ምልክት፣ DNS እና WebRTC ልብ ማስታወቂያ ምልክት፣ ቀጥታ DoH ፍጥነት ምዘና፣ A/MX/TXT ፍለጋ እና የኦፕሬቲንግ ሲስተም ትዕዛዞች።"}, {"@type": "BreadcrumbList", "@id": "https://whatismydns.maharashtraboardsolutions.net/am/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "መነሻ", "item": "https://whatismydns.maharashtraboardsolutions.net/am/"}]}, {"@type": "WebApplication", "@id": "https://whatismydns.maharashtraboardsolutions.net/am/#app", "name": "የእኔ DNS ምንድል? ወዲያዊ DNS ሰርቨር፣ ልብ ማስታወቂያ እና ፍጥነት ምልክት", "url": "https://whatismydns.maharashtraboardsolutions.net/am/", "inLanguage": "am", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "አሁን የሚጠቀሙትን DNS ሰርቨር ይክሱ። ወዲያዊ የአሳሳይ አሳሳይ DNS ሪሶልቨር ምልክት፣ DNS እና WebRTC ልብ ማስታወቂያ ምልክት፣ ቀጥታ DoH ፍጥነት ምዘና፣ A/MX/TXT ፍለጋ እና የኦፕሬቲንግ ሲስተም ትዕዛዞች።"}, {"@type": "HowTo", "@id": "https://whatismydns.maharashtraboardsolutions.net/am/#howto", "name": "DNS ስርጭትዎን እንዴት ለማረጋገጥ እና ሊኪዎችን በ 3 ደረጃ ለማዘጋጀት እንዴት እንደሚያደርጉ", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "ስልጣን ስርጭትና ሊኪ ቪውዎችን በገጠመው ገጽ ላይ ለማረጋገጥ ይዘጋጁ፣ የአስገባው ሪዝልብር IP፣ የላይ ጥበብ የሚያገኘው የኢንተርኔት አገልግሎት አካባቢ፣ እና EDNS ክልንት የስባት ሁኔታን ለማረጋገጥ ይዘጋጁ።"}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "VPN በማጠናቀሙ ጊዜ፣ ሁሉም ሶስት ፕሮብዎችና WebRTC ICE የአስተዳደር ምልክቶች የሚረዳዱትን የተዋረዱ የተቋረጡ ተስማሚያ ተስማሚያን ለማረጋገጥ ይዘጋጁ።"}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "የአካባቢ ውስጥ የሚያስቀምጥ DoH ስርጭትን ለማረጋገጥ DNS የስፋት ስርጭት ወደሚያህል ስርጭት ይዘጋጉ፣ በኋላ ከ Check & Change DNS የማዘጋጀት እና የማስቀመጥ የተሳሰቡ መታወቂያዎችን ይዘጋጉ።"}]}, {"@type": "FAQPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/am/#faq", "mainEntity": [{"@type": "Question", "name": "የእኔ አሁን ያለው DNS አገልጋይ ነው ማንበት? የ DNS መፍሰስ ወይም ተያዘን እንደሆነ እንዴት ካረጋገጠው?", "acceptedAnswer": {"@type": "Answer", "text": "ገጠመው በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋ"}}, {"@type": "Question", "name": "ለግልጽነት 1.1.1.1 (Cloudflare) እና 8.8.8.8 (Google) የትኛው ፈጣን እና ደህንነት ያለው ነው?", "acceptedAnswer": {"@type": "Answer", "text": "የ Cloudflare 1.1.1.1 እና የ Google 8.8.8.8 ሁለቱም ደህንነት ያላቸው፣ በ anycast መርጃ የሚመራ የሕዝብ DNS መፍታትኪያዎች በከፍተኛ አገልግሎት መጠን እና በ DNSSEC ማረጋገጫ የታቀዳሉ። Cloudflare 1.1.1.1 የ EDNS Client Subnet መረጃን ያጠፋል እና ለተጨማሪ ግልጽነት የ24 ሰዓት የመዝገብ ጽዳት ያስገባል፤ Google 8.8.8.8 ደግሞ የ CDN አካባቢነትንና የግል ስርዓተ ተነጻጻርነትን ያከልላል። የቦታዎችን ዝቅተኛ መዘግየት ለመለካት የእኛን Live DNS Speed Test ያሂዱ።"}}, {"@type": "Question", "name": "በ Windows 11 (cmd), Mac, Linux, Android እና iPhone ላይ የ DNS ቅንብሮችን እንዴት ካረጋገጠው?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11 ውስጥ Command Prompt አገልግሎት አድርግ ipconfig /all | findstr /i \"DNS Servers\". macOS Terminal አገልግሎት አድርግ scutil --dns. Linux አገልግሎት አድርግ resolvectl status. Android አገልግሎት አድርግ Settings > Network & internet > Private DNS, በ iPhone ተጠቃሚ ይጠቀሙ Settings > Wi-Fi > (i) > Configure DNS, ወይም WhatIsMyDNS አገልግሎት በማንኛውም ሞባይል ብረት ይከተሉ ድረስ የአስገዳይ ስርዓትዎን በልዩ ጊዜ ይፈቀዱት።"}}, {"@type": "Question", "name": "በ VPN በተጫወቀ ሁኔታ የብራውሰር የ ISP ንዝራይ አድራሻዎችን ለምን ያሳያል?", "acceptedAnswer": {"@type": "Answer", "text": "በ VPN በተገለጠ ሁኔታ ውስጥ ISP DNS ሪዝብብር መሆኑ ይልቅ ማስታወቂያ ነው፣ ይህ ስለሚከተሉት የ DNS ጥያቄዎች የ VPN የዘላለም ተስፋ ተስማሚያ እንደሚያስቀምጡ ነው፤ በተቆራረረ ሁኔታ የ Windows Smart Multi-Homed Name Resolution ወይም የተቀረቡ የ IPv6 ትራፊክ፣ የሩተር የተቀረቡ DHCP DNS ወይም የብረቶች Secure DNS የሚያስቀምጡ ማስታወቂያ ነው። በ VPN አፕሊኬሽን ውስጥ DNS የማስታወቂያ አስተዳዳሪን አድርጉ፣ በ VPN እንደሚያገኙት እንደሚከተሉት IPv6 ንክልትን አስቀድሞ አድርጉ፣ እና 3x Leak Check እንደሚያስቀምጡ ይሞክሩ።"}}, {"@type": "Question", "name": "የ DNS አገልጋይን መቀየር የኢንተርኔት ፍጥነትን ማሻሻል ወይም የጨዋታ ፒንግን መቀነስ ይችላል?", "acceptedAnswer": {"@type": "Answer", "text": "ወደ 1.1.1.1 ወይም 8.8.8.8 የሚሳል ፈጣን DNS ሰርቨር ሲቀይር የመጀመሪያ ድረ-ገጽ ማስተማርና የገጹ መጀመሪያ ጊዜ በመቀነስ ይፈጥናል። ምንም ነገር የንድፍ ማስተናገጥ ዘግይቶ ከግንኙነት ከመከፈት በፊት የሚከሰት ዘግይት አይጨምርም። የጨዋታ ደንበኛዎ አስቀድሞ ወደ ማጭተና ሰርቨር IP ሲገናኝ የውሂት የአውራሻ ማውረድ Mbps ኃይልን አያሳድግም፤ ስልክን የሚያስቀምጥ በጨዋታ ውስጥ ping አይቀንስም።"}}, {"@type": "Question", "name": "DNS-over-HTTPS (DoH) እና Android Private DNS (DoT) ጥያቄዎችን እንዴት ይጠብቃሉ?", "acceptedAnswer": {"@type": "Answer", "text": "የተመረጠ UDP port 53 DNS የድር ስሞችን በተረጋገጥ ይላላል፣ የአገልግሎት የውጭ ስርዓት እና ISP ማህበረሰቦች ይረዳና ይለዋል። DNS-over-HTTPS (DoH, port 443) እና Android Private DNS የሚጠቀሙትን DNS-over-TLS (DoT, port 853) የሚለው መረጃ መስመሽ የሚያደርጉትን መስመሽ ይረዳና ይለዋል።"}}, {"@type": "Question", "name": "ከ A, MX, CNAME ወይም TXT መዝገቦች መቀየር በኋላ DNS ምላሽ ለመስፋት ሙሉ ጊዜ ይወስዳል?", "acceptedAnswer": {"@type": "Answer", "text": "አዲስ DNS ታሪክህን ተለይ ነበር፣ እንደሚለው ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነ"}}, {"@type": "Question", "name": "ድር ገጾች አይተሉም በጣም ጊዜ የድር ገጾች ክፍትል አድርገው ለማዘጋጀት እንዴት እንደሚያደርግ እንደሚከተሉት ይሞክሩ?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11/10 ውስጥ Command Prompt ን ክፍል አንድ አድርግ እና ipconfig /flushdns አስቀምጥ። macOS ውስጥ sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder አስቀምጥ። Linux ከመስመር systemd-resolved ውስጥ sudo resolvectl flush-caches አስቀምጥ። Chrome ወይም Edge ውስጥ chrome://net-internals/#dns ክፍል አንድ አድርግ እና Clear host cache አስቀምጥ። በስልጠናዎች ውስጥም Airplane Mode ን ለአምስት ሰከንድ አድርጋለሁ ይሞክሩ።"}}]}]}</script>
+</head>
+<body data-default-mode="mydns">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/am/" class="brand" aria-label="WhatIsMyDNS Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><ellipse cx="16" cy="16" rx="5.5" ry="12" stroke="#0f766e" stroke-width="1.9"/><path d="M5 12h22M5 20h22" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="8" r="3" fill="#0f766e"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyDNS</strong>
+          <small>ወዲያዊ DNS ሪሶልቨር፣ ልብ ማስታወቂያ እና DoH ፍጥነት ምልክት</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/am/" aria-current="page">መነሻ</a>
+        <a href="/tools/">DNS መሳሪያዎች</a>
+        <a href="#guide">መመሪያ</a>
+        <a href="/contact/">ያግኙን</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am" selected>አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/am/">መነሻ</a>
+      <a href="/tools/">DNS መሳሪያዎች</a>
+      <a href="#guide">መመሪያ</a>
+      <a href="/contact/">ያግኙን</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">የእኔ DNS ምንድል? ወዲያዊ DNS ሰርቨር፣ ልብ ማስታወቂያ እና ፍጥነት ምልክት</h1>
+      <p class="hero-subtitle">ንቁ የሪክርሲቭ DNS ሪሶልቨር IP፣ አገልግሎት አቅራቢ ከ 1.1.1.1 / 8.8.8.8 ጋር፣ EDNS ግልጽነት፣ WebRTC ልብ ማስታወቂያ እና ቀጥታ DoH መዘግየት በሰከንዶች ይለዩ።</p>
+      <div class="hero-pills" aria-label="Dedicated DNS diagnostic tools">
+        <a href="/dns-leak-test/" class="hero-pill">የድር ገጾች እና የልዩ ተከትል ማረጋገጫ</a>
+        <a href="/dns-speed-test/" class="hero-pill">የድር ገጾች የስፍራ ስራ</a>
+        <a href="/dns-lookup/" class="hero-pill">የድር ገጾች ማረጋገጫ</a>
+        <a href="/dns-propagation-checker/" class="hero-pill">የተለዋዋጭ ስራ</a>
+        <a href="/reverse-dns-lookup/" class="hero-pill">የተቀረቡ PTR</a>
+        <a href="/how-to-check-and-change-dns/" class="hero-pill">የድር ገጾች ማረጋገጫ እና ማስቀመጥ</a>
+      </div>
+    </div>
+
+    <section id="dnsConsole" class="console-card" data-default-mode="mydns" aria-label="Interactive DNS Resolver, Leak Test, Speed Benchmark and Lookup Console">
+      <div class="mode-tabs" role="tablist" aria-label="DNS diagnostic modes">
+        <button type="button" class="mode-tab active" data-mode="mydns" role="tab" aria-selected="true">የድር ገጾች እና የልዩ ተከትል ማረጋገጫ</button>
+        <button type="button" class="mode-tab" data-mode="speed" role="tab" aria-selected="false">የድር ገጾች የስፍራ ስራ</button>
+        <button type="button" class="mode-tab" data-mode="lookup" role="tab" aria-selected="false">የድር ገጾች ማረጋገጫ</button>
+        <button type="button" class="mode-tab" data-mode="propagation" role="tab" aria-selected="false">የተለዋዋጭ ስራ</button>
+        <button type="button" class="mode-tab" data-mode="reverse" role="tab" aria-selected="false">የተቀረቡ PTR</button>
+        <button type="button" class="mode-tab" data-mode="osguide" role="tab" aria-selected="false">የድር ገጾች ማረጋገጫ እና ማስቀመጥ</button>
+      </div>
+
+      <div data-panel="mydns">
+        <div class="panel-head-row">
+          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">የተገኘ የድር ገጾች ማስቀመጥ IP</span>
+            <span id="resolverIpVal" class="metric-value">Detecting...</span>
+            <span id="resolverGeoSub" class="metric-sub">Querying recursive resolver</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">የድር ገጾች የስራ ተወካዮች / ISP</span>
+            <span id="resolverOrgVal" class="metric-value">Detecting...</span>
+            <span class="metric-sub">Detected upstream DNS</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">የአንድነት ስምምነት IP አድራሻ</span>
+            <span id="clientIpVal" class="metric-value">Detecting...</span>
+            <span id="clientLocSub" class="metric-sub">Browser egress IP</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">EDNS ክልልኛ ስህተት</span>
+            <span id="ednsSubnetVal" class="metric-value">Checking...</span>
+            <span id="ednsGeoSub" class="metric-sub">ECS forwarding status</span>
+          </div>
+        </div>
+
+        <div id="leakVerdictBanner" class="verdict-banner" role="status">Querying live recursive DNS resolver and public egress IP...</div>
+
+        <div class="webrtc-box">
+          <div><strong>WebRTC ICE Leak Check:</strong> <span id="webrtcStatusVal" class="status-badge">Ready (Click 3x Check)</span></div>
+          <span id="webrtcIpsVal" class="webrtc-ips">Click 'Re-Run Extended 3x Leak Check' to inspect WebRTC ICE IPv4/IPv6 candidates.</span>
+        </div>
+
+        <div class="action-row">
+          <button id="recheckDnsBtn" type="button" class="btn btn-primary">DNS ይሞክሩ</button>
+          <button id="extendedLeakBtn" type="button" class="btn btn-accent">3x ስህተት ይሞክሩ</button>
+          <button id="copyDiagJsonBtn" type="button" class="btn btn-secondary">የድንስ ዝርዝር ይከተሉ</button>
+        </div>
+
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Probe</th>
+                <th>Resolver IP</th>
+                <th>Provider</th>
+                <th>Geo / Org</th>
+                <th>EDNS Subnet</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="resolverProbeBody">
+              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="speed" hidden>
+        <div class="panel-head-row">
+          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
+        </div>
+        <div class="summary-strip">
+          <button id="runSpeedTestBtn" type="button" class="btn btn-primary">የድንስ ውጤት ይሞክሩ</button>
+          <span id="speedStatusText" style="font-size:0.86rem;color:var(--text-muted);">Measure real HTTPS latency across Cloudflare, Google, Quad9, AdGuard, and Control D from your browser.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>IP</th>
+                <th>Min</th>
+                <th>Avg</th>
+                <th>Latency Bar</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="speedResultsBody">
+              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="lookup" hidden>
+        <div class="panel-head-row">
+          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+        </div>
+        <div class="input-row">
+          <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
+          <button id="runLookupBtn" type="button" class="btn btn-primary">የርዕስ ይፈልጉ</button>
+          <button id="copyLookupJsonBtn" type="button" class="btn btn-secondary">JSON ይከተሉ</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Samples:</span>
+          <button type="button" class="sample-chip" data-domain="example.com">example.com</button>
+          <button type="button" class="sample-chip" data-domain="cloudflare.com">cloudflare.com</button>
+          <button type="button" class="sample-chip" data-domain="google.com">google.com</button>
+          <button type="button" class="sample-chip" data-domain="github.com">github.com</button>
+        </div>
+        <div class="record-pills">
+          <span class="chip-label">Record Type:</span>
+          <button type="button" class="record-pill active" data-rtype="ALL" aria-pressed="true">ALL</button>
+          <button type="button" class="record-pill" data-rtype="A" aria-pressed="false">A</button>
+          <button type="button" class="record-pill" data-rtype="AAAA" aria-pressed="false">AAAA</button>
+          <button type="button" class="record-pill" data-rtype="MX" aria-pressed="false">MX</button>
+          <button type="button" class="record-pill" data-rtype="TXT" aria-pressed="false">TXT</button>
+          <button type="button" class="record-pill" data-rtype="CNAME" aria-pressed="false">CNAME</button>
+          <button type="button" class="record-pill" data-rtype="NS" aria-pressed="false">NS</button>
+          <button type="button" class="record-pill" data-rtype="SOA" aria-pressed="false">SOA</button>
+          <button type="button" class="record-pill" data-rtype="CAA" aria-pressed="false">CAA</button>
+        </div>
+        <div class="summary-strip">
+          <span id="lookupDnssecBadge" class="status-badge">DNSSEC: Pending</span>
+          <span id="lookupSpfBadge" class="status-badge">SPF: Pending</span>
+          <span id="lookupDmarcBadge" class="status-badge">DMARC: Pending</span>
+          <span id="lookupStatusText" style="font-size:0.85rem;color:var(--text-muted);">Enter a domain above and click Lookup Records.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Record Name</th>
+                <th>Type</th>
+                <th>TTL</th>
+                <th>Priority</th>
+                <th>Answer Value</th>
+              </tr>
+            </thead>
+            <tbody id="lookupResultsBody">
+              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="propagation" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+        </div>
+        <div class="input-row">
+          <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
+          <select id="propTypeSelect" class="select-input" aria-label="DNS record type">
+            <option value="A">A (IPv4)</option>
+            <option value="AAAA">AAAA (IPv6)</option>
+            <option value="MX">MX (Mail)</option>
+            <option value="TXT">TXT (SPF/DMARC)</option>
+            <option value="CNAME">CNAME (Alias)</option>
+            <option value="NS">NS (Nameserver)</option>
+          </select>
+          <button id="runPropBtn" type="button" class="btn btn-primary">የተለያየ ሁኔታ ይሞክሩ</button>
+        </div>
+        <div class="summary-strip">
+          <span id="propConsensusBadge" class="status-badge">Consensus: Pending</span>
+          <span id="propStatusText" style="font-size:0.85rem;color:var(--text-muted);">Compare answers concurrently across 6 global DoH resolvers.</span>
+        </div>
+        <div class="prop-track" style="margin-bottom:10px;">
+          <div id="propConsensusBar" class="prop-fill"></div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Resolver</th>
+                <th>Location / IP</th>
+                <th>Status</th>
+                <th>Answers</th>
+                <th>TTL</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="propResultsBody">
+              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="reverse" hidden>
+        <div class="panel-head-row">
+          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+        </div>
+        <div class="input-row">
+          <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
+          <button id="useMyIpBtn" type="button" class="btn btn-secondary">IP ይጠቀሙ</button>
+          <button id="runReverseBtn" type="button" class="btn btn-primary">PTR ይሞክሩ</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">ARPA Pointer:</span>
+          <code id="reverseArpaVal">8.8.8.8.in-addr.arpa</code>
+          <span id="fcrdnsBadge" class="status-badge">FCrDNS: Pending</span>
+          <span id="reverseStatusText" style="font-size:0.85rem;color:var(--text-muted);">Ready for PTR and forward-confirmed reverse DNS check.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IP Address</th>
+                <th>PTR Hostname</th>
+                <th>TTL</th>
+                <th>FCrDNS Status</th>
+              </tr>
+            </thead>
+            <tbody id="reverseResultsBody">
+              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="osguide" hidden>
+        <div class="panel-head-row">
+          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+        </div>
+        <div class="os-controls-grid">
+          <div class="ctrl-box">
+            <label for="osSelect">መስመር / ስስተማሪያ</label>
+            <select id="osSelect">
+              <option value="windows11">Windows 11 / 10</option>
+              <option value="macos">macOS (MacBook / iMac)</option>
+              <option value="linux">Linux (systemd-resolved)</option>
+              <option value="android">Android (Private DNS / DoT)</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="chrome">Chrome / Edge (Secure DNS)</option>
+              <option value="router">Wi-Fi Router (Whole Network)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="dnsPresetSelect">የመስመር DNS አገልግሎት</label>
+            <select id="dnsPresetSelect">
+              <option value="cloudflare">Cloudflare (1.1.1.1)</option>
+              <option value="google">Google Public DNS (8.8.8.8)</option>
+              <option value="quad9">Quad9 Security (9.9.9.9)</option>
+              <option value="adguard">AdGuard DNS (94.140.14.14)</option>
+            </select>
+          </div>
+        </div>
+        <div id="osGuideOutput" class="os-guide-output">Select an OS and DNS provider above to generate copy-ready check, setup, and flush commands.</div>
+      </div>
+
+      <p class="privacy-sla">100% በብራውዘር የሚያስችል DNS-over-HTTPS (RFC 8484) እና WebRTC ICE ማረጋገጫ: ታሪክ የሚሰማርበት አይደለም, የሚያስቀምጥ አይደለም፣</p>
+      <script>window.DNS_CONFIG = {"defaultMode": "mydns", "pageSlug": "/am/", "lang": "am"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">የስፖንሰር / AdSense የሚቀረብ ስፖት (በ-DNS ኮንሶል በታች, የሚያስቀምጥ የሚያስችል ዲዛዞን ስትር)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>«የራስዬን ዲኤንኤስ ምን ነው» ወይም «የራስዬን ዲኤንኤስ አገልጋይ ምን ነው» ብለው ሲፈልጉ ብዙውን ጊዜ የዲሜይን ግርርና ሰነድ አሰራሪ የሆነ የቆረጠ ሠንጠረድ ይከለሳሉ። እስከዚህ ደግሞ የራስዬን ዲኤንኤስ አገልጋይ ምን ነው ብሎ የሚል ጥያቄ ይጠይቃሉ። WhatIsMyDNS የእርስዎን ንቁ የተደጋጋመ ዲኤንኤስ ሪሶልቨቭር አድራሻ ይለያል፣ ጥያቄዎችዎ በኢንተርኔት አገልጋይዎ ወይም በ Cloudflare 1.1.1.1 ፣ Google 8.8.8.8 ፣ Quad9 9.9.9.9 ፣ AdGuard ወይም NextDNS መሣሪያ አገልጋይ እንደሚያልፍ ያሳያል፣ የ EDNS Client Subnet መገለጫዎን ይመርምራል፣ የ DoH ፍጥነት ምርመራ፣ የ DNS ፍለጋ፣ የግርርና እና የ OS ማስተባበሪያ ትዕዛዞችንም በአንድ ንጹህ የብርሃን ቅድሚያ የሚሰራ ቦታ ውስጥ ያቀርባል።</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>የ DNS ሰርቨርዎን ለመፈተሽ፣ ልብ ማስታወቂያን ለመለየት እና DoH ፍጥነት ሙሉ መመሪያ</h2>
+        <div class="aeo-capsule">ገጽ በተመረጠ ጊዜ, WhatIsMyDNS በብዛት አይታረስ ተረጋግዘት እና Cloudflare ኤጅ ተመሳሰል እንደገና ከብርቱዎን በብርዌዝርዎ ላይ ይጠቀሙታል፣ ይህ ለሚኖሩት የ DNS አስተሳሰብ አድራሻ፣ የላክት የአገልግሎት ስርዓት፣ የሕገወጥ የአድራሻና EDNS ክልያን ሰብል ለማስቀመጥ ሁኔታዎችን ይወዳሳል። የተጠቀሙትን አስተሳሰብ በዶን ስርዓትዎ ወይም የየንግስት DNS ቅጽል ቅጽሎች መስመር ይቆማል፣ ጥያቄዎችዎ የደስታ ናቸው ወይም ይሆናሉ ያለምንም እንደሚያደርጉ እንደሚረዳ ይለዋል።</div>
+
+        <h3>1. የእኛዊ የዘላለም DNS ተስፋ ማረጋገጫ እንደሚያደርጉት የስራዎችዎን DNS ሳርቆችን እና EDNS የፍርድ ዕድገትን ማስተካከል</h3>
+        <p>ሁል ጊዜ የሚከፈቱ ድረ-ገጾ በአማርኛ ኦፕሬቲንግ ሲስተም ወይም በአስሳሽ አማርኛ የሚከፈተው ሆኖ የአስታውስ አድራሻ በስም ወደ ተሳሳይ የደረሰ አስታውስ አገልግሎት ይላካል። ይህ የዲኤንሲ አድራሻ የድረ-ገጾ ስሞችን ወደ IPv4 ወይም IPv6 አድራሻዎች ይቀይራል። በደህንነት ምክንያቶች አስሳሽዎች የአካባቢ ኦፕሬቲንግ ሲስተም የሶኬት ሰንጠረዎችን በቀጥታ መጠንቀቅ ስለማይችሉ WhatIsMyDNS በ HTTPS ላይ ልዩ የደረሰ ንዑስ ድረ-ገጽ ይፈታል፤ በዚህም የባለስልመልክና ፕሮብ የሚያገለግለው የትክክለኛው የህዝብ አድራሻ የማንኛውንም ተሳሳይ የዲኤንሲ አገልግሎት የሚያገለግለው የትክክለኛውን የህዝብ አድራሻ ይያያል።</p>
+
+        <h3>2. DNS ለማንኛውም የሚያደርጉት አስተዋጽኦ እና WebRTC IP የሚያስቀምጥ እና የስርቤት ማስቀመጥ እንደሚያደርጉት</h3>
+        <p>VPN አጠቃላይ አይተላለፍም የዲናስ የማህበረሰቦች የማስቀመጥ በየውስጥ የሚሄዱት አይደለም። በ Windows 11, macOS እና የዲባል ስታክ IPv6 ውስጥ የተቀረቡ የንድነጋቸው አድምናት ወይም የስማርት መተግበሪያ ስም የሚያስቀመጥ ይህንን የኢስፒ ሪዝልተር ይላክበት። የዲናስ የማህበረሰቦች የማስቀመጥ በየውስጥ የሚሄዱት አይደለም። በ Windows 11, macOS እና የዲባል ስታክ IPv6 ውስጥ የተቀረቡ የንድነጋቸው አድምናት ወይም የስማርት መተግበሪያ ስም የሚያስቀመጥ ይህንን የኢስፒ ሪዝልተር ይላክበት። የዲናስ የማህበረሰቦች የማስቀመጥ በየውስጥ የሚሄዱት አይደለም። በ Windows 11, macOS እና የዲባል ስታክ IPv6 ውስጥ የተቀረቡ የንድነጋቸው አድምናት ወይም የስማርት መተግበሪያ ስም የሚያስቀመጥ ይህንን የኢስፒ ሪዝልተር ይላክበት። የዲናስ የማህበረሰቦች የማስቀመጥ በየውስጥ የሚሄዱት አይደለም። በ Windows 11, macOS እና የዲባል ስታክ IPv6 ውስጥ የተቀረቡ የንድነጋቸው አድምናት ወይም የስማርት መተግበሪያ ስም የሚያስቀመጥ ይህንን የኢስፒ ሪዝልተር ይላክበት። የዲናስ የማህበረሰቦች የማስቀመጥ በየውስጥ የሚሄዱት አይደለም። በ Windows 11, macOS እና የዲባል ስታክ IPv6 ውስጥ የተቀረቡ የንድነጋቸው አድምናት ወይም የስማርት መተግበሪያ ስም የሚያስ</p>
+
+        <h3>3. የ DNS እንደሚረዳኝ እና ለማለት እና ለማጠናቀም የ Windows 11, Mac, Linux, Android እና iPhone ስርቤት</h3>
+        <p>ከየሚጠቀሙት DNS አገልጋይ አንድ ሲያውቁ ከዘገምነት ISP DNS ወደ የተመለጠ አማርኛ በ HTTPS ላይ የተጠበቀ DNS (DoH) ወደ በ TLS ላይ የተጠበቀ DNS (DoT) መቀየር በሁለት ደቂቃ ያልበለጠ ጊዜ ይከናወናል። ከላይ ያለውን የእኛ የምርመራ እና የ DNS መቀየር ትዕዛዝ ገንቢር ይጠቀሙ ወይም እንደእርስዎ ያለው መድረክ ለማስረጃ ከታች ያለውን ተዛምደን በ ipconfig ፣ scutil ወይም resolvectl በመጠቀም እየሚጠቀሙትን የመፈታት አገልጋይ ይመልከቱ፣ 1.1.1.1 ፣ 8.8.8.8 ፣ 9.9.9.9 ወይም AdGuard DNS ይግቡ፣ እና የቀሩ የአካባቢ DNS መሸጎ ጃናዎችን ያጽዱ።</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyDNS</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>RFC 8484 DoH &amp; WebRTC ICE Diagnostics</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">DNS መሳሪያዎች</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>በተራች ውስጥ ያለው አሳሽ DNS መሣሪያዎች ለፈጣን ኔትወርክ ምርመራ</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>ራስ-ሰራር የ DNS እና EDNS መለያዎ</h3><p>በመጫን ላይ የእርስዎን ንቁ DNS መፍታሪ አድራስ፣ የአገልግሎት አሰጣጥ ስም፣ የመልክዓ አካባቢያዊ ጠርዝጣ፣ የኅዳል ውጣ አድራስ እና የ EDNS Client Subnet ግልጽነትን በራስ-ሰራር ያሳያል።</p></div>
+          <div class="mini-card"><h3>3x የ DNS መፍሰስ እና WebRTC ICE ጥራት መመርመሪያ</h3><p>የ ISP DNS መፍሰስን እና የ WebRTC አድራስ መግለጫን ለመለየት ሦስት ያልተቀመጠ የሰራር ምርመራዎችን እንዲሁም የአሳሽ RTCPeerConnection ICE ምርመራን ያካሂዳል።</p></div>
+          <div class="mini-card"><h3>የቀጥታ አሳሽ DoH ፍጥነት ምዘና</h3><p>በ Cloudflare ፣ Google፣ Quad9 ፣ AdGuard እና Control D መካከል ለእያንዳንዱ አገልግሎት አሰጣጥ ሦስት የቀጥታ HTTPS DNS ጥያቄዎችን በጊዜ ሰማር በመለየት ዝቅተኛ የመዘግየት ጊዜ ያለውን መፍታሪ ያሳያል።</p></div>
+          <div class="mini-card"><h3>DNS ለስልጣን እና ተለዋዋጭ PTR ስህተት</h3><p>A, AAAA, MX, TXT, SPF, DMARC, DNSSEC AD ዓይነት፣ 6-ሪዝልብር ስህተት ተለዋዋጭ እና FCrDNS ተለዋዋጭ PTR ስህተትን በአንድ ኮንሶል ለማረጋገጥ ይዘጋጁ።</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>DNS ስርጭትዎን እንዴት ለማረጋገጥ እና ሊኪዎችን በ 3 ደረጃ ለማዘጋጀት እንዴት እንደሚያደርጉ</h2>
+        <ol>
+          <li>ስልጣን ስርጭትና ሊኪ ቪውዎችን በገጠመው ገጽ ላይ ለማረጋገጥ ይዘጋጁ፣ የአስገባው ሪዝልብር IP፣ የላይ ጥበብ የሚያገኘው የኢንተርኔት አገልግሎት አካባቢ፣ እና EDNS ክልንት የስባት ሁኔታን ለማረጋገጥ ይዘጋጁ።</li>
+          <li>VPN በማጠናቀሙ ጊዜ፣ ሁሉም ሶስት ፕሮብዎችና WebRTC ICE የአስተዳደር ምልክቶች የሚረዳዱትን የተዋረዱ የተቋረጡ ተስማሚያ ተስማሚያን ለማረጋገጥ ይዘጋጁ።</li>
+          <li>የአካባቢ ውስጥ የሚያስቀምጥ DoH ስርጭትን ለማረጋገጥ DNS የስፋት ስርጭት ወደሚያህል ስርጭት ይዘጋጉ፣ በኋላ ከ Check &amp; Change DNS የማዘጋጀት እና የማስቀመጥ የተሳሰቡ መታወቂያዎችን ይዘጋጉ።</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>የንትግራይ ማህበረሰቦችና የህዝብ ተጠቃሚዎች ለምን ይጠቀሙት WhatIsMyDNS</h2>
+        <ul>
+          <li>የአስተዳደር DNS ስርጭትዎን በቀላሉ በላይ እንደሚያደርጉ ይሳተታል፣ በስርጭት ቅጂ ባይኖርበት ወይም በርካታ ምልክት በላይ እንደሚያደርጉ አይደለም።</li>
+          <li>ክልል ብርሃን መጀመሪያ ኔትዎርክ ስላት ኢንተርፌዝ እና የቀላል/ሌሊት ስዊችት፣ የላይ የአድድስ አድራሻ ማስቀመጥ የለው፣ እና RFC 8484 ውይይት ቆርጫ፦ JSON DoH ማረብክት።</li>
+          <li>አንድ 6 ሞድ ስራ ቦታ፦ የውጭ የውርድ ትዕዛዝ ለውጥከት፣ የስፍራ ስታትስ፣ የርክመድ መመሪያ፣ የስራ ስራ፣ የተቀረው PTR መመሪያ፣ እና የኦፒስ ግብዓቶች፦ 72 ቋንቋዎች።</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>የተጠየቁ ጥያቄዎች</h2>
+        <details open>
+          <summary>የእኔ አሁን ያለው DNS አገልጋይ ነው ማንበት? የ DNS መፍሰስ ወይም ተያዘን እንደሆነ እንዴት ካረጋገጠው?</summary>
+          <p>ገጠመው በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋይ በላይ አድራሻ የሚገኘውን DNS ስህተት እና የደረጃ የሚገኘውን DNS የሚገኘውን ተገልጋ</p>
+        </details>
+        <details>
+          <summary>ለግልጽነት 1.1.1.1 (Cloudflare) እና 8.8.8.8 (Google) የትኛው ፈጣን እና ደህንነት ያለው ነው?</summary>
+          <p>የ Cloudflare 1.1.1.1 እና የ Google 8.8.8.8 ሁለቱም ደህንነት ያላቸው፣ በ anycast መርጃ የሚመራ የሕዝብ DNS መፍታትኪያዎች በከፍተኛ አገልግሎት መጠን እና በ DNSSEC ማረጋገጫ የታቀዳሉ። Cloudflare 1.1.1.1 የ EDNS Client Subnet መረጃን ያጠፋል እና ለተጨማሪ ግልጽነት የ24 ሰዓት የመዝገብ ጽዳት ያስገባል፤ Google 8.8.8.8 ደግሞ የ CDN አካባቢነትንና የግል ስርዓተ ተነጻጻርነትን ያከልላል። የቦታዎችን ዝቅተኛ መዘግየት ለመለካት የእኛን Live DNS Speed Test ያሂዱ።</p>
+        </details>
+        <details>
+          <summary>በ Windows 11 (cmd), Mac, Linux, Android እና iPhone ላይ የ DNS ቅንብሮችን እንዴት ካረጋገጠው?</summary>
+          <p>Windows 11 ውስጥ Command Prompt አገልግሎት አድርግ ipconfig /all | findstr /i &quot;DNS Servers&quot;. macOS Terminal አገልግሎት አድርግ scutil --dns. Linux አገልግሎት አድርግ resolvectl status. Android አገልግሎት አድርግ Settings &gt; Network &amp; internet &gt; Private DNS, በ iPhone ተጠቃሚ ይጠቀሙ Settings &gt; Wi-Fi &gt; (i) &gt; Configure DNS, ወይም WhatIsMyDNS አገልግሎት በማንኛውም ሞባይል ብረት ይከተሉ ድረስ የአስገዳይ ስርዓትዎን በልዩ ጊዜ ይፈቀዱት።</p>
+        </details>
+        <details>
+          <summary>በ VPN በተጫወቀ ሁኔታ የብራውሰር የ ISP ንዝራይ አድራሻዎችን ለምን ያሳያል?</summary>
+          <p>በ VPN በተገለጠ ሁኔታ ውስጥ ISP DNS ሪዝብብር መሆኑ ይልቅ ማስታወቂያ ነው፣ ይህ ስለሚከተሉት የ DNS ጥያቄዎች የ VPN የዘላለም ተስፋ ተስማሚያ እንደሚያስቀምጡ ነው፤ በተቆራረረ ሁኔታ የ Windows Smart Multi-Homed Name Resolution ወይም የተቀረቡ የ IPv6 ትራፊክ፣ የሩተር የተቀረቡ DHCP DNS ወይም የብረቶች Secure DNS የሚያስቀምጡ ማስታወቂያ ነው። በ VPN አፕሊኬሽን ውስጥ DNS የማስታወቂያ አስተዳዳሪን አድርጉ፣ በ VPN እንደሚያገኙት እንደሚከተሉት IPv6 ንክልትን አስቀድሞ አድርጉ፣ እና 3x Leak Check እንደሚያስቀምጡ ይሞክሩ።</p>
+        </details>
+        <details>
+          <summary>የ DNS አገልጋይን መቀየር የኢንተርኔት ፍጥነትን ማሻሻል ወይም የጨዋታ ፒንግን መቀነስ ይችላል?</summary>
+          <p>ወደ 1.1.1.1 ወይም 8.8.8.8 የሚሳል ፈጣን DNS ሰርቨር ሲቀይር የመጀመሪያ ድረ-ገጽ ማስተማርና የገጹ መጀመሪያ ጊዜ በመቀነስ ይፈጥናል። ምንም ነገር የንድፍ ማስተናገጥ ዘግይቶ ከግንኙነት ከመከፈት በፊት የሚከሰት ዘግይት አይጨምርም። የጨዋታ ደንበኛዎ አስቀድሞ ወደ ማጭተና ሰርቨር IP ሲገናኝ የውሂት የአውራሻ ማውረድ Mbps ኃይልን አያሳድግም፤ ስልክን የሚያስቀምጥ በጨዋታ ውስጥ ping አይቀንስም።</p>
+        </details>
+        <details>
+          <summary>DNS-over-HTTPS (DoH) እና Android Private DNS (DoT) ጥያቄዎችን እንዴት ይጠብቃሉ?</summary>
+          <p>የተመረጠ UDP port 53 DNS የድር ስሞችን በተረጋገጥ ይላላል፣ የአገልግሎት የውጭ ስርዓት እና ISP ማህበረሰቦች ይረዳና ይለዋል። DNS-over-HTTPS (DoH, port 443) እና Android Private DNS የሚጠቀሙትን DNS-over-TLS (DoT, port 853) የሚለው መረጃ መስመሽ የሚያደርጉትን መስመሽ ይረዳና ይለዋል።</p>
+        </details>
+        <details>
+          <summary>ከ A, MX, CNAME ወይም TXT መዝገቦች መቀየር በኋላ DNS ምላሽ ለመስፋት ሙሉ ጊዜ ይወስዳል?</summary>
+          <p>አዲስ DNS ታሪክህን ተለይ ነበር፣ እንደሚለው ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነበር፣ ተለይ ተለይ እንደሚለው ተለይ ነ</p>
+        </details>
+        <details>
+          <summary>ድር ገጾች አይተሉም በጣም ጊዜ የድር ገጾች ክፍትል አድርገው ለማዘጋጀት እንዴት እንደሚያደርግ እንደሚከተሉት ይሞክሩ?</summary>
+          <p>Windows 11/10 ውስጥ Command Prompt ን ክፍል አንድ አድርግ እና ipconfig /flushdns አስቀምጥ። macOS ውስጥ sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder አስቀምጥ። Linux ከመስመር systemd-resolved ውስጥ sudo resolvectl flush-caches አስቀምጥ። Chrome ወይም Edge ውስጥ chrome://net-internals/#dns ክፍል አንድ አድርግ እና Clear host cache አስቀምጥ። በስልጠናዎች ውስጥም Airplane Mode ን ለአምስት ሰከንድ አድርጋለሁ ይሞክሩ።</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% በብራውዘር የሚያስችል DNS-over-HTTPS (RFC 8484) እና WebRTC ICE ማረጋገጫ: ታሪክ የሚሰማርበት አይደለም, የሚያስቀምጥ አይደለም፣</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyDNS</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser DNS Resolver, Leak Test &amp; DoH Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/dns-modes.js" defer></script>
+  <script src="/assets/js/dns-engine.js" defer></script>
+</body>
+</html>

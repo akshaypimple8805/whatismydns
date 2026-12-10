@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="hy" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Իմ DNS սերվերը ինչ է? Իմ DNS սերվերի ստուգում, leak ստուգում և DoH արագություն</title>
+  <meta name="description" content="Ամենայն DNS սերվերը գտնեք, որը օգտագործում եք այս պահին։ Ամենայն բրաուզեր DNS լուծիչ ստուգում, DNS և WebRTC leak ստուգում, é l ő DoH արագության ստուգում, A/MX/TXT որոնում և OS կարգավորման հրամաններ։">
+  <meta name="theme-color" content="#f9fafb">
+  <link rel="canonical" href="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="en" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismydns.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismydns.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismydns.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismydns.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismydns.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismydns.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismydns.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismydns.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismydns.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismydns.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismydns.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismydns.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismydns.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismydns.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismydns.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismydns.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismydns.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismydns.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismydns.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismydns.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismydns.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismydns.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismydns.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismydns.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismydns.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismydns.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismydns.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismydns.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismydns.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismydns.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismydns.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismydns.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismydns.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismydns.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismydns.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismydns.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismydns.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismydns.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismydns.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismydns.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismydns.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismydns.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismydns.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismydns.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismydns.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismydns.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismydns.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismydns.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismydns.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismydns.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismydns.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismydns.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismydns.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismydns.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismydns.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismydns.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismydns.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismydns.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismydns.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismydns.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismydns.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismydns.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismydns.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismydns.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Իմ DNS սերվերը ինչ է? Իմ DNS սերվերի ստուգում, leak ստուգում և DoH արագություն">
+  <meta property="og:description" content="Ամենայն DNS սերվերը գտնեք, որը օգտագործում եք այս պահին։ Ամենայն բրաուզեր DNS լուծիչ ստուգում, DNS և WebRTC leak ստուգում, é l ő DoH արագության ստուգում, A/MX/TXT որոնում և OS կարգավորման հրամաններ։">
+  <meta property="og:url" content="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <meta property="og:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Իմ DNS սերվերը ինչ է? Իմ DNS սերվերի ստուգում, leak ստուգում և DoH արագություն">
+  <meta name="twitter:description" content="Ամենայն DNS սերվերը գտնեք, որը օգտագործում եք այս պահին։ Ամենայն բրաուզեր DNS լուծիչ ստուգում, DNS և WebRTC leak ստուգում, é l ő DoH արագության ստուգում, A/MX/TXT որոնում և OS կարգավորման հրամաններ։">
+  <meta name="twitter:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233730a3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='19' fill='none' stroke='%232dd4bf' stroke-width='3.5'/%3E%3Cpath d='M14 25h36M14 39h36' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='49' cy='15' r='5.5' fill='%232dd4bf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismydns.maharashtraboardsolutions.net/#website", "name": "WhatIsMyDNS", "url": "https://whatismydns.maharashtraboardsolutions.net/", "inLanguage": "hy"}, {"@type": "ImageObject", "@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/hy/#webpage", "url": "https://whatismydns.maharashtraboardsolutions.net/hy/", "name": "Իմ DNS սերվերը ինչ է? Իմ DNS սերվերի ստուգում, leak ստուգում և DoH արագություն", "inLanguage": "hy", "isPartOf": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "Ամենայն DNS սերվերը գտնեք, որը օգտագործում եք այս պահին։ Ամենայն բրաուզեր DNS լուծիչ ստուգում, DNS և WebRTC leak ստուգում, é l ő DoH արագության ստուգում, A/MX/TXT որոնում և OS կարգավորման հրամաններ։"}, {"@type": "BreadcrumbList", "@id": "https://whatismydns.maharashtraboardsolutions.net/hy/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Գլխավոր", "item": "https://whatismydns.maharashtraboardsolutions.net/hy/"}]}, {"@type": "WebApplication", "@id": "https://whatismydns.maharashtraboardsolutions.net/hy/#app", "name": "Իմ DNS սերվերը ինչ է? Ամենայն DNS սերվեր, leak և արագության ստուգում", "url": "https://whatismydns.maharashtraboardsolutions.net/hy/", "inLanguage": "hy", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Ամենայն DNS սերվերը գտնեք, որը օգտագործում եք այս պահին։ Ամենայն բրաուզեր DNS լուծիչ ստուգում, DNS և WebRTC leak ստուգում, é l ő DoH արագության ստուգում, A/MX/TXT որոնում և OS կարգավորման հրամաններ։"}, {"@type": "HowTo", "@id": "https://whatismydns.maharashtraboardsolutions.net/hy/#howto", "name": "Ինչպես ստուգել ձեր DNS սերվերը և 3 քայլով շտկել արտահոսումները", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "Ստուգեք էջի վերևի My DNS և Leak Check սալիկները՝ ձեր գործող լուծիչի IP-ը, վերևի մատակարարը և EDNS Client Subnet կարգը հաստատելու համար։"}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "Եթե օգտագործում եք VPN, սեղմեք Re-Run Extended 3x Leak Check՝ հաստատելու, որ բոլոր երեք զոնման և WebRTC ICE թեկնածինները համապատասխանում են ձեր սպասված գաղտնագույն ուղին։"}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "Անցնեք DNS Speed Test՝ ձեր տարածքում ամենաարագ DoH սերվերը գտնելու համար, ապա պատճենեք ճշգրիտ կարգավորման հրահանգները և բու fer յի մաքրման հրահանգները Check & Change DNS բաժնից։"}]}, {"@type": "FAQPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/hy/#faq", "mainEntity": [{"@type": "Question", "name": "Ի՞նչ է իմ ընթացիկ DNS սերվերը և ինչպե՞ս ստուգել, թե արդյոք իմ DNS-ը արտահոսում է կամ խոստահում։", "acceptedAnswer": {"@type": "Answer", "text": "WhatIsMyDNS էջը բեռնվելուց հետո դիտեք վերևի Ակտիվ DNS Համալիր IP և DNS Պրովայդեր քարտերը։ Եթե VPN կամ սեփական պրովայդեր՝ օրինակ Cloudflare 1.1.1.1 կամ Quad9 9.9.9.9, էջի վրա է, կտացրեք «Կրկնություն ընդլայնված 3x fuite ստուգում» կոճակը։ Ձեր ISP-ի անունը կամ անպատկելի միացված պրովայդերները տեսնելը DNS fuite կամ ռուտերի վերահսկում է։"}}, {"@type": "Question", "name": "Արդյոք 1.1.1.1 (Cloudflare) կամ 8.8.8.8 (Google) ավելի արագ է և անվտանգ խմբային տվյալների պահպանության համար։", "acceptedAnswer": {"@type": "Answer", "text": "Ե՛ Cloudflare 1.1.1.1-ը, թե Google 8.8.8.8-ը նույնպես անվտանգ են՝ հասցեային ելակետով ուղղություն ունեցող հանրային DNS լուծարիչներ են՝ բարձր հասանելիությամբ և DNSSEC ստուգումով։ Cloudflare 1.1.1.1-ը ջնջում է EDNS Client Subnet տվյալները և համաձայնում է գրառումները 24 ժամյա ընթացքում մաքրելուն՝ ավելի ուժեղ գաղտնիության համար, մինչդեռ Google 8.8.8.8-ը շեշտում է CDN-ի տեղայինությունը և համաշխարհային հետևողությունը։ Գործարկեք մեր Live DNS Speed Test-ը՝ չափելու համար, թե որը ձեր տեղակայումից ավելի ցածր համաշխարհային հայտի ժամանակ է տալիս։"}}, {"@type": "Question", "name": "Ինչպե՞ս ստուգել իմ DNS կարգավորումները Windows 11 (cmd), Mac, Linux, Android և iPhone սարքերում։", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11 Command Prompt-ում գործարկեք ipconfig /all | findstr /i \"DNS Servers\". macOS Terminal-ում գործարկեք scutil --dns. Linux-ում գործարկեք resolvectl status. Android-ում ստուգեք Settings > Network & internet > Private DNS, և iPhone-ում սեղմեք Settings > Wi-Fi > (i) > Configure DNS, կամ բեռնել WhatIsMyDNS ցանկացած բրաուզերում՝ ակտիվ ռեզոլվետը անմիջական հայտնաբերելու համար։"}}, {"@type": "Question", "name": "Ինչո՞ւ իմ զննարկիչը ցույց է տալիս իմ ISP-ի DNS-ը՝ անգամ երբ VPN-ը միացված է։", "acceptedAnswer": {"@type": "Answer", "text": "Ակտիվ VPN-ը,որը ցույց է տալիս ձեր ISP-ի DNS լուծիչը, նշանակում է, որ DNS հարցումները բացահայտվում են կոդավորված VPN ուղիից, որը հաճախ պատճառավորվում է Windows Smart Multi-Homed Name Resolution-ով, ուղղություն չունեցող IPv6 երթասից, ելաստատիչով տրվող DHCP DNS-ով կամ զննարկիչի Secure DNS անլսելու միջամտումներով։ Միացրեք DNS արտահոսության պաշտպանությունը ձեր VPN հավելվածում, անջատեք IPv6-ը, եթե այն չի աջակցվում ձեր VPN-ը, և կրկին կատարեք 3x Leak Check-ը։"}}, {"@type": "Question", "name": "Արդյոք DNS սերվերը փոխելը կարող է բարձրացնել ինտերնետի արագությունը կամ նվազեցնել խաղերի ping-ը։", "acceptedAnswer": {"@type": "Answer", "text": "Արագ դիմացող DNS սերվերին անցնելը, օրինակ 1.1.1.1 կամ 8.8.8.8, արագացնում է կայքի նախնական որոնումները և էջի բացման ժամանակը՝ նվազեցնելով անունների հաստատման համատեղությունը միացումը բացվելուց առաջ։ Դա չի մեծացնում ներբեռնման Mbps հաշվով չորսական հասանելիությունը կամ չի իջեցնում խաղի մշտական հաստատման ping-ը, երբ խաղի հաճախորդն արդեն միացված է մրցահարկի սերվերի IP-ին։"}}, {"@type": "Question", "name": "Ինչպե՞ս DNS-over-HTTPS (DoH)-ը և Android Private DNS (DoT)-ը պաշտպանում են հարցումները։", "acceptedAnswer": {"@type": "Answer", "text": "Ավանդական UDP 53 նորդով DNS-ը տեղեկատուների անունները ուղարկում է պարզ տեքստով, որը տեղական Wi-Fi օպերատորներն ու ISP-ները կարող են կարդալ կամ փոխել։ DNS-over-HTTPS-ը (DoH, 443 նորդ) և Android Private DNS-ը, որն օգտագործում է DNS-over-TLS-ը (DoT, 853 նորդ), կոդավորում են հարցումները ձեր սարքի և հաղորդիչի միջև՝ կանխելով լսումը և ուղիներից կատարվող DNS խառնումները։"}}, {"@type": "Question", "name": "Ինչքան ժամանակ է տևում DNS-ի տարածումը A, MX, CNAME կամ TXT գրառումները փոխելուց հետո։", "acceptedAnswer": {"@type": "Answer", "text": "DNS փոփոխությունները համաշխարհային մակարդակում են տարածվում՝ հին գրառման Ժամանակի կյանքի (TTL) արժեքով, սովորաբար 5 րոպեից (300 վայրկյան) մինչև 24 ժամ (86400 վայրկյան), չնայած ժամանակակից հանրային լուծաչափների մեծ մասը թարմացում են 15-ից 60 րոպեի ընթացքում: Օգնագործեք մեր Propagation ներդիրը՝ վեց անկախ համաշխարհային DoH լուծաչափների միջև կենդանի համաձայնությունը ստուգելու համար:"}}, {"@type": "Question", "name": "Ինչպես մաքրել և վերականգնել DNS կեշը, երբ վեբ կայքերը չեն բեռնվում", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11/10-ում բացեք հրամանային տողատեսակը և գործարկեք ipconfig /flushdns: macOS-ում գործարկեք sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder: Linux-ում systemd-resolved-ով գործարկեք sudo resolvectl flush-caches: Chrome-ում կամ Edge-ում բացեք chrome://net-internals/#dns և սեղմեք Clear host cache, իսկ հեռախոսների վրա միացրեք ուղղաչափի ռեժիմը հինգ վայրկյան համար:"}}]}]}</script>
+</head>
+<body data-default-mode="mydns">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/hy/" class="brand" aria-label="WhatIsMyDNS Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><ellipse cx="16" cy="16" rx="5.5" ry="12" stroke="#0f766e" stroke-width="1.9"/><path d="M5 12h22M5 20h22" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="8" r="3" fill="#0f766e"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyDNS</strong>
+          <small>Ամենայն DNS լուծիչ, leak ստուգում և DoH արագության ստուգում</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/hy/" aria-current="page">Գլխավոր</a>
+        <a href="/tools/">DNS գործիքներ</a>
+        <a href="#guide">Մեկնություն</a>
+        <a href="/contact/">Կապ</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy" selected>Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/hy/">Գլխավոր</a>
+      <a href="/tools/">DNS գործիքներ</a>
+      <a href="#guide">Մեկնություն</a>
+      <a href="/contact/">Կապ</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">Իմ DNS սերվերը ինչ է? Ամենայն DNS սերվեր, leak և արագության ստուգում</h1>
+      <p class="hero-subtitle">Ակտիվ ռեկուրսիվ DNS հաստատում ձեր IP-ն, տեղակալության կամ 1.1.1.1 / 8.8.8.8 մատակարարի տարբերակը, EDNS գաղտնիությունը, WebRTC արտահոսությունը և DoH-ի ուղղակի հեռաշարժը վայրկյաններով:</p>
+      <div class="hero-pills" aria-label="Dedicated DNS diagnostic tools">
+        <a href="/dns-leak-test/" class="hero-pill">Իմ DNS և սնցման ստուգում</a>
+        <a href="/dns-speed-test/" class="hero-pill">DNS արագության ստուգում</a>
+        <a href="/dns-lookup/" class="hero-pill">DNS որոնում</a>
+        <a href="/dns-propagation-checker/" class="hero-pill">Հրապարակում</a>
+        <a href="/reverse-dns-lookup/" class="hero-pill">Հետադարձ PTR</a>
+        <a href="/how-to-check-and-change-dns/" class="hero-pill">DNS ստուգում և փոփոխում</a>
+      </div>
+    </div>
+
+    <section id="dnsConsole" class="console-card" data-default-mode="mydns" aria-label="Interactive DNS Resolver, Leak Test, Speed Benchmark and Lookup Console">
+      <div class="mode-tabs" role="tablist" aria-label="DNS diagnostic modes">
+        <button type="button" class="mode-tab active" data-mode="mydns" role="tab" aria-selected="true">Իմ DNS և սնցման ստուգում</button>
+        <button type="button" class="mode-tab" data-mode="speed" role="tab" aria-selected="false">DNS արագության ստուգում</button>
+        <button type="button" class="mode-tab" data-mode="lookup" role="tab" aria-selected="false">DNS որոնում</button>
+        <button type="button" class="mode-tab" data-mode="propagation" role="tab" aria-selected="false">Հրապարակում</button>
+        <button type="button" class="mode-tab" data-mode="reverse" role="tab" aria-selected="false">Հետադարձ PTR</button>
+        <button type="button" class="mode-tab" data-mode="osguide" role="tab" aria-selected="false">DNS ստուգում և փոփոխում</button>
+      </div>
+
+      <div data-panel="mydns">
+        <div class="panel-head-row">
+          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Ակտիվ DNS լուծիչի IP</span>
+            <span id="resolverIpVal" class="metric-value">Detecting...</span>
+            <span id="resolverGeoSub" class="metric-sub">Querying recursive resolver</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">DNS մատակարող / ISP</span>
+            <span id="resolverOrgVal" class="metric-value">Detecting...</span>
+            <span class="metric-sub">Detected upstream DNS</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Ձեր հանրային IP</span>
+            <span id="clientIpVal" class="metric-value">Detecting...</span>
+            <span id="clientLocSub" class="metric-sub">Browser egress IP</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">EDNS Client Subnet</span>
+            <span id="ednsSubnetVal" class="metric-value">Checking...</span>
+            <span id="ednsGeoSub" class="metric-sub">ECS forwarding status</span>
+          </div>
+        </div>
+
+        <div id="leakVerdictBanner" class="verdict-banner" role="status">Querying live recursive DNS resolver and public egress IP...</div>
+
+        <div class="webrtc-box">
+          <div><strong>WebRTC ICE Leak Check:</strong> <span id="webrtcStatusVal" class="status-badge">Ready (Click 3x Check)</span></div>
+          <span id="webrtcIpsVal" class="webrtc-ips">Click 'Re-Run Extended 3x Leak Check' to inspect WebRTC ICE IPv4/IPv6 candidates.</span>
+        </div>
+
+        <div class="action-row">
+          <button id="recheckDnsBtn" type="button" class="btn btn-primary">Ձեր DNS-ը կրկին ստուգել</button>
+          <button id="extendedLeakBtn" type="button" class="btn btn-accent">Կրկնել ընդլայնված 3x leak ստուգում</button>
+          <button id="copyDiagJsonBtn" type="button" class="btn btn-secondary">Անվտանգական JSON պատճենել</button>
+        </div>
+
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Probe</th>
+                <th>Resolver IP</th>
+                <th>Provider</th>
+                <th>Geo / Org</th>
+                <th>EDNS Subnet</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="resolverProbeBody">
+              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="speed" hidden>
+        <div class="panel-head-row">
+          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
+        </div>
+        <div class="summary-strip">
+          <button id="runSpeedTestBtn" type="button" class="btn btn-primary">Անցնել é l ő DNS արագության ստուգում</button>
+          <span id="speedStatusText" style="font-size:0.86rem;color:var(--text-muted);">Measure real HTTPS latency across Cloudflare, Google, Quad9, AdGuard, and Control D from your browser.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>IP</th>
+                <th>Min</th>
+                <th>Avg</th>
+                <th>Latency Bar</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="speedResultsBody">
+              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="lookup" hidden>
+        <div class="panel-head-row">
+          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+        </div>
+        <div class="input-row">
+          <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
+          <button id="runLookupBtn" type="button" class="btn btn-primary">Փնտրել գրառումներ</button>
+          <button id="copyLookupJsonBtn" type="button" class="btn btn-secondary">JSON պատճենել</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Samples:</span>
+          <button type="button" class="sample-chip" data-domain="example.com">example.com</button>
+          <button type="button" class="sample-chip" data-domain="cloudflare.com">cloudflare.com</button>
+          <button type="button" class="sample-chip" data-domain="google.com">google.com</button>
+          <button type="button" class="sample-chip" data-domain="github.com">github.com</button>
+        </div>
+        <div class="record-pills">
+          <span class="chip-label">Record Type:</span>
+          <button type="button" class="record-pill active" data-rtype="ALL" aria-pressed="true">ALL</button>
+          <button type="button" class="record-pill" data-rtype="A" aria-pressed="false">A</button>
+          <button type="button" class="record-pill" data-rtype="AAAA" aria-pressed="false">AAAA</button>
+          <button type="button" class="record-pill" data-rtype="MX" aria-pressed="false">MX</button>
+          <button type="button" class="record-pill" data-rtype="TXT" aria-pressed="false">TXT</button>
+          <button type="button" class="record-pill" data-rtype="CNAME" aria-pressed="false">CNAME</button>
+          <button type="button" class="record-pill" data-rtype="NS" aria-pressed="false">NS</button>
+          <button type="button" class="record-pill" data-rtype="SOA" aria-pressed="false">SOA</button>
+          <button type="button" class="record-pill" data-rtype="CAA" aria-pressed="false">CAA</button>
+        </div>
+        <div class="summary-strip">
+          <span id="lookupDnssecBadge" class="status-badge">DNSSEC: Pending</span>
+          <span id="lookupSpfBadge" class="status-badge">SPF: Pending</span>
+          <span id="lookupDmarcBadge" class="status-badge">DMARC: Pending</span>
+          <span id="lookupStatusText" style="font-size:0.85rem;color:var(--text-muted);">Enter a domain above and click Lookup Records.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Record Name</th>
+                <th>Type</th>
+                <th>TTL</th>
+                <th>Priority</th>
+                <th>Answer Value</th>
+              </tr>
+            </thead>
+            <tbody id="lookupResultsBody">
+              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="propagation" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+        </div>
+        <div class="input-row">
+          <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
+          <select id="propTypeSelect" class="select-input" aria-label="DNS record type">
+            <option value="A">A (IPv4)</option>
+            <option value="AAAA">AAAA (IPv6)</option>
+            <option value="MX">MX (Mail)</option>
+            <option value="TXT">TXT (SPF/DMARC)</option>
+            <option value="CNAME">CNAME (Alias)</option>
+            <option value="NS">NS (Nameserver)</option>
+          </select>
+          <button id="runPropBtn" type="button" class="btn btn-primary">Ստուգել տարածում</button>
+        </div>
+        <div class="summary-strip">
+          <span id="propConsensusBadge" class="status-badge">Consensus: Pending</span>
+          <span id="propStatusText" style="font-size:0.85rem;color:var(--text-muted);">Compare answers concurrently across 6 global DoH resolvers.</span>
+        </div>
+        <div class="prop-track" style="margin-bottom:10px;">
+          <div id="propConsensusBar" class="prop-fill"></div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Resolver</th>
+                <th>Location / IP</th>
+                <th>Status</th>
+                <th>Answers</th>
+                <th>TTL</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="propResultsBody">
+              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="reverse" hidden>
+        <div class="panel-head-row">
+          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+        </div>
+        <div class="input-row">
+          <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
+          <button id="useMyIpBtn" type="button" class="btn btn-secondary">Քաղաքացիր իմ IP-ը</button>
+          <button id="runReverseBtn" type="button" class="btn btn-primary">Ստուգել PTR գրառում</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">ARPA Pointer:</span>
+          <code id="reverseArpaVal">8.8.8.8.in-addr.arpa</code>
+          <span id="fcrdnsBadge" class="status-badge">FCrDNS: Pending</span>
+          <span id="reverseStatusText" style="font-size:0.85rem;color:var(--text-muted);">Ready for PTR and forward-confirmed reverse DNS check.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IP Address</th>
+                <th>PTR Hostname</th>
+                <th>TTL</th>
+                <th>FCrDNS Status</th>
+              </tr>
+            </thead>
+            <tbody id="reverseResultsBody">
+              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="osguide" hidden>
+        <div class="panel-head-row">
+          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+        </div>
+        <div class="os-controls-grid">
+          <div class="ctrl-box">
+            <label for="osSelect">Սարքեր / Գործողական համակարգ</label>
+            <select id="osSelect">
+              <option value="windows11">Windows 11 / 10</option>
+              <option value="macos">macOS (MacBook / iMac)</option>
+              <option value="linux">Linux (systemd-resolved)</option>
+              <option value="android">Android (Private DNS / DoT)</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="chrome">Chrome / Edge (Secure DNS)</option>
+              <option value="router">Wi-Fi Router (Whole Network)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="dnsPresetSelect">Հետաքրքիր DNS մատակարարի</label>
+            <select id="dnsPresetSelect">
+              <option value="cloudflare">Cloudflare (1.1.1.1)</option>
+              <option value="google">Google Public DNS (8.8.8.8)</option>
+              <option value="quad9">Quad9 Security (9.9.9.9)</option>
+              <option value="adguard">AdGuard DNS (94.140.14.14)</option>
+            </select>
+          </div>
+        </div>
+        <div id="osGuideOutput" class="os-guide-output">Select an OS and DNS provider above to generate copy-ready check, setup, and flush commands.</div>
+      </div>
+
+      <p class="privacy-sla">100% բրաուզերային DNS-over-HTTPS (RFC 8484) և WebRTC ICE ստուգումներ: զրո պատմության գրանցում, զրո տեղադրում պահանջվում է։</p>
+      <script>window.DNS_CONFIG = {"defaultMode": "mydns", "pageSlug": "/hy/", "lang": "hy"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">Սպոնսոր / AdSense պատրաստ տեղ (DNS կոնսոլի ներքև, զրո լայաուտի տեղափոխում)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>Ձեր DNS-ը կամ DNS սերվերը որոնելիս սովորաբար դ omans ի տարածման աղյուսակներ են բացել, որոնք մնանում են դատարկ դ omans ը մուտքագրելուց հետո, կամ տերմինալի սև թևեր, որոնք չունեն î ndirection։ WhatIsMyDNS անմիջապես հայտնում է ձեր ակտիվ ռեկուրսիվ DNS սերվերի IP-ը, որոշում է, որ ձեր հարցերը անցնում են ձեր ISP-ի կամ Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9, AdGuard կամ NextDNS հանրային մատակարարի միջոցով, ստուգում է EDNS Client Subnet-ի բացառությունը, և միասին տեղադրում է DoH արագության ստուգում, DNS որոնում, տարածում և OS կարգավորման հրամանները մեկ մաքուր Light-առաջ աշխատավայրում։</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>Իմ DNS սերվերի ստուգում, leak հայտնաբերություն և DoH արագության ամբողջական ուղեցույց</h2>
+        <div class="aeo-capsule">Փակել էջը, WhatIsMyDNS հարցում է քաշված չէրական ռեկուրսիվ ստուգում և Cloudflare=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge=edge</div>
+
+        <h3>1. Ինքներինքնական DNS ստուգիչը ինչպես է հայտնաբերում ձեր ակտիվ DNS սերվերը և EDNS գաղտնակությունը</h3>
+        <p>Ամեն անգամ, երբ բացում եք կայք, ձեր օպերացիոն համակարգը կամ զննարկիչը հոստնամունը հանձնում է ռեկուրսիվ DNS լուծողին, որը տիրունական անունները վերածում է IPv4 կամ IPv6 հասցեների։ Քանի որ զննարկիչները անվտանգության պատճառով չեն կարող ուղղակի կարդալ տեղական ՕՀ սոկետների աղյուսափները, WhatIsMyDNS-ը HTTPS-ի միջոցով լուծում է պատահով ընտրված ենթադիրը, որպեսզի լիազորող հետախուզիչը տեսնի ձեր հարցումն մշակող ռեկուրսիվ DNS սերվերի ճշգրիտ հանրային IP հասցեն։</p>
+
+        <h3>2. Ինչպես հայտնել DNS leak, WebRTC IP բացահայտում և resolver hijacking</h3>
+        <p>VPN-ը գործարկելը ինքնաբարձակ չի ուղղում DNS հարցումները գաղտնագույն ուղիով անցնել: Windows 11, macOS և երկկողմանուն IPv6 ցանցերի դեպքում սխալ կարգավորված ցանցային ադապտերը կամ Smart Multi-Homed Name Resolution-ը դեռ կարող են DNS հարցումները ուղղակիորեն ուղարկել ձեր ISP-ի լուծիչին, մինչ վեբ երթահանությունը դուրս է գալիս VPN այլակետի միջոցով: Re-Run Extended 3x Leak Check կոճակներին սեղմելը կատարում է երեք նոր, քեշե չլիցված որոնում՝ զուգահեռ կենդանի WebRTC ICE թեկնածի սկանով, որպեսզի միանգամին բացաձայն հայտաբերեք split-DNS արտահոսքերը և դիտարկիչի IP անհամապատասխանությունները:</p>
+
+        <h3>3. Ինչպես ստուգել, փոխել և.flush DNS Windows 11, Mac, Linux, Android և iPhone վրա</h3>
+        <p>Երբ գիտեք, թե որ DNS սերվերն եք օգտագործում, դանդաղ ISP DNS-ից անցնելու կոդավորված DNS-over-HTTPS (DoH) կամ DNS-over-TLS (DoT) վերաբերյալ տատիվ է պահանջում երկու րոպեից քիչ։ Օգտագործեք մեր վերևի Check &amp; Change DNS հրամանների կառուցիչը կամ համապատասխանեք ձեր հարթակին ներքև՝ ձեր ակտիվ լուծիչը ստուգելու համար ipconfig, scutil կամ resolvectl հրամաններով, կիրառեք 1.1.1.1, 8.8.8.8, 9.9.9.9 կամ AdGuard DNS, ապա մաքրեք տեղային DNS պահոցի հին գրառումները։</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyDNS</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>RFC 8484 DoH &amp; WebRTC ICE Diagnostics</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">DNS գործիքներ</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>Ներդրված բրաուզերի DNS գործիքներ արագ ցանցի տխուկագրման համար</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>Ավտոմատ ռեկուրսիվ DNS և EDNS դետեկտոր</h3><p>Ներբեռնման ժամանակ ինքնաշխատ հայտնաբերում է ձեր ակտիվ DNS լուծիչի IP-ն, մատակարարի անունը, տարածաշրջային եզրագիծը, հանրային ելքային IP-ն և EDNS Client Subnet գաղտնակությունը։</p></div>
+          <div class="mini-card"><h3>3x DNS leak և WebRTC ICE օդիտոր</h3><p>Կատարում է երեք չ-cache ռեկուրսիվ ստուգում և բրաուզերի RTCPeerConnection ICE ստուգում, որպեսզի հայտնի ISP DNS leak և WebRTC IP բացահայտում։</p></div>
+          <div class="mini-card"><h3>Անլայն բրաուզերի DoH արագության բենչմարք</h3><p>Կատարում է երեք կենդանի HTTPS DNS հարցում յուրաքանչյուր մատակարարի համար Cloudflare-ի, Google-ի, Quad9-ի, AdGuard-ի և Control D-ի մոտ, որպեսզի հայտնաբերի ձեր ամենացած ուշադրությամբ լուծիչը։</p></div>
+          <div class="mini-card"><h3>DNS որոշում, տարածում և հակառակ PTR</h3><p>Մեկ վահանակում ստուգեք A, AAAA, MX, TXT, SPF, DMARC, DNSSEC AD դրոշնշանները, 6 լուծիչի տարածման համաձայնությունը և FCrDNS հակառակ PTR գրառումները։</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Ինչպես ստուգել ձեր DNS սերվերը և 3 քայլով շտկել արտահոսումները</h2>
+        <ol>
+          <li>Ստուգեք էջի վերևի My DNS և Leak Check սալիկները՝ ձեր գործող լուծիչի IP-ը, վերևի մատակարարը և EDNS Client Subnet կարգը հաստատելու համար։</li>
+          <li>Եթե օգտագործում եք VPN, սեղմեք Re-Run Extended 3x Leak Check՝ հաստատելու, որ բոլոր երեք զոնման և WebRTC ICE թեկնածինները համապատասխանում են ձեր սպասված գաղտնագույն ուղին։</li>
+          <li>Անցնեք DNS Speed Test՝ ձեր տարածքում ամենաարագ DoH սերվերը գտնելու համար, ապա պատճենեք ճշգրիտ կարգավորման հրահանգները և բու fer յի մաքրման հրահանգները Check &amp; Change DNS բաժնից։</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>Ինչու են ցանցային ինժեներն ու առօրյա օգտատերերը վստահում WhatIsMyDNS-ին</h2>
+        <ul>
+          <li>Ցույց է տալիս ձեր իրական ռեկուրսիվ DNS լուծիչը էջի վերևում՝ անմիջապես ծալված տարածման ձևերի և չմշակված մոնոսպայն տվյալների փոխարեն։</li>
+          <li>Ձ ady/գիշեր փոխարկիչով մաքուր լուսավոր ինտերֆեյս, վերևի Armenia:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void:void</li>
+          <li>Միասնական 6 ռեժիմով աշխատանքային տարածք՝ ներռուկային բաժանացման գործիքներով DNS Leak Test, Speed Test, Record Lookup, Propagation, Reverse PTR և OS Guides բաժիններում՝ 72 լեզուով։</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>Հաճախ տրվող հարցեր</h2>
+        <details open>
+          <summary>Ի՞նչ է իմ ընթացիկ DNS սերվերը և ինչպե՞ս ստուգել, թե արդյոք իմ DNS-ը արտահոսում է կամ խոստահում։</summary>
+          <p>WhatIsMyDNS էջը բեռնվելուց հետո դիտեք վերևի Ակտիվ DNS Համալիր IP և DNS Պրովայդեր քարտերը։ Եթե VPN կամ սեփական պրովայդեր՝ օրինակ Cloudflare 1.1.1.1 կամ Quad9 9.9.9.9, էջի վրա է, կտացրեք «Կրկնություն ընդլայնված 3x fuite ստուգում» կոճակը։ Ձեր ISP-ի անունը կամ անպատկելի միացված պրովայդերները տեսնելը DNS fuite կամ ռուտերի վերահսկում է։</p>
+        </details>
+        <details>
+          <summary>Արդյոք 1.1.1.1 (Cloudflare) կամ 8.8.8.8 (Google) ավելի արագ է և անվտանգ խմբային տվյալների պահպանության համար։</summary>
+          <p>Ե՛ Cloudflare 1.1.1.1-ը, թե Google 8.8.8.8-ը նույնպես անվտանգ են՝ հասցեային ելակետով ուղղություն ունեցող հանրային DNS լուծարիչներ են՝ բարձր հասանելիությամբ և DNSSEC ստուգումով։ Cloudflare 1.1.1.1-ը ջնջում է EDNS Client Subnet տվյալները և համաձայնում է գրառումները 24 ժամյա ընթացքում մաքրելուն՝ ավելի ուժեղ գաղտնիության համար, մինչդեռ Google 8.8.8.8-ը շեշտում է CDN-ի տեղայինությունը և համաշխարհային հետևողությունը։ Գործարկեք մեր Live DNS Speed Test-ը՝ չափելու համար, թե որը ձեր տեղակայումից ավելի ցածր համաշխարհային հայտի ժամանակ է տալիս։</p>
+        </details>
+        <details>
+          <summary>Ինչպե՞ս ստուգել իմ DNS կարգավորումները Windows 11 (cmd), Mac, Linux, Android և iPhone սարքերում։</summary>
+          <p>Windows 11 Command Prompt-ում գործարկեք ipconfig /all | findstr /i &quot;DNS Servers&quot;. macOS Terminal-ում գործարկեք scutil --dns. Linux-ում գործարկեք resolvectl status. Android-ում ստուգեք Settings &gt; Network &amp; internet &gt; Private DNS, և iPhone-ում սեղմեք Settings &gt; Wi-Fi &gt; (i) &gt; Configure DNS, կամ բեռնել WhatIsMyDNS ցանկացած բրաուզերում՝ ակտիվ ռեզոլվետը անմիջական հայտնաբերելու համար։</p>
+        </details>
+        <details>
+          <summary>Ինչո՞ւ իմ զննարկիչը ցույց է տալիս իմ ISP-ի DNS-ը՝ անգամ երբ VPN-ը միացված է։</summary>
+          <p>Ակտիվ VPN-ը,որը ցույց է տալիս ձեր ISP-ի DNS լուծիչը, նշանակում է, որ DNS հարցումները բացահայտվում են կոդավորված VPN ուղիից, որը հաճախ պատճառավորվում է Windows Smart Multi-Homed Name Resolution-ով, ուղղություն չունեցող IPv6 երթասից, ելաստատիչով տրվող DHCP DNS-ով կամ զննարկիչի Secure DNS անլսելու միջամտումներով։ Միացրեք DNS արտահոսության պաշտպանությունը ձեր VPN հավելվածում, անջատեք IPv6-ը, եթե այն չի աջակցվում ձեր VPN-ը, և կրկին կատարեք 3x Leak Check-ը։</p>
+        </details>
+        <details>
+          <summary>Արդյոք DNS սերվերը փոխելը կարող է բարձրացնել ինտերնետի արագությունը կամ նվազեցնել խաղերի ping-ը։</summary>
+          <p>Արագ դիմացող DNS սերվերին անցնելը, օրինակ 1.1.1.1 կամ 8.8.8.8, արագացնում է կայքի նախնական որոնումները և էջի բացման ժամանակը՝ նվազեցնելով անունների հաստատման համատեղությունը միացումը բացվելուց առաջ։ Դա չի մեծացնում ներբեռնման Mbps հաշվով չորսական հասանելիությունը կամ չի իջեցնում խաղի մշտական հաստատման ping-ը, երբ խաղի հաճախորդն արդեն միացված է մրցահարկի սերվերի IP-ին։</p>
+        </details>
+        <details>
+          <summary>Ինչպե՞ս DNS-over-HTTPS (DoH)-ը և Android Private DNS (DoT)-ը պաշտպանում են հարցումները։</summary>
+          <p>Ավանդական UDP 53 նորդով DNS-ը տեղեկատուների անունները ուղարկում է պարզ տեքստով, որը տեղական Wi-Fi օպերատորներն ու ISP-ները կարող են կարդալ կամ փոխել։ DNS-over-HTTPS-ը (DoH, 443 նորդ) և Android Private DNS-ը, որն օգտագործում է DNS-over-TLS-ը (DoT, 853 նորդ), կոդավորում են հարցումները ձեր սարքի և հաղորդիչի միջև՝ կանխելով լսումը և ուղիներից կատարվող DNS խառնումները։</p>
+        </details>
+        <details>
+          <summary>Ինչքան ժամանակ է տևում DNS-ի տարածումը A, MX, CNAME կամ TXT գրառումները փոխելուց հետո։</summary>
+          <p>DNS փոփոխությունները համաշխարհային մակարդակում են տարածվում՝ հին գրառման Ժամանակի կյանքի (TTL) արժեքով, սովորաբար 5 րոպեից (300 վայրկյան) մինչև 24 ժամ (86400 վայրկյան), չնայած ժամանակակից հանրային լուծաչափների մեծ մասը թարմացում են 15-ից 60 րոպեի ընթացքում: Օգնագործեք մեր Propagation ներդիրը՝ վեց անկախ համաշխարհային DoH լուծաչափների միջև կենդանի համաձայնությունը ստուգելու համար:</p>
+        </details>
+        <details>
+          <summary>Ինչպես մաքրել և վերականգնել DNS կեշը, երբ վեբ կայքերը չեն բեռնվում</summary>
+          <p>Windows 11/10-ում բացեք հրամանային տողատեսակը և գործարկեք ipconfig /flushdns: macOS-ում գործարկեք sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder: Linux-ում systemd-resolved-ով գործարկեք sudo resolvectl flush-caches: Chrome-ում կամ Edge-ում բացեք chrome://net-internals/#dns և սեղմեք Clear host cache, իսկ հեռախոսների վրա միացրեք ուղղաչափի ռեժիմը հինգ վայրկյան համար:</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% բրաուզերային DNS-over-HTTPS (RFC 8484) և WebRTC ICE ստուգումներ: զրո պատմության գրանցում, զրո տեղադրում պահանջվում է։</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyDNS</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser DNS Resolver, Leak Test &amp; DoH Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/dns-modes.js" defer></script>
+  <script src="/assets/js/dns-engine.js" defer></script>
+</body>
+</html>

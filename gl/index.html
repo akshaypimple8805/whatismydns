@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="gl" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Cal é o meu DNS? Comproba o servidor DNS, proba de filtros e velocidade DoH</title>
+  <meta name="description" content="Descobre cal é o servidor DNS que estás usando agora. Comproba instantánea do resolvedor DNS no navegador, proba de filtros DNS e WebRTC, benchmark de velocidade DoH en tempo real, consultas A/MX/TXT e comandos de configuración do SO.">
+  <meta name="theme-color" content="#f9fafb">
+  <link rel="canonical" href="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="en" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismydns.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismydns.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismydns.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismydns.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismydns.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismydns.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismydns.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismydns.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismydns.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismydns.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismydns.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismydns.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismydns.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismydns.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismydns.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismydns.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismydns.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismydns.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismydns.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismydns.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismydns.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismydns.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismydns.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismydns.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismydns.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismydns.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismydns.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismydns.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismydns.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismydns.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismydns.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismydns.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismydns.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismydns.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismydns.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismydns.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismydns.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismydns.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismydns.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismydns.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismydns.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismydns.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismydns.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismydns.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismydns.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismydns.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismydns.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismydns.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismydns.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismydns.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismydns.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismydns.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismydns.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismydns.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismydns.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismydns.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismydns.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismydns.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismydns.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismydns.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismydns.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismydns.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismydns.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismydns.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cal é o meu DNS? Comproba o servidor DNS, proba de filtros e velocidade DoH">
+  <meta property="og:description" content="Descobre cal é o servidor DNS que estás usando agora. Comproba instantánea do resolvedor DNS no navegador, proba de filtros DNS e WebRTC, benchmark de velocidade DoH en tempo real, consultas A/MX/TXT e comandos de configuración do SO.">
+  <meta property="og:url" content="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <meta property="og:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cal é o meu DNS? Comproba o servidor DNS, proba de filtros e velocidade DoH">
+  <meta name="twitter:description" content="Descobre cal é o servidor DNS que estás usando agora. Comproba instantánea do resolvedor DNS no navegador, proba de filtros DNS e WebRTC, benchmark de velocidade DoH en tempo real, consultas A/MX/TXT e comandos de configuración do SO.">
+  <meta name="twitter:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233730a3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='19' fill='none' stroke='%232dd4bf' stroke-width='3.5'/%3E%3Cpath d='M14 25h36M14 39h36' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='49' cy='15' r='5.5' fill='%232dd4bf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismydns.maharashtraboardsolutions.net/#website", "name": "WhatIsMyDNS", "url": "https://whatismydns.maharashtraboardsolutions.net/", "inLanguage": "gl"}, {"@type": "ImageObject", "@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/gl/#webpage", "url": "https://whatismydns.maharashtraboardsolutions.net/gl/", "name": "Cal é o meu DNS? Comproba o servidor DNS, proba de filtros e velocidade DoH", "inLanguage": "gl", "isPartOf": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "Descobre cal é o servidor DNS que estás usando agora. Comproba instantánea do resolvedor DNS no navegador, proba de filtros DNS e WebRTC, benchmark de velocidade DoH en tempo real, consultas A/MX/TXT e comandos de configuración do SO."}, {"@type": "BreadcrumbList", "@id": "https://whatismydns.maharashtraboardsolutions.net/gl/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://whatismydns.maharashtraboardsolutions.net/gl/"}]}, {"@type": "WebApplication", "@id": "https://whatismydns.maharashtraboardsolutions.net/gl/#app", "name": "Cal é o meu DNS? Comproba instantánea do servidor DNS, filtros e velocidade", "url": "https://whatismydns.maharashtraboardsolutions.net/gl/", "inLanguage": "gl", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Descobre cal é o servidor DNS que estás usando agora. Comproba instantánea do resolvedor DNS no navegador, proba de filtros DNS e WebRTC, benchmark de velocidade DoH en tempo real, consultas A/MX/TXT e comandos de configuración do SO."}, {"@type": "HowTo", "@id": "https://whatismydns.maharashtraboardsolutions.net/gl/#howto", "name": "Como Comprobar o Teu Servidor DNS e Corrixir Fugas en 3 Pasos", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "Inspecciona as azulejas My DNS e Leak Check no cabeceiro da páxina para verificar a IP do resolvedor activo, o proveedor amontado e o estado de EDNS Client Subnet."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "Clica en Re-Run Extended 3x Leak Check se usas unha VPN para confirmar que as tres probas e os candidatos WebRTC ICE coinciden co teu túnel encriptado esperado."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "Pasa a DNS Speed Test para atopar o servidor DoH máis rápido na túa rexión, e copia os comandos exactos de configuración e borrado de caché de Check & Change DNS."}]}, {"@type": "FAQPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/gl/#faq", "mainEntity": [{"@type": "Question", "name": "Cal é o meu servidor DNS actual e cómo comprobo se o meu DNS está a filtrarse ou está secuestrado?", "acceptedAnswer": {"@type": "Answer", "text": "Mire as teselas Active DNS Resolver IP e DNS Provider no cabeceiro de WhatIsMyDNS logo despois de cargar a páxina. Se activou unha VPN ou un proveedor personalizado como Cloudflare 1.1.1.1 ou Quad9 9.9.9.9, clique en Re-Run Extended 3x Leak Check: ver o nome do seu ISP ou proveedores mixtos inesperados indica unha filtración DNS ou un sobrescrito do router."}}, {"@type": "Question", "name": "É máis rápido e seguro para a privacidade 1.1.1.1 (Cloudflare) ou 8.8.8.8 (Google)?", "acceptedAnswer": {"@type": "Answer", "text": "Ambos Cloudflare 1.1.1.1 e Google 8.8.8.8 son resoltores DNS públicos seguros, con enrutamento anycast, boa disponibilidade e validación DNSSEC. Cloudflare 1.1.1.1 elimina os datos EDNS Client Subnet e comprométese a un borrado de rexistros en 24 horas para maior privacidade, mentres que Google 8.8.8.8 enfatiza a localidade CDN e a consistencia global; faa o noso Teste de Velocidade DNS en directo para medir cal deles ten menor latencia desde a túa localización."}}, {"@type": "Question", "name": "Cómo comprobo a configuración DNS en Windows 11 (cmd), Mac, Linux, Android e iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "En Windows 11 Command Prompt executa ipconfig /all | findstr /i \"DNS Servers\". En macOS Terminal executa scutil --dns. En Linux executa resolvectl status. En Android consulta Configuración > Rede e internet > DNS privado, e no iPhone toca Configuración > Wi-Fi > (i) > Configurar DNS, ou carga WhatIsMyDNS en calquera navegador móvil para detectar o teu resolvedor activo instantaneamente."}}, {"@type": "Question", "name": "Por qué o meu navegador mostra o DNS do meu ISP aínda que a VPN estea activada?", "acceptedAnswer": {"@type": "Answer", "text": "Un VPN activo que mostra o resolutor DNS do teu ISP significa que as consultas DNS están a saltarse o túnel cifrado do VPN, a menudo debido a Windows Smart Multi-Homed Name Resolution, tráfico IPv6 non enrutado, DNS por DHCP do router ou sobrescritas de Secure DNS do navegador. Activa a protección contra filtros DNS dentro da túa aplicación VPN, desactiva IPv6 se o teu VPN non o soporta, e executa de novo a 3x Leak Check."}}, {"@type": "Question", "name": "Pode cambiar o servidor DNS mellorar a velocidade de internet ou reducir o ping nos xogos?", "acceptedAnswer": {"@type": "Answer", "text": "Cambiar a un servidor DNS máis rápido como 1.1.1.1 ou 8.8.8.8 acelera as primeiras consultas aos sitios web e o tempo de inicio das páxinas ao reducir a latencia de resolución de nomes antes de que se abra a conexión. Non aumenta o ancho de banda bruto de descarga en Mbps nem reduce o ping en estado estable nun xogar xa que o cliente está conectado ao IP do servidor da partida."}}, {"@type": "Question", "name": "Cómo protexen as consultas DNS-over-HTTPS (DoH) e o DNS Privado de Android (DoT)?", "acceptedAnswer": {"@type": "Answer", "text": "O DNS tradicional no puerto UDP 53 envía os nomes de dominio en texto plano que os operadores de Wi-Fi locais e os proveedores de servizo poden ler ou modificar. DNS-over-HTTPS (DoH, puerto 443) e o DNS privado de Android usando DNS-over-TLS (DoT, puerto 853) cifran as consultas entre o dispositivo e o resolvedor, evitando a escucha e a manipulación de DNS no camiño."}}, {"@type": "Question", "name": "Canto tempo tarda a propagación DNS despois de cambiar rexistros A, MX, CNAME ou TXT?", "acceptedAnswer": {"@type": "Answer", "text": "Os cambios de DNS propaganse globalmente segundo o valor Time To Live (TTL) do rexistro antigo, comúnmente de 5 minutos (300s) a 24 horas (86400s), aínda que a maioría dos resoltores públicos modernos actualízanse entre 15 e 60 minutos. Use a pestaña Propagation para comprobar o consenso en directo entre seis resoltores DoH independentes."}}, {"@type": "Question", "name": "Como limpo e reinicio a caché DNS cando as páxinas web non cargan?", "acceptedAnswer": {"@type": "Answer", "text": "En Windows 11/10 abra o Símbolo do sistema e execute ipconfig /flushdns. En macOS execute sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder. En Linux con systemd-resolved execute sudo resolvectl flush-caches. En Chrome ou Edge abra chrome://net-internals/#dns e pulse Clear host cache, e nos teléfonos active o Modo avión durante cinco segundos."}}]}]}</script>
+</head>
+<body data-default-mode="mydns">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/gl/" class="brand" aria-label="WhatIsMyDNS Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><ellipse cx="16" cy="16" rx="5.5" ry="12" stroke="#0f766e" stroke-width="1.9"/><path d="M5 12h22M5 20h22" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="8" r="3" fill="#0f766e"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyDNS</strong>
+          <small>Resolvedor DNS instantáneo, proba de filtros e velocidade DoH</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/gl/" aria-current="page">Inicio</a>
+        <a href="/tools/">Ferramentas DNS</a>
+        <a href="#guide">Guía</a>
+        <a href="/contact/">Contacto</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl" selected>Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/gl/">Inicio</a>
+      <a href="/tools/">Ferramentas DNS</a>
+      <a href="#guide">Guía</a>
+      <a href="/contact/">Contacto</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">Cal é o meu DNS? Comproba instantánea do servidor DNS, filtros e velocidade</h1>
+      <p class="hero-subtitle">Detecta automaticamente a IP do teu resolvedor recursivo DNS activo, proveedor ISP vs 1.1.1.1 / 8.8.8.8, privacidade EDNS, filtros WebRTC e latencia DoH en segundos.</p>
+      <div class="hero-pills" aria-label="Dedicated DNS diagnostic tools">
+        <a href="/dns-leak-test/" class="hero-pill">O meu DNS e comprobación de filtracións</a>
+        <a href="/dns-speed-test/" class="hero-pill">Proba de velocidade DNS</a>
+        <a href="/dns-lookup/" class="hero-pill">Consulta DNS</a>
+        <a href="/dns-propagation-checker/" class="hero-pill">Propagación</a>
+        <a href="/reverse-dns-lookup/" class="hero-pill">PTR inverso</a>
+        <a href="/how-to-check-and-change-dns/" class="hero-pill">Comprobar e cambiar o DNS</a>
+      </div>
+    </div>
+
+    <section id="dnsConsole" class="console-card" data-default-mode="mydns" aria-label="Interactive DNS Resolver, Leak Test, Speed Benchmark and Lookup Console">
+      <div class="mode-tabs" role="tablist" aria-label="DNS diagnostic modes">
+        <button type="button" class="mode-tab active" data-mode="mydns" role="tab" aria-selected="true">O meu DNS e comprobación de filtracións</button>
+        <button type="button" class="mode-tab" data-mode="speed" role="tab" aria-selected="false">Proba de velocidade DNS</button>
+        <button type="button" class="mode-tab" data-mode="lookup" role="tab" aria-selected="false">Consulta DNS</button>
+        <button type="button" class="mode-tab" data-mode="propagation" role="tab" aria-selected="false">Propagación</button>
+        <button type="button" class="mode-tab" data-mode="reverse" role="tab" aria-selected="false">PTR inverso</button>
+        <button type="button" class="mode-tab" data-mode="osguide" role="tab" aria-selected="false">Comprobar e cambiar o DNS</button>
+      </div>
+
+      <div data-panel="mydns">
+        <div class="panel-head-row">
+          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">IP do resolvedor DNS activo</span>
+            <span id="resolverIpVal" class="metric-value">Detecting...</span>
+            <span id="resolverGeoSub" class="metric-sub">Querying recursive resolver</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Proveedor de DNS / ISP</span>
+            <span id="resolverOrgVal" class="metric-value">Detecting...</span>
+            <span class="metric-sub">Detected upstream DNS</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">A túa IP pública</span>
+            <span id="clientIpVal" class="metric-value">Detecting...</span>
+            <span id="clientLocSub" class="metric-sub">Browser egress IP</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">EDNS Client Subnet</span>
+            <span id="ednsSubnetVal" class="metric-value">Checking...</span>
+            <span id="ednsGeoSub" class="metric-sub">ECS forwarding status</span>
+          </div>
+        </div>
+
+        <div id="leakVerdictBanner" class="verdict-banner" role="status">Querying live recursive DNS resolver and public egress IP...</div>
+
+        <div class="webrtc-box">
+          <div><strong>WebRTC ICE Leak Check:</strong> <span id="webrtcStatusVal" class="status-badge">Ready (Click 3x Check)</span></div>
+          <span id="webrtcIpsVal" class="webrtc-ips">Click 'Re-Run Extended 3x Leak Check' to inspect WebRTC ICE IPv4/IPv6 candidates.</span>
+        </div>
+
+        <div class="action-row">
+          <button id="recheckDnsBtn" type="button" class="btn btn-primary">Volver a comprobar o meu DNS</button>
+          <button id="extendedLeakBtn" type="button" class="btn btn-accent">Volver a executar a proba extendida de filtración 3x</button>
+          <button id="copyDiagJsonBtn" type="button" class="btn btn-secondary">Copiar JSON de diagnóstico</button>
+        </div>
+
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Probe</th>
+                <th>Resolver IP</th>
+                <th>Provider</th>
+                <th>Geo / Org</th>
+                <th>EDNS Subnet</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="resolverProbeBody">
+              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="speed" hidden>
+        <div class="panel-head-row">
+          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
+        </div>
+        <div class="summary-strip">
+          <button id="runSpeedTestBtn" type="button" class="btn btn-primary">Executar proba de velocidade DNS en directo</button>
+          <span id="speedStatusText" style="font-size:0.86rem;color:var(--text-muted);">Measure real HTTPS latency across Cloudflare, Google, Quad9, AdGuard, and Control D from your browser.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>IP</th>
+                <th>Min</th>
+                <th>Avg</th>
+                <th>Latency Bar</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="speedResultsBody">
+              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="lookup" hidden>
+        <div class="panel-head-row">
+          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+        </div>
+        <div class="input-row">
+          <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
+          <button id="runLookupBtn" type="button" class="btn btn-primary">Consultar rexistros</button>
+          <button id="copyLookupJsonBtn" type="button" class="btn btn-secondary">Copiar JSON</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Samples:</span>
+          <button type="button" class="sample-chip" data-domain="example.com">example.com</button>
+          <button type="button" class="sample-chip" data-domain="cloudflare.com">cloudflare.com</button>
+          <button type="button" class="sample-chip" data-domain="google.com">google.com</button>
+          <button type="button" class="sample-chip" data-domain="github.com">github.com</button>
+        </div>
+        <div class="record-pills">
+          <span class="chip-label">Record Type:</span>
+          <button type="button" class="record-pill active" data-rtype="ALL" aria-pressed="true">ALL</button>
+          <button type="button" class="record-pill" data-rtype="A" aria-pressed="false">A</button>
+          <button type="button" class="record-pill" data-rtype="AAAA" aria-pressed="false">AAAA</button>
+          <button type="button" class="record-pill" data-rtype="MX" aria-pressed="false">MX</button>
+          <button type="button" class="record-pill" data-rtype="TXT" aria-pressed="false">TXT</button>
+          <button type="button" class="record-pill" data-rtype="CNAME" aria-pressed="false">CNAME</button>
+          <button type="button" class="record-pill" data-rtype="NS" aria-pressed="false">NS</button>
+          <button type="button" class="record-pill" data-rtype="SOA" aria-pressed="false">SOA</button>
+          <button type="button" class="record-pill" data-rtype="CAA" aria-pressed="false">CAA</button>
+        </div>
+        <div class="summary-strip">
+          <span id="lookupDnssecBadge" class="status-badge">DNSSEC: Pending</span>
+          <span id="lookupSpfBadge" class="status-badge">SPF: Pending</span>
+          <span id="lookupDmarcBadge" class="status-badge">DMARC: Pending</span>
+          <span id="lookupStatusText" style="font-size:0.85rem;color:var(--text-muted);">Enter a domain above and click Lookup Records.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Record Name</th>
+                <th>Type</th>
+                <th>TTL</th>
+                <th>Priority</th>
+                <th>Answer Value</th>
+              </tr>
+            </thead>
+            <tbody id="lookupResultsBody">
+              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="propagation" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+        </div>
+        <div class="input-row">
+          <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
+          <select id="propTypeSelect" class="select-input" aria-label="DNS record type">
+            <option value="A">A (IPv4)</option>
+            <option value="AAAA">AAAA (IPv6)</option>
+            <option value="MX">MX (Mail)</option>
+            <option value="TXT">TXT (SPF/DMARC)</option>
+            <option value="CNAME">CNAME (Alias)</option>
+            <option value="NS">NS (Nameserver)</option>
+          </select>
+          <button id="runPropBtn" type="button" class="btn btn-primary">Comprobar propagación</button>
+        </div>
+        <div class="summary-strip">
+          <span id="propConsensusBadge" class="status-badge">Consensus: Pending</span>
+          <span id="propStatusText" style="font-size:0.85rem;color:var(--text-muted);">Compare answers concurrently across 6 global DoH resolvers.</span>
+        </div>
+        <div class="prop-track" style="margin-bottom:10px;">
+          <div id="propConsensusBar" class="prop-fill"></div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Resolver</th>
+                <th>Location / IP</th>
+                <th>Status</th>
+                <th>Answers</th>
+                <th>TTL</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="propResultsBody">
+              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="reverse" hidden>
+        <div class="panel-head-row">
+          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+        </div>
+        <div class="input-row">
+          <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
+          <button id="useMyIpBtn" type="button" class="btn btn-secondary">Usar a mi IP</button>
+          <button id="runReverseBtn" type="button" class="btn btn-primary">Comprobar rexistro PTR</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">ARPA Pointer:</span>
+          <code id="reverseArpaVal">8.8.8.8.in-addr.arpa</code>
+          <span id="fcrdnsBadge" class="status-badge">FCrDNS: Pending</span>
+          <span id="reverseStatusText" style="font-size:0.85rem;color:var(--text-muted);">Ready for PTR and forward-confirmed reverse DNS check.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IP Address</th>
+                <th>PTR Hostname</th>
+                <th>TTL</th>
+                <th>FCrDNS Status</th>
+              </tr>
+            </thead>
+            <tbody id="reverseResultsBody">
+              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="osguide" hidden>
+        <div class="panel-head-row">
+          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+        </div>
+        <div class="os-controls-grid">
+          <div class="ctrl-box">
+            <label for="osSelect">Dispositivo / Sistema operativo</label>
+            <select id="osSelect">
+              <option value="windows11">Windows 11 / 10</option>
+              <option value="macos">macOS (MacBook / iMac)</option>
+              <option value="linux">Linux (systemd-resolved)</option>
+              <option value="android">Android (Private DNS / DoT)</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="chrome">Chrome / Edge (Secure DNS)</option>
+              <option value="router">Wi-Fi Router (Whole Network)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="dnsPresetSelect">Proveedor DNS de destino</label>
+            <select id="dnsPresetSelect">
+              <option value="cloudflare">Cloudflare (1.1.1.1)</option>
+              <option value="google">Google Public DNS (8.8.8.8)</option>
+              <option value="quad9">Quad9 Security (9.9.9.9)</option>
+              <option value="adguard">AdGuard DNS (94.140.14.14)</option>
+            </select>
+          </div>
+        </div>
+        <div id="osGuideOutput" class="os-guide-output">Select an OS and DNS provider above to generate copy-ready check, setup, and flush commands.</div>
+      </div>
+
+      <p class="privacy-sla">100% DNS-over-HTTPS (RFC 8484) e comprobacións WebRTC ICE do lado do navegador: sen rexistro de historial, sen instalacións necesarias.</p>
+      <script>window.DNS_CONFIG = {"defaultMode": "mydns", "pageSlug": "/gl/", "lang": "gl"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">Espazo patrocinado / AdSense (Abaixo da consola DNS, sen desplazamento de deseño)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>Buscar &#x27;que é o meu DNS&#x27; ou &#x27;que é o meu servidor DNS&#x27; normalmente leva a táboas de propagación de dominios que quedan en branco ata que escribas un dominio, ou a volcos de terminal oscuros sen guía. WhatIsMyDNS detecta inmediatamente a IP do teu resolvedor recursivo DNS activo, identifica se as consultas pasan polo teu ISP ou por un proveedor público como Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9, AdGuard ou NextDNS, comproba a exposición do EDNS Client Subnet, e coloca as probas de velocidade DoH, a consulta DNS, a propagación e os comandos de configuración do SO nun espazo de traballo limpo Light-first.</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>Guía completa para comprobar o teu servidor DNS, detección de filtros e velocidade DoH</h2>
+        <div class="aeo-capsule">Ao cargar a páxina, WhatIsMyDNS consulta un probador recursivo non cacheado e un rastreo do borde de Cloudflare desde o teu navegador para revelar a IP do teu resolvedor DNS en directo, o proveedor de amontamento, a IP de saída pública e o estado de reenvío de EDNS Client Subnet. Compara ese resolvedor detectado coa configuración da túa VPN ou DNS cifrado para confirmar se as túa consultas son privadas ou se hai filtración.</div>
+
+        <h3>1. Como o Nosso Comprobador Instantáneo de DNS Detecta o Teu Servidor DNS Activo e a Privacidade EDNS</h3>
+        <p>Cada vez que abras un sitio web, o teu sistema operativo ou navegador entrega o nome do host a un resolvedor DNS recursivo que traduce nomes de dominio a enderezos IPv4 ou IPv6. Como os navegadores non poden ler as táboas de sockets do SO directamente por motivos de seguridade, WhatIsMyDNS resolve un subdominio único aleatorio a través de HTTPS para que a probación autorizada vea a dirección IP pública exacta do servidor DNS recursivo que manexa a túa consulta.</p>
+
+        <h3>2. Como Detectar Fugas de DNS, Exposición de IP por WebRTC e Secuestro de Resolvedor</h3>
+        <p>Executar unha VPN non enruta automaticamente as peticións DNS dentro do túnel cifrado. En Windows 11, macOS e redes IPv6 de doble pila, adaptadores de rede mal configurados ou a Resolución de Nomes Multicasa Intelixente poden enviar consultas DNS directamente ao resolutor do ISP mentres o tráfico web sai polo gateway da VPN. Clicar en Re-Executar Comprobación Extensa 3x de Fuga proba tres novas consultas sen caché xunto con un escaneo en directo de candidatos ICE de WebRTC para detectar inmediatamente filtros de DNS dividido e desaxeñamentos de IP do navegador.</p>
+
+        <h3>3. Como Comprobar, Cambiar e Vaciar o DNS en Windows 11, Mac, Linux, Android e iPhone</h3>
+        <p>Unha vez que sepa que servidor DNS está a usar, cambiar do DNS lento do ISP a DNS cifrado-over-HTTPS (DoH) ou DNS-over-TLS (DoT) leva menos de dous minutos. Use o noso construtor de comandos Check &amp; Change DNS de arriba ou coincida coa súa plataforma abaixo para inspeccionar o resolvedor activo con ipconfig, scutil ou resolvectl, aplicar 1.1.1.1, 8.8.8.8, 9.9.9.9 ou AdGuard DNS, e limpar as entradas de caché DNS local obsoletas.</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyDNS</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>RFC 8484 DoH &amp; WebRTC ICE Diagnostics</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">Ferramentas DNS</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>Ferramentas de DNS do Navegador Incorporadas para un Diagnóstico de Rede máis Rápido</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>Detetor Automático de DNS Recursivo e EDNS</h3><p>Revela automaticamente ao cargar a IP do teu resolvedor DNS activo, o nome do proveedor, o borde xeográfico, a IP de saída pública e a privacidade do Subneto de Cliente EDNS.</p></div>
+          <div class="mini-card"><h3>Auditor de Fugas de DNS e WebRTC ICE 3x</h3><p>Executa tres probas recursivas sen caché e inspección de RTCPeerConnection ICE do navegador para detectar fugas de DNS do ISP e exposición de IP por WebRTC.</p></div>
+          <div class="mini-card"><h3>Comparativa de Velocidade DoH en Vivo no Navegador</h3><p>Mide tres consultas DNS HTTPS en directo por proveedor entre Cloudflare, Google, Quad9, AdGuard e Control D para identificar o resolvedor de menor latencia.</p></div>
+          <div class="mini-card"><h3>Consulta DNS, Propagación e PTR Inverso</h3><p>Inspecciona rexistros A, AAAA, MX, TXT, SPF, DMARC, sinales AD de DNSSEC, consenso de propagación de 6 resolvedores e rexistros PTR inversos FCrDNS nun só consola.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Como Comprobar o Teu Servidor DNS e Corrixir Fugas en 3 Pasos</h2>
+        <ol>
+          <li>Inspecciona as azulejas My DNS e Leak Check no cabeceiro da páxina para verificar a IP do resolvedor activo, o proveedor amontado e o estado de EDNS Client Subnet.</li>
+          <li>Clica en Re-Run Extended 3x Leak Check se usas unha VPN para confirmar que as tres probas e os candidatos WebRTC ICE coinciden co teu túnel encriptado esperado.</li>
+          <li>Pasa a DNS Speed Test para atopar o servidor DoH máis rápido na túa rexión, e copia os comandos exactos de configuración e borrado de caché de Check &amp; Change DNS.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>Por Que Ingenieros de Red e Usuarios Cotidianos Confían en WhatIsMyDNS</h2>
+        <ul>
+          <li>Amosa o teu resolvedor DNS recursivo real inmediatamente por riba do contido principal, sen formularios de propagación en branco ou volcados de texto monoespaçado.</li>
+          <li>Interface de rede limpa e centrada na luz con interruptor Día/Noche, sen publicidade na parte superior e verificación DoH en formato wireformat RFC 8484 + JSON.</li>
+          <li>Espazo de traballo unificado de 6 modos con ferramentas separadas para Proba de Fuga DNS, Proba de Velocidade, Consulta de Récords, Propagación, PTR Inverso e Guías de SO en 72 idiomas.</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>Preguntas frecuentes</h2>
+        <details open>
+          <summary>Cal é o meu servidor DNS actual e cómo comprobo se o meu DNS está a filtrarse ou está secuestrado?</summary>
+          <p>Mire as teselas Active DNS Resolver IP e DNS Provider no cabeceiro de WhatIsMyDNS logo despois de cargar a páxina. Se activou unha VPN ou un proveedor personalizado como Cloudflare 1.1.1.1 ou Quad9 9.9.9.9, clique en Re-Run Extended 3x Leak Check: ver o nome do seu ISP ou proveedores mixtos inesperados indica unha filtración DNS ou un sobrescrito do router.</p>
+        </details>
+        <details>
+          <summary>É máis rápido e seguro para a privacidade 1.1.1.1 (Cloudflare) ou 8.8.8.8 (Google)?</summary>
+          <p>Ambos Cloudflare 1.1.1.1 e Google 8.8.8.8 son resoltores DNS públicos seguros, con enrutamento anycast, boa disponibilidade e validación DNSSEC. Cloudflare 1.1.1.1 elimina os datos EDNS Client Subnet e comprométese a un borrado de rexistros en 24 horas para maior privacidade, mentres que Google 8.8.8.8 enfatiza a localidade CDN e a consistencia global; faa o noso Teste de Velocidade DNS en directo para medir cal deles ten menor latencia desde a túa localización.</p>
+        </details>
+        <details>
+          <summary>Cómo comprobo a configuración DNS en Windows 11 (cmd), Mac, Linux, Android e iPhone?</summary>
+          <p>En Windows 11 Command Prompt executa ipconfig /all | findstr /i &quot;DNS Servers&quot;. En macOS Terminal executa scutil --dns. En Linux executa resolvectl status. En Android consulta Configuración &gt; Rede e internet &gt; DNS privado, e no iPhone toca Configuración &gt; Wi-Fi &gt; (i) &gt; Configurar DNS, ou carga WhatIsMyDNS en calquera navegador móvil para detectar o teu resolvedor activo instantaneamente.</p>
+        </details>
+        <details>
+          <summary>Por qué o meu navegador mostra o DNS do meu ISP aínda que a VPN estea activada?</summary>
+          <p>Un VPN activo que mostra o resolutor DNS do teu ISP significa que as consultas DNS están a saltarse o túnel cifrado do VPN, a menudo debido a Windows Smart Multi-Homed Name Resolution, tráfico IPv6 non enrutado, DNS por DHCP do router ou sobrescritas de Secure DNS do navegador. Activa a protección contra filtros DNS dentro da túa aplicación VPN, desactiva IPv6 se o teu VPN non o soporta, e executa de novo a 3x Leak Check.</p>
+        </details>
+        <details>
+          <summary>Pode cambiar o servidor DNS mellorar a velocidade de internet ou reducir o ping nos xogos?</summary>
+          <p>Cambiar a un servidor DNS máis rápido como 1.1.1.1 ou 8.8.8.8 acelera as primeiras consultas aos sitios web e o tempo de inicio das páxinas ao reducir a latencia de resolución de nomes antes de que se abra a conexión. Non aumenta o ancho de banda bruto de descarga en Mbps nem reduce o ping en estado estable nun xogar xa que o cliente está conectado ao IP do servidor da partida.</p>
+        </details>
+        <details>
+          <summary>Cómo protexen as consultas DNS-over-HTTPS (DoH) e o DNS Privado de Android (DoT)?</summary>
+          <p>O DNS tradicional no puerto UDP 53 envía os nomes de dominio en texto plano que os operadores de Wi-Fi locais e os proveedores de servizo poden ler ou modificar. DNS-over-HTTPS (DoH, puerto 443) e o DNS privado de Android usando DNS-over-TLS (DoT, puerto 853) cifran as consultas entre o dispositivo e o resolvedor, evitando a escucha e a manipulación de DNS no camiño.</p>
+        </details>
+        <details>
+          <summary>Canto tempo tarda a propagación DNS despois de cambiar rexistros A, MX, CNAME ou TXT?</summary>
+          <p>Os cambios de DNS propaganse globalmente segundo o valor Time To Live (TTL) do rexistro antigo, comúnmente de 5 minutos (300s) a 24 horas (86400s), aínda que a maioría dos resoltores públicos modernos actualízanse entre 15 e 60 minutos. Use a pestaña Propagation para comprobar o consenso en directo entre seis resoltores DoH independentes.</p>
+        </details>
+        <details>
+          <summary>Como limpo e reinicio a caché DNS cando as páxinas web non cargan?</summary>
+          <p>En Windows 11/10 abra o Símbolo do sistema e execute ipconfig /flushdns. En macOS execute sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder. En Linux con systemd-resolved execute sudo resolvectl flush-caches. En Chrome ou Edge abra chrome://net-internals/#dns e pulse Clear host cache, e nos teléfonos active o Modo avión durante cinco segundos.</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% DNS-over-HTTPS (RFC 8484) e comprobacións WebRTC ICE do lado do navegador: sen rexistro de historial, sen instalacións necesarias.</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyDNS</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser DNS Resolver, Leak Test &amp; DoH Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/dns-modes.js" defer></script>
+  <script src="/assets/js/dns-engine.js" defer></script>
+</body>
+</html>

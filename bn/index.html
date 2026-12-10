@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>আমার ডিএনএস কী? আমার ডিএনএস সার্ভার, লিক টেস্ট ও ডিওএইচ গতি পরীক্ষা করুন</title>
+  <meta name="description" content="আপনি বর্তমানে কোন ডিএনএস সার্ভার ব্যবহার করছেন তা খুঁজে বের করুন। ব্রাউজার ডিএনএস রেজলভার চেক, ডিএনএস ও ওয়েবআরটিসি লিক টেস্ট, লাইভ ডিওএইচ গতি বেঞ্চমার্ক, এ/এমএক্স/টেক্সট লুকআপ এবং অপারেটিং সিস্টেম সেটআপ কমান্ড।">
+  <meta name="theme-color" content="#f9fafb">
+  <link rel="canonical" href="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="en" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismydns.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismydns.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismydns.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismydns.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismydns.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismydns.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismydns.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismydns.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismydns.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismydns.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismydns.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismydns.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismydns.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismydns.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismydns.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismydns.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismydns.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismydns.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismydns.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismydns.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismydns.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismydns.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismydns.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismydns.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismydns.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismydns.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismydns.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismydns.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismydns.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismydns.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismydns.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismydns.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismydns.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismydns.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismydns.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismydns.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismydns.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismydns.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismydns.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismydns.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismydns.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismydns.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismydns.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismydns.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismydns.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismydns.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismydns.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismydns.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismydns.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismydns.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismydns.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismydns.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismydns.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismydns.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismydns.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismydns.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismydns.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismydns.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismydns.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismydns.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismydns.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismydns.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismydns.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismydns.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="আমার ডিএনএস কী? আমার ডিএনএস সার্ভার, লিক টেস্ট ও ডিওএইচ গতি পরীক্ষা করুন">
+  <meta property="og:description" content="আপনি বর্তমানে কোন ডিএনএস সার্ভার ব্যবহার করছেন তা খুঁজে বের করুন। ব্রাউজার ডিএনএস রেজলভার চেক, ডিএনএস ও ওয়েবআরটিসি লিক টেস্ট, লাইভ ডিওএইচ গতি বেঞ্চমার্ক, এ/এমএক্স/টেক্সট লুকআপ এবং অপারেটিং সিস্টেম সেটআপ কমান্ড।">
+  <meta property="og:url" content="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <meta property="og:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="আমার ডিএনএস কী? আমার ডিএনএস সার্ভার, লিক টেস্ট ও ডিওএইচ গতি পরীক্ষা করুন">
+  <meta name="twitter:description" content="আপনি বর্তমানে কোন ডিএনএস সার্ভার ব্যবহার করছেন তা খুঁজে বের করুন। ব্রাউজার ডিএনএস রেজলভার চেক, ডিএনএস ও ওয়েবআরটিসি লিক টেস্ট, লাইভ ডিওএইচ গতি বেঞ্চমার্ক, এ/এমএক্স/টেক্সট লুকআপ এবং অপারেটিং সিস্টেম সেটআপ কমান্ড।">
+  <meta name="twitter:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233730a3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='19' fill='none' stroke='%232dd4bf' stroke-width='3.5'/%3E%3Cpath d='M14 25h36M14 39h36' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='49' cy='15' r='5.5' fill='%232dd4bf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismydns.maharashtraboardsolutions.net/#website", "name": "WhatIsMyDNS", "url": "https://whatismydns.maharashtraboardsolutions.net/", "inLanguage": "bn"}, {"@type": "ImageObject", "@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/bn/#webpage", "url": "https://whatismydns.maharashtraboardsolutions.net/bn/", "name": "আমার ডিএনএস কী? আমার ডিএনএস সার্ভার, লিক টেস্ট ও ডিওএইচ গতি পরীক্ষা করুন", "inLanguage": "bn", "isPartOf": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "আপনি বর্তমানে কোন ডিএনএস সার্ভার ব্যবহার করছেন তা খুঁজে বের করুন। ব্রাউজার ডিএনএস রেজলভার চেক, ডিএনএস ও ওয়েবআরটিসি লিক টেস্ট, লাইভ ডিওএইচ গতি বেঞ্চমার্ক, এ/এমএক্স/টেক্সট লুকআপ এবং অপারেটিং সিস্টেম সেটআপ কমান্ড।"}, {"@type": "BreadcrumbList", "@id": "https://whatismydns.maharashtraboardsolutions.net/bn/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "হোম", "item": "https://whatismydns.maharashtraboardsolutions.net/bn/"}]}, {"@type": "WebApplication", "@id": "https://whatismydns.maharashtraboardsolutions.net/bn/#app", "name": "আমার ডিএনএস কী? তাত্ক্ষণিক ডিএনএস সার্ভার, লিক ও গতি পরীক্ষা", "url": "https://whatismydns.maharashtraboardsolutions.net/bn/", "inLanguage": "bn", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "আপনি বর্তমানে কোন ডিএনএস সার্ভার ব্যবহার করছেন তা খুঁজে বের করুন। ব্রাউজার ডিএনএস রেজলভার চেক, ডিএনএস ও ওয়েবআরটিসি লিক টেস্ট, লাইভ ডিওএইচ গতি বেঞ্চমার্ক, এ/এমএক্স/টেক্সট লুকআপ এবং অপারেটিং সিস্টেম সেটআপ কমান্ড।"}, {"@type": "HowTo", "@id": "https://whatismydns.maharashtraboardsolutions.net/bn/#howto", "name": "৩ ধাপে আপনার DNS সার্ভার পরীক্ষা করুন এবং লিক ঠিক করুন", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "আপনার সক্রিয় রেজলভার IP, আপস্ট্রিম প্রদানকারী এবং EDNS Client Subnet-এর অবস্থা যাচাই করতে পেজের উপরে থাকা My DNS ও Leak Check টাইলগুলো পরিদর্শন করুন।"}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "VPN ব্যবহার করলে Re-Run Extended 3x Leak Check ক্লিক করে নিশ্চিত করুন যে তিনটি প্রোব এবং WebRTC ICE ক্যান্ডিডেট আপনার প্রত্যাশিত এনক্রিপ্টেড টানেলের সঙ্গে মেলে।"}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "আপনার অঞ্চলের দ্রুততম DoH সার্ভার খুঁজতে DNS Speed Test-এ যান, তারপর Check & Change DNS থেকে সঠিক সেটআপ ও ফ্লাশ কমান্ড কপি করুন।"}]}, {"@type": "FAQPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/bn/#faq", "mainEntity": [{"@type": "Question", "name": "আমার বর্তমান ডিএনএস সার্ভার কী এবং আমি কীভাবে যাচাই করব যে আমার ডিএনএস লিক হচ্ছে কিনা অথবা হাইজ্যাক করা হয়েছে কিনা?", "acceptedAnswer": {"@type": "Answer", "text": "WhatIsMyDNS পেজ লোড হওয়ার সঙ্গে সঙ্গে উপরের দিকে থাকা Active DNS Resolver IP ও DNS Provider টাইলগুলো দেখুন। আপনি VPN অথবা Cloudflare 1.1.1.1 বা Quad9 9.9.9.9-এর মতো কাস্টম প্রোভাইডার চালু করে থাকলে, Re-Run Extended 3x Leak Check-এ ক্লিক করুন: আপনার ISP-এর নাম বা অপ্রত্যাশিত মিশ্র প্রোভাইডার দেখা গেলে তা DNS লিক বা রাউটার ওভাররাইড নির্দেশ করে।"}}, {"@type": "Question", "name": "১.১.১.১ (ক্লাউডফ্লেয়ার) নাকি ৮.৮.৮.৮ (গুগল) গতিতে দ্রুত এবং গোপনীয়তার জন্য নিরাপদ?", "acceptedAnswer": {"@type": "Answer", "text": "Cloudflare 1.1.1.1 এবং Google 8.8.8.8 উভয়ই নিরাপদ, অনি-কাস্ট-রুটেড পাবলিক ডিএনএস রেজলভার যাদের শক্তিশালী আপটাইম এবং ডিএনএসইএসই ভ্যালিডেশন রয়েছে। Cloudflare 1.1.1.1 ইডিএনএস ক্লায়েন্ট সাবনেট ডেটা সরিয়ে ফেলে এবং শক্তিশালী গোপনীয়তার জন্য ২৪ ঘণ্টা লগ পার্জের প্রতিশ্রুতি দেয়, অন্যদিকে Google 8.8.8.8 সিডিএন লোকালিটি এবং বিশ্বব্যাপী সংগতির ওপর জোর দেয়; আপনার অবস্থান থেকে কোনটি কম ল্যাটেন্সি প্রদান করে তা পরিমাপ করতে আমাদের লাইভ ডিএনএস স্পিড টেস্ট চালু করুন।"}}, {"@type": "Question", "name": "আমি কীভাবে উইন্ডোজ ১১ (সিএমডি), ম্যাক, লিনাক্স, অ্যান্ড্রয়েড এবং আইফোনে আমার ডিএনএস সেটিংস যাচাই করব?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11 কমান্ড প্রম্পটে ipconfig /all | findstr /i \"DNS Servers\" রান করুন। macOS টার্মিনালে scutil --dns রান করুন। লিনাক্সে resolvectl status রান করুন। অ্যান্ড্রয়েডে সেটিংস > নেটওয়ার্ক ও ইন্টারনেট > প্রাইভেট ডিএনএস চেক করুন, এবং আইফোনে সেটিংস > ওয়াই-ফাই > (i) > কনফিগার ডিএনএস ট্যাপ করুন, অথবা যেকোনো মোবাইল ব্রাউজারে WhatIsMyDNS লোড করে আপনার সক্রিয় রেজলভার তাৎক্ষণিক শনাক্ত করুন।"}}, {"@type": "Question", "name": "আমার ভিপিএন চালু থাকলেও আমার ব্রাউজার কেন আমার আইএসপির ডিএনএস দেখায়?", "acceptedAnswer": {"@type": "Answer", "text": "একটি সক্রিয় ভিপিএন যা আপনার আইএসপি ডিএনএস রেজলভার দেখায়, তার মানে ডিএনএস কুয়েরিগুলি এনক্রিপ্টেড ভিপিএন টানেল বাইপাস করছে, যা প্রায়শই উইন্ডোজ স্মার্ট মাল্টি-হোমড নেম রেজলিউশন, অনরুটেড আইপিভি-৬ ট্রাফিক, রাউটার-পুশড ডিএইচসিপি ডিএনএস, অথবা ব্রাউজার সিকিউর ডিএনএস ওভাররাইডের কারণে হয়। আপনার ভিপিএন অ্যাপের ভেতরে ডিএনএস লিক প্রোটেকশন সক্রিয় করুন, আপনার ভিপিএন যদি আইপিভি-৬ সমর্থন না করে তবে আইপিভি-৬ নিষ্ক্রিয় করুন, এবং ৩এক্স লিক চেক পুনরায় চালু করুন।"}}, {"@type": "Question", "name": "আমার ডিএনএস সার্ভার পরিবর্তন করলে কি ইন্টারনেট গতি বাড়ে অথবা গেমিং পিং কমে?", "acceptedAnswer": {"@type": "Answer", "text": "1.1.1.1 বা 8.8.8.8 এর মতো দ্রুত DNS সার্ভারে পরিবর্তন করলে সংযোগ খোলার আগে নাম-সমাধানের বিলম্ব কমে প্রাথমিক ওয়েবসাইট লুকআপ এবং পেজ শুরু হওয়ার সময় দ্রুত হয়। এটি কাঁচা ডাউনলোড Mbps ব্যান্ডউইথ বাড়ায় না বা গেম ক্লায়েন্ট ইতিমধ্যে ম্যাচ সার্ভার IP-এ সংযুক্ত থাকার পর স্থিতাবস্থার ইন-গেম পিং কমায় না।"}}, {"@type": "Question", "name": "ডিএনএস-ওভার-এইচটিটিপিএস (ডিওএইচ) এবং অ্যান্ড্রয়েড প্রাইভেট ডিএনএস (ডিওটি) কীভাবে কুয়েরি সুরক্ষিত করে?", "acceptedAnswer": {"@type": "Answer", "text": "প্রথাগত UDP পোর্ট 53 DNS ডোমেইন নাম প্লেইনটেক্সটে পাঠায় যা স্থানীয় Wi-Fi অপারেটর এবং ISP পড়তে বা পরিবর্তন করতে পারে। DNS-over-HTTPS (DoH, পোর্ট 443) এবং Android Private DNS যা DNS-over-TLS (DoT, পোর্ট 853) ব্যবহার করে, আপনার ডিভাইস এবং রেজলভারের মধ্যে কুয়েরি এনক্রিপ্ট করে, যা শোনা এবং পথের মাঝে DNS ছেড়ে দেওয়া রোধ করে।"}}, {"@type": "Question", "name": "এ, এমএক্স, সিনেম অথবা টেক্সট রেকর্ড পরিবর্তনের পর ডিএনএস প্রোপাগেশনে কত সময় লাগে?", "acceptedAnswer": {"@type": "Answer", "text": "পুরোনো রেকর্ডের Time To Live (TTL) মান অনুযায়ী DNS পরিবর্তনগুলো বিশ্বব্যাপীভাবে ছড়িয়ে পড়ে। সাধারণত এই সময় ৫ মিনিট (300s) থেকে ২৪ ঘণ্টা (86400s) হয়, যদিও আধুনিক বেশিরভাগ পাবলিক রেজলভার ১৫ থেকে ৬০ মিনিটের মধ্যে হালনাগাদ করে। ছয়টি স্বাধীন বৈশ্বিক DoH রেজলভারে তাৎক্ষণিক সম্মতি যাচাই করতে আমাদের Propagation ট্যাবটি ব্যবহার করুন।"}}, {"@type": "Question", "name": "ওয়েবসাইট লোড না হলে আমি কীভাবে আমার DNS ক্যাশ ফ্লাশ এবং রিসেট করব?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11/10-এ Command Prompt খুলে ipconfig /flushdns চালান। macOS-এ sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder চালান। systemd-resolved সহ Linux-এ sudo resolvectl flush-caches চালান। Chrome বা Edge-এ chrome://net-internals/#dns খুলে Clear host cache-এ ক্লিক করুন এবং ফোনে Airplane Mode পাঁচ সেকেন্ডের জন্য চালু করে বন্ধ করুন।"}}]}]}</script>
+</head>
+<body data-default-mode="mydns">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/bn/" class="brand" aria-label="WhatIsMyDNS Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><ellipse cx="16" cy="16" rx="5.5" ry="12" stroke="#0f766e" stroke-width="1.9"/><path d="M5 12h22M5 20h22" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="8" r="3" fill="#0f766e"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyDNS</strong>
+          <small>তাত্ক্ষণিক ডিএনএস রেজলভার, লিক টেস্ট ও ডিওএইচ গতি পরীক্ষা</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/bn/" aria-current="page">হোম</a>
+        <a href="/tools/">ডিএনএস টুলস</a>
+        <a href="#guide">গাইড</a>
+        <a href="/contact/">যোগাযোগ</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn" selected>বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/bn/">হোম</a>
+      <a href="/tools/">ডিএনএস টুলস</a>
+      <a href="#guide">গাইড</a>
+      <a href="/contact/">যোগাযোগ</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">আমার ডিএনএস কী? তাত্ক্ষণিক ডিএনএস সার্ভার, লিক ও গতি পরীক্ষা</h1>
+      <p class="hero-subtitle">সক্রিয় রিকার্সিভ ডিএনএস রেজলভার আইপি, আইএসপি বনাম ১.১.১.১ / ৮.৮.৮.৮ প্রদানকারী, ইডিএনএস গোপনীয়তা, ওয়েবআরটিসি লিক এবং লাইভ ডিওএইচ ল্যাটেন্সি সেকেন্ডের মধ্যে শনাক্ত করুন।</p>
+      <div class="hero-pills" aria-label="Dedicated DNS diagnostic tools">
+        <a href="/dns-leak-test/" class="hero-pill">আমার DNS এবং লিক চেক</a>
+        <a href="/dns-speed-test/" class="hero-pill">DNS গতি পরীক্ষা</a>
+        <a href="/dns-lookup/" class="hero-pill">DNS লুকআপ</a>
+        <a href="/dns-propagation-checker/" class="hero-pill">প্রোপাগেশন</a>
+        <a href="/reverse-dns-lookup/" class="hero-pill">রিভার্স PTR</a>
+        <a href="/how-to-check-and-change-dns/" class="hero-pill">DNS চেক এবং পরিবর্তন</a>
+      </div>
+    </div>
+
+    <section id="dnsConsole" class="console-card" data-default-mode="mydns" aria-label="Interactive DNS Resolver, Leak Test, Speed Benchmark and Lookup Console">
+      <div class="mode-tabs" role="tablist" aria-label="DNS diagnostic modes">
+        <button type="button" class="mode-tab active" data-mode="mydns" role="tab" aria-selected="true">আমার DNS এবং লিক চেক</button>
+        <button type="button" class="mode-tab" data-mode="speed" role="tab" aria-selected="false">DNS গতি পরীক্ষা</button>
+        <button type="button" class="mode-tab" data-mode="lookup" role="tab" aria-selected="false">DNS লুকআপ</button>
+        <button type="button" class="mode-tab" data-mode="propagation" role="tab" aria-selected="false">প্রোপাগেশন</button>
+        <button type="button" class="mode-tab" data-mode="reverse" role="tab" aria-selected="false">রিভার্স PTR</button>
+        <button type="button" class="mode-tab" data-mode="osguide" role="tab" aria-selected="false">DNS চেক এবং পরিবর্তন</button>
+      </div>
+
+      <div data-panel="mydns">
+        <div class="panel-head-row">
+          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">সক্রিয় DNS রেজলভার আইপি</span>
+            <span id="resolverIpVal" class="metric-value">Detecting...</span>
+            <span id="resolverGeoSub" class="metric-sub">Querying recursive resolver</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">DNS প্রদানকারী / আইএসপি</span>
+            <span id="resolverOrgVal" class="metric-value">Detecting...</span>
+            <span class="metric-sub">Detected upstream DNS</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">আপনার পাবলিক আইপি</span>
+            <span id="clientIpVal" class="metric-value">Detecting...</span>
+            <span id="clientLocSub" class="metric-sub">Browser egress IP</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">EDNS ক্লায়েন্ট সাবনেট</span>
+            <span id="ednsSubnetVal" class="metric-value">Checking...</span>
+            <span id="ednsGeoSub" class="metric-sub">ECS forwarding status</span>
+          </div>
+        </div>
+
+        <div id="leakVerdictBanner" class="verdict-banner" role="status">Querying live recursive DNS resolver and public egress IP...</div>
+
+        <div class="webrtc-box">
+          <div><strong>WebRTC ICE Leak Check:</strong> <span id="webrtcStatusVal" class="status-badge">Ready (Click 3x Check)</span></div>
+          <span id="webrtcIpsVal" class="webrtc-ips">Click 'Re-Run Extended 3x Leak Check' to inspect WebRTC ICE IPv4/IPv6 candidates.</span>
+        </div>
+
+        <div class="action-row">
+          <button id="recheckDnsBtn" type="button" class="btn btn-primary">আমার ডিএনএস পুনরায় পরীক্ষা করুন</button>
+          <button id="extendedLeakBtn" type="button" class="btn btn-accent">বর্ধিত ৩x লিক পরীক্ষা পুনরায় চালু করুন</button>
+          <button id="copyDiagJsonBtn" type="button" class="btn btn-secondary">ডায়াগনস্টিক জেএসওএন কপি করুন</button>
+        </div>
+
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Probe</th>
+                <th>Resolver IP</th>
+                <th>Provider</th>
+                <th>Geo / Org</th>
+                <th>EDNS Subnet</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="resolverProbeBody">
+              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="speed" hidden>
+        <div class="panel-head-row">
+          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
+        </div>
+        <div class="summary-strip">
+          <button id="runSpeedTestBtn" type="button" class="btn btn-primary">লাইভ ডিএনএস গতি পরীক্ষা চালু করুন</button>
+          <span id="speedStatusText" style="font-size:0.86rem;color:var(--text-muted);">Measure real HTTPS latency across Cloudflare, Google, Quad9, AdGuard, and Control D from your browser.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>IP</th>
+                <th>Min</th>
+                <th>Avg</th>
+                <th>Latency Bar</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="speedResultsBody">
+              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="lookup" hidden>
+        <div class="panel-head-row">
+          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+        </div>
+        <div class="input-row">
+          <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
+          <button id="runLookupBtn" type="button" class="btn btn-primary">রেকর্ড লুকআপ করুন</button>
+          <button id="copyLookupJsonBtn" type="button" class="btn btn-secondary">জেএসওএন কপি করুন</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Samples:</span>
+          <button type="button" class="sample-chip" data-domain="example.com">example.com</button>
+          <button type="button" class="sample-chip" data-domain="cloudflare.com">cloudflare.com</button>
+          <button type="button" class="sample-chip" data-domain="google.com">google.com</button>
+          <button type="button" class="sample-chip" data-domain="github.com">github.com</button>
+        </div>
+        <div class="record-pills">
+          <span class="chip-label">Record Type:</span>
+          <button type="button" class="record-pill active" data-rtype="ALL" aria-pressed="true">ALL</button>
+          <button type="button" class="record-pill" data-rtype="A" aria-pressed="false">A</button>
+          <button type="button" class="record-pill" data-rtype="AAAA" aria-pressed="false">AAAA</button>
+          <button type="button" class="record-pill" data-rtype="MX" aria-pressed="false">MX</button>
+          <button type="button" class="record-pill" data-rtype="TXT" aria-pressed="false">TXT</button>
+          <button type="button" class="record-pill" data-rtype="CNAME" aria-pressed="false">CNAME</button>
+          <button type="button" class="record-pill" data-rtype="NS" aria-pressed="false">NS</button>
+          <button type="button" class="record-pill" data-rtype="SOA" aria-pressed="false">SOA</button>
+          <button type="button" class="record-pill" data-rtype="CAA" aria-pressed="false">CAA</button>
+        </div>
+        <div class="summary-strip">
+          <span id="lookupDnssecBadge" class="status-badge">DNSSEC: Pending</span>
+          <span id="lookupSpfBadge" class="status-badge">SPF: Pending</span>
+          <span id="lookupDmarcBadge" class="status-badge">DMARC: Pending</span>
+          <span id="lookupStatusText" style="font-size:0.85rem;color:var(--text-muted);">Enter a domain above and click Lookup Records.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Record Name</th>
+                <th>Type</th>
+                <th>TTL</th>
+                <th>Priority</th>
+                <th>Answer Value</th>
+              </tr>
+            </thead>
+            <tbody id="lookupResultsBody">
+              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="propagation" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+        </div>
+        <div class="input-row">
+          <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
+          <select id="propTypeSelect" class="select-input" aria-label="DNS record type">
+            <option value="A">A (IPv4)</option>
+            <option value="AAAA">AAAA (IPv6)</option>
+            <option value="MX">MX (Mail)</option>
+            <option value="TXT">TXT (SPF/DMARC)</option>
+            <option value="CNAME">CNAME (Alias)</option>
+            <option value="NS">NS (Nameserver)</option>
+          </select>
+          <button id="runPropBtn" type="button" class="btn btn-primary">প্রসার পরীক্ষা করুন</button>
+        </div>
+        <div class="summary-strip">
+          <span id="propConsensusBadge" class="status-badge">Consensus: Pending</span>
+          <span id="propStatusText" style="font-size:0.85rem;color:var(--text-muted);">Compare answers concurrently across 6 global DoH resolvers.</span>
+        </div>
+        <div class="prop-track" style="margin-bottom:10px;">
+          <div id="propConsensusBar" class="prop-fill"></div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Resolver</th>
+                <th>Location / IP</th>
+                <th>Status</th>
+                <th>Answers</th>
+                <th>TTL</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="propResultsBody">
+              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="reverse" hidden>
+        <div class="panel-head-row">
+          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+        </div>
+        <div class="input-row">
+          <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
+          <button id="useMyIpBtn" type="button" class="btn btn-secondary">আমার আইপি ব্যবহার করুন</button>
+          <button id="runReverseBtn" type="button" class="btn btn-primary">পিটিআর রেকর্ড পরীক্ষা করুন</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">ARPA Pointer:</span>
+          <code id="reverseArpaVal">8.8.8.8.in-addr.arpa</code>
+          <span id="fcrdnsBadge" class="status-badge">FCrDNS: Pending</span>
+          <span id="reverseStatusText" style="font-size:0.85rem;color:var(--text-muted);">Ready for PTR and forward-confirmed reverse DNS check.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IP Address</th>
+                <th>PTR Hostname</th>
+                <th>TTL</th>
+                <th>FCrDNS Status</th>
+              </tr>
+            </thead>
+            <tbody id="reverseResultsBody">
+              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="osguide" hidden>
+        <div class="panel-head-row">
+          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+        </div>
+        <div class="os-controls-grid">
+          <div class="ctrl-box">
+            <label for="osSelect">ডিভাইস / অপারেটিং সিস্টেম</label>
+            <select id="osSelect">
+              <option value="windows11">Windows 11 / 10</option>
+              <option value="macos">macOS (MacBook / iMac)</option>
+              <option value="linux">Linux (systemd-resolved)</option>
+              <option value="android">Android (Private DNS / DoT)</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="chrome">Chrome / Edge (Secure DNS)</option>
+              <option value="router">Wi-Fi Router (Whole Network)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="dnsPresetSelect">টার্গেট ডিএনএস প্রদানকারী</label>
+            <select id="dnsPresetSelect">
+              <option value="cloudflare">Cloudflare (1.1.1.1)</option>
+              <option value="google">Google Public DNS (8.8.8.8)</option>
+              <option value="quad9">Quad9 Security (9.9.9.9)</option>
+              <option value="adguard">AdGuard DNS (94.140.14.14)</option>
+            </select>
+          </div>
+        </div>
+        <div id="osGuideOutput" class="os-guide-output">Select an OS and DNS provider above to generate copy-ready check, setup, and flush commands.</div>
+      </div>
+
+      <p class="privacy-sla">100% ব্রাউজার-সাইড ডিএনএস-ওভার-এইচটিটিপি (RFC 8484) এবং ওয়েবআরটিসি আইসি চেক: শূন্য ইতিহাস লগিং, শূন্য ইনস্টলেশন প্রয়োজন।</p>
+      <script>window.DNS_CONFIG = {"defaultMode": "mydns", "pageSlug": "/bn/", "lang": "bn"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">স্পনসর / এডসেন্স রেডি স্লট (ডিএনএস কনসোলের নিচে, জিরো লেআউট শিফট)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>আপনার DNS কী বা DNS সার্ভার কী তা খোঁজা সাধারণত আপনাকে ডোমেইন প্রোপাগেশনের টেবিলে নিয়ে যায়, যেগুলো ডোমেইন না লিখে পর্যন্ত ফাঁকা থাকে, অথবা এমন অন্ধকার টার্মিনালের আউটপুট দেখায় যেখানে কোনো নির্দেশনা থাকে না। WhatIsMyDNS তাৎক্ষণিকভাবে আপনার সক্রিয় রিকার্সিভ DNS রিজলভারের IP শনাক্ত করে, আপনার DNS কোয়েরি ISP-এর মাধ্যমে যাচ্ছে নাকি Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9, AdGuard বা NextDNS-এর মতো পাবলিক প্রোভাইডারের মাধ্যমে যাচ্ছে তা নির্ণয় করে, EDNS Client Subnet এক্সপোজার পরীক্ষা করে এবং DoH স্পিড টেস্টিং, DNS লুকআপ, প্রোপাগেশন ও OS সেটআপ কমান্ডগুলো একটি পরিষ্কার, লাইট-ফার্স্ট ওয়ার্কস্পেসে রাখে।</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>আপনার ডিএনএস সার্ভার, লিক শনাক্তকরণ ও ডিওএইচ গতি পরীক্ষার সম্পূর্ণ গাইড</h2>
+        <div class="aeo-capsule">পেজ লোডের সময়, WhatIsMyDNS আপনার ব্রাউজার থেকে একটি নন-ক্যাশড রিকার্সিভ প্রোব এবং ক্লাউডফ্লার এজ ট্রেস কুয়েরি করে আপনার লাইভ ডিএনএস রেজলভার আইপি, আপস্ট্রিম প্রোভাইডার, পাবলিক ইগ্রেস আইপি এবং ইডিএনএস ক্লায়েন্ট সাবনেট ফরওয়ার্ডিং স্ট্যাটাস প্রকাশ করে। শনাক্ত রেজলভারকে আপনার ভিপিএন বা এনক্রিপ্টেড ডিএনএস সেটিংসের সাথে তুলনা করে নিশ্চিত করুন যে আপনার কুয়েরি গোপনীয় নাকি লিক হচ্ছে।</div>
+
+        <h3>1. আমাদের ইনস্ট্যান্ট ডিএনএস চেকার কীভাবে আপনার সক্রিয় ডিএনএস সার্ভার ও ইডিএনএস গোপনীয়তা শনাক্ত করে</h3>
+        <p>প্রতিবার কোনো ওয়েবসাইট খোলার সময়, আপনার অপারেটিং সিস্টেম বা ব্রাউজার হোস্টনেমটিকে একটি রিকার্সিভ ডিএনএস রেজলভারের হাতে তুলে দেয়, যা ডোমেইন নামকে আইপিভি৪ বা আইপিভি৬ ঠিকানায় রূপান্তর করে। নিরাপত্তার কারণে ব্রাউজার সরাসরি লোকাল ওএস সকেট টেবিল পড়তে পারে না, তাই WhatIsMyDNS একটি অনন্য র্যান্ডমাইজড সাবডোমেইন HTTPS-এর মাধ্যমে রেজলভ করে, যাতে অথরিটেটিভ প্রোব আপনার লুকআপ পরিচালনাকারী রিকার্সিভ ডিএনএস সার্ভারের সঠিক পাবলিক আইপি ঠিকানাটি দেখতে পায়।</p>
+
+        <h3>2. ডিএনএস লিক, ওয়েবআরটিসি আইপি এক্সপোজার ও রেজলভার হাইজ্যাকিং কীভাবে শনাক্ত করবেন</h3>
+        <p>একটি ভিপিএন চালালে স্বয়ংক্রিয়ভাবে এনক্রিপ্টেড টানেলের ভেতরে ডিএনএস অনুরোধ রুট হয় না। উইন্ডোজ ১১, ম্যাকওএস এবং ডুয়াল-স্ট্যাক আইপিভি৬ নেটওয়ার্কে, ভুল কনফিগার করা নেটওয়ার্ক অ্যাডাপ্টার বা স্মার্ট মাল্টি-হোমড নেম রেজলিউশন এখনও ডিএনএস কুয়েরি সরাসরি আপনার আইএসপি রেজলভারে পাঠাতে পারে, আর ওয়েব ট্রাফিক ভিপিএন গেটওয়ে দিয়ে বের হয়। রি-রান এক্সটেন্ডেড ৩এক লিক চেক ক্লিক করলে তিনটি নতুন অক্যাশড লুকআপ এবং একটি লাইভ ওয়েবআরটিসি আইসি ক্যান্ডিডেট স্ক্যান করা হয়, যাতে আপনি স্প্লিট-ডিএনএস লিক এবং ব্রাউজার আইপি মিসম্যাচ অবিলম্বে ধরে ফেলতে পারেন।</p>
+
+        <h3>3. উইন্ডোজ ১১, ম্যাক, লিনাক্স, অ্যান্ড্রয়েড ও আইফোনে ডিএনএস কীভাবে পরীক্ষা, পরিবর্তন ও ফ্লাশ করবেন</h3>
+        <p>একবার আপনি কোন DNS সার্ভার ব্যবহার করছেন তা জানলে, ধীর ISP DNS থেকে এনক্রিপ্টেড DNS-over-HTTPS (DoH) বা DNS-over-TLS (DoT) এ পরিবর্তন করতে দুই মিনিটের কম সময় লাগে। আমাদের Check &amp; Change DNS কমান্ড বিল্ডার ব্যবহার করুন অথবা আপনার প্ল্যাটফর্মের সাথে মিল করুন ipconfig, scutil, বা resolvectl দিয়ে সক্রিয় রেজলভার পরীক্ষা করতে, 1.1.1.1, 8.8.8.8, 9.9.9.9, বা AdGuard DNS প্রয়োগ করতে এবং পুরনো স্থানীয় DNS ক্যাশ এন্ট্রি ফ্লাশ করতে।</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyDNS</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>RFC 8484 DoH &amp; WebRTC ICE Diagnostics</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">ডিএনএস টুলস</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>দ্রুত নেটওয়ার্ক ডায়াগনস্টিকসের জন্য বিল্ট-ইন ব্রাউজার ডিএনএস টুলস</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>অটো রিকার্সিভ ডিএনএস ও ইডিএনএস ডিটেক্টর</h3><p>লোডের সময় আপনার সক্রিয় ডিএনএস রেজলভার আইপি, প্রদানকারীর নাম, ভৌগোলিক এজ, পাবলিক ইগ্রেস আইপি ও ইডিএনএস ক্লায়েন্ট সাবনেট গোপনীয়তা স্বয়ংক্রিয়ভাবে প্রকাশ করে।</p></div>
+          <div class="mini-card"><h3>৩এক্স ডিএনএস লিক ও ওয়েবআরটিসি আইসই অডিটর</h3><p>আইএসপি ডিএনএস লিক ও ওয়েবআরটিসি আইপি এক্সপোজার ধরে ফেলার জন্য তিনটি নন-ক্যাশড রিকার্সিভ প্রোব এবং ব্রাউজার আরটিসিপিয়ারকানেকশন আইসই পরিদর্শন চালায়।</p></div>
+          <div class="mini-card"><h3>লাইভ ব্রাউজার ডোহ স্পিড বেঞ্চমার্ক</h3><p>আপনার সর্বনিম্ন ল্যাটেন্সি রেজলভার শনাক্ত করতে ক্লাউডফ্লেয়ার, গুগল, কোয়াডনাইন, অ্যাডগার্ড ও কন্ট্রোল ডি জুড়ে প্রদানকারী প্রতি তিনটি লাইভ এইচটিটিপিএস ডিএনএস কুয়েরি সময় নেয়।</p></div>
+          <div class="mini-card"><h3>DNS অনুসন্ধান, প্রোপাগেশন ও রিভার্স PTR</h3><p>এক কনসোলেই A, AAAA, MX, TXT, SPF, DMARC, DNSSEC AD ফ্ল্যাগ, ৬-রেজলভার প্রোপাগেশন ঐকমত্য এবং FCrDNS রিভার্স PTR রেকর্ড পরিদর্শন করুন।</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>৩ ধাপে আপনার DNS সার্ভার পরীক্ষা করুন এবং লিক ঠিক করুন</h2>
+        <ol>
+          <li>আপনার সক্রিয় রেজলভার IP, আপস্ট্রিম প্রদানকারী এবং EDNS Client Subnet-এর অবস্থা যাচাই করতে পেজের উপরে থাকা My DNS ও Leak Check টাইলগুলো পরিদর্শন করুন।</li>
+          <li>VPN ব্যবহার করলে Re-Run Extended 3x Leak Check ক্লিক করে নিশ্চিত করুন যে তিনটি প্রোব এবং WebRTC ICE ক্যান্ডিডেট আপনার প্রত্যাশিত এনক্রিপ্টেড টানেলের সঙ্গে মেলে।</li>
+          <li>আপনার অঞ্চলের দ্রুততম DoH সার্ভার খুঁজতে DNS Speed Test-এ যান, তারপর Check &amp; Change DNS থেকে সঠিক সেটআপ ও ফ্লাশ কমান্ড কপি করুন।</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>কেন নেটওয়ার্ক প্রকৌশলী ও সাধারণ ব্যবহারকারীরা WhatIsMyDNS-কে বিশ্বাস করেন</h2>
+        <ul>
+          <li>ফাঁকা প্রোপাগেশন ফর্ম বা কাঁচা মনোস্পেস ডাম্পের বদলে পেজের উপরেই আপনার আসল রিকার্সিভ DNS রেজলভার দেখায়।</li>
+          <li>স্বচ্ছ লাইট-ফার্স্ট নেটওয়ার্ক স্লেট ইন্টারফেস ডে/নাইট টগলসহ, উপরের ফোল্ডে শূন্য বিজ্ঞাপন বিন্যাস এবং RFC 8484 ওয়্যারফরম্যাট + জেএসওএন ডিওএইচ যাচাইকরণ।</li>
+          <li>একীভূত ৬-মোড ওয়ার্কস্পেস এবং ডিএনএস লিক টেস্ট, স্পিড টেস্ট, রেকর্ড লুকআপ, প্রোপাগেশন, রিভার্স পিটিআর এবং ৭২ ভাষার অপারেটিং সিস্টেম গাইডের জন্য বিশেষ স্প্লিট টুলস।</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>সচরাচর জিজ্ঞাসিত প্রশ্ন</h2>
+        <details open>
+          <summary>আমার বর্তমান ডিএনএস সার্ভার কী এবং আমি কীভাবে যাচাই করব যে আমার ডিএনএস লিক হচ্ছে কিনা অথবা হাইজ্যাক করা হয়েছে কিনা?</summary>
+          <p>WhatIsMyDNS পেজ লোড হওয়ার সঙ্গে সঙ্গে উপরের দিকে থাকা Active DNS Resolver IP ও DNS Provider টাইলগুলো দেখুন। আপনি VPN অথবা Cloudflare 1.1.1.1 বা Quad9 9.9.9.9-এর মতো কাস্টম প্রোভাইডার চালু করে থাকলে, Re-Run Extended 3x Leak Check-এ ক্লিক করুন: আপনার ISP-এর নাম বা অপ্রত্যাশিত মিশ্র প্রোভাইডার দেখা গেলে তা DNS লিক বা রাউটার ওভাররাইড নির্দেশ করে।</p>
+        </details>
+        <details>
+          <summary>১.১.১.১ (ক্লাউডফ্লেয়ার) নাকি ৮.৮.৮.৮ (গুগল) গতিতে দ্রুত এবং গোপনীয়তার জন্য নিরাপদ?</summary>
+          <p>Cloudflare 1.1.1.1 এবং Google 8.8.8.8 উভয়ই নিরাপদ, অনি-কাস্ট-রুটেড পাবলিক ডিএনএস রেজলভার যাদের শক্তিশালী আপটাইম এবং ডিএনএসইএসই ভ্যালিডেশন রয়েছে। Cloudflare 1.1.1.1 ইডিএনএস ক্লায়েন্ট সাবনেট ডেটা সরিয়ে ফেলে এবং শক্তিশালী গোপনীয়তার জন্য ২৪ ঘণ্টা লগ পার্জের প্রতিশ্রুতি দেয়, অন্যদিকে Google 8.8.8.8 সিডিএন লোকালিটি এবং বিশ্বব্যাপী সংগতির ওপর জোর দেয়; আপনার অবস্থান থেকে কোনটি কম ল্যাটেন্সি প্রদান করে তা পরিমাপ করতে আমাদের লাইভ ডিএনএস স্পিড টেস্ট চালু করুন।</p>
+        </details>
+        <details>
+          <summary>আমি কীভাবে উইন্ডোজ ১১ (সিএমডি), ম্যাক, লিনাক্স, অ্যান্ড্রয়েড এবং আইফোনে আমার ডিএনএস সেটিংস যাচাই করব?</summary>
+          <p>Windows 11 কমান্ড প্রম্পটে ipconfig /all | findstr /i &quot;DNS Servers&quot; রান করুন। macOS টার্মিনালে scutil --dns রান করুন। লিনাক্সে resolvectl status রান করুন। অ্যান্ড্রয়েডে সেটিংস &gt; নেটওয়ার্ক ও ইন্টারনেট &gt; প্রাইভেট ডিএনএস চেক করুন, এবং আইফোনে সেটিংস &gt; ওয়াই-ফাই &gt; (i) &gt; কনফিগার ডিএনএস ট্যাপ করুন, অথবা যেকোনো মোবাইল ব্রাউজারে WhatIsMyDNS লোড করে আপনার সক্রিয় রেজলভার তাৎক্ষণিক শনাক্ত করুন।</p>
+        </details>
+        <details>
+          <summary>আমার ভিপিএন চালু থাকলেও আমার ব্রাউজার কেন আমার আইএসপির ডিএনএস দেখায়?</summary>
+          <p>একটি সক্রিয় ভিপিএন যা আপনার আইএসপি ডিএনএস রেজলভার দেখায়, তার মানে ডিএনএস কুয়েরিগুলি এনক্রিপ্টেড ভিপিএন টানেল বাইপাস করছে, যা প্রায়শই উইন্ডোজ স্মার্ট মাল্টি-হোমড নেম রেজলিউশন, অনরুটেড আইপিভি-৬ ট্রাফিক, রাউটার-পুশড ডিএইচসিপি ডিএনএস, অথবা ব্রাউজার সিকিউর ডিএনএস ওভাররাইডের কারণে হয়। আপনার ভিপিএন অ্যাপের ভেতরে ডিএনএস লিক প্রোটেকশন সক্রিয় করুন, আপনার ভিপিএন যদি আইপিভি-৬ সমর্থন না করে তবে আইপিভি-৬ নিষ্ক্রিয় করুন, এবং ৩এক্স লিক চেক পুনরায় চালু করুন।</p>
+        </details>
+        <details>
+          <summary>আমার ডিএনএস সার্ভার পরিবর্তন করলে কি ইন্টারনেট গতি বাড়ে অথবা গেমিং পিং কমে?</summary>
+          <p>1.1.1.1 বা 8.8.8.8 এর মতো দ্রুত DNS সার্ভারে পরিবর্তন করলে সংযোগ খোলার আগে নাম-সমাধানের বিলম্ব কমে প্রাথমিক ওয়েবসাইট লুকআপ এবং পেজ শুরু হওয়ার সময় দ্রুত হয়। এটি কাঁচা ডাউনলোড Mbps ব্যান্ডউইথ বাড়ায় না বা গেম ক্লায়েন্ট ইতিমধ্যে ম্যাচ সার্ভার IP-এ সংযুক্ত থাকার পর স্থিতাবস্থার ইন-গেম পিং কমায় না।</p>
+        </details>
+        <details>
+          <summary>ডিএনএস-ওভার-এইচটিটিপিএস (ডিওএইচ) এবং অ্যান্ড্রয়েড প্রাইভেট ডিএনএস (ডিওটি) কীভাবে কুয়েরি সুরক্ষিত করে?</summary>
+          <p>প্রথাগত UDP পোর্ট 53 DNS ডোমেইন নাম প্লেইনটেক্সটে পাঠায় যা স্থানীয় Wi-Fi অপারেটর এবং ISP পড়তে বা পরিবর্তন করতে পারে। DNS-over-HTTPS (DoH, পোর্ট 443) এবং Android Private DNS যা DNS-over-TLS (DoT, পোর্ট 853) ব্যবহার করে, আপনার ডিভাইস এবং রেজলভারের মধ্যে কুয়েরি এনক্রিপ্ট করে, যা শোনা এবং পথের মাঝে DNS ছেড়ে দেওয়া রোধ করে।</p>
+        </details>
+        <details>
+          <summary>এ, এমএক্স, সিনেম অথবা টেক্সট রেকর্ড পরিবর্তনের পর ডিএনএস প্রোপাগেশনে কত সময় লাগে?</summary>
+          <p>পুরোনো রেকর্ডের Time To Live (TTL) মান অনুযায়ী DNS পরিবর্তনগুলো বিশ্বব্যাপীভাবে ছড়িয়ে পড়ে। সাধারণত এই সময় ৫ মিনিট (300s) থেকে ২৪ ঘণ্টা (86400s) হয়, যদিও আধুনিক বেশিরভাগ পাবলিক রেজলভার ১৫ থেকে ৬০ মিনিটের মধ্যে হালনাগাদ করে। ছয়টি স্বাধীন বৈশ্বিক DoH রেজলভারে তাৎক্ষণিক সম্মতি যাচাই করতে আমাদের Propagation ট্যাবটি ব্যবহার করুন।</p>
+        </details>
+        <details>
+          <summary>ওয়েবসাইট লোড না হলে আমি কীভাবে আমার DNS ক্যাশ ফ্লাশ এবং রিসেট করব?</summary>
+          <p>Windows 11/10-এ Command Prompt খুলে ipconfig /flushdns চালান। macOS-এ sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder চালান। systemd-resolved সহ Linux-এ sudo resolvectl flush-caches চালান। Chrome বা Edge-এ chrome://net-internals/#dns খুলে Clear host cache-এ ক্লিক করুন এবং ফোনে Airplane Mode পাঁচ সেকেন্ডের জন্য চালু করে বন্ধ করুন।</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% ব্রাউজার-সাইড ডিএনএস-ওভার-এইচটিটিপি (RFC 8484) এবং ওয়েবআরটিসি আইসি চেক: শূন্য ইতিহাস লগিং, শূন্য ইনস্টলেশন প্রয়োজন।</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyDNS</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser DNS Resolver, Leak Test &amp; DoH Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/dns-modes.js" defer></script>
+  <script src="/assets/js/dns-engine.js" defer></script>
+</body>
+</html>

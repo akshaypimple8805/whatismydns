@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Τι είναι το DNS μου; Έλεγχος Διακομιστή DNS, Έλεγχος Ρύθμισης &amp; Ταχύτητα DoH</title>
+  <meta name="description" content="Βρείτε ποιον διακομιστή DNS χρησιμοποιείτε αυτήν τη στιγμή. Αμέσος έλεγχος DNS προγράμματος περιήγησης, έλεγχος ρύθμισης DNS και WebRTC, live δοκιμή ταχύτητας DoH, αναζήτηση A/MX/TXT, και εντολές ρύθμισης λειτουργικού συστήματος.">
+  <meta name="theme-color" content="#f9fafb">
+  <link rel="canonical" href="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="en" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismydns.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismydns.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismydns.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismydns.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismydns.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismydns.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismydns.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismydns.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismydns.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismydns.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismydns.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismydns.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismydns.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismydns.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismydns.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismydns.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismydns.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismydns.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismydns.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismydns.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismydns.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismydns.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismydns.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismydns.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismydns.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismydns.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismydns.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismydns.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismydns.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismydns.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismydns.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismydns.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismydns.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismydns.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismydns.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismydns.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismydns.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismydns.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismydns.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismydns.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismydns.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismydns.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismydns.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismydns.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismydns.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismydns.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismydns.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismydns.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismydns.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismydns.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismydns.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismydns.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismydns.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismydns.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismydns.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismydns.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismydns.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismydns.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismydns.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismydns.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismydns.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismydns.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismydns.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismydns.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismydns.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismydns.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismydns.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismydns.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismydns.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismydns.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismydns.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Τι είναι το DNS μου; Έλεγχος Διακομιστή DNS, Έλεγχος Ρύθμισης &amp; Ταχύτητα DoH">
+  <meta property="og:description" content="Βρείτε ποιον διακομιστή DNS χρησιμοποιείτε αυτήν τη στιγμή. Αμέσος έλεγχος DNS προγράμματος περιήγησης, έλεγχος ρύθμισης DNS και WebRTC, live δοκιμή ταχύτητας DoH, αναζήτηση A/MX/TXT, και εντολές ρύθμισης λειτουργικού συστήματος.">
+  <meta property="og:url" content="https://whatismydns.maharashtraboardsolutions.net/el/">
+  <meta property="og:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Τι είναι το DNS μου; Έλεγχος Διακομιστή DNS, Έλεγχος Ρύθμισης &amp; Ταχύτητα DoH">
+  <meta name="twitter:description" content="Βρείτε ποιον διακομιστή DNS χρησιμοποιείτε αυτήν τη στιγμή. Αμέσος έλεγχος DNS προγράμματος περιήγησης, έλεγχος ρύθμισης DNS και WebRTC, live δοκιμή ταχύτητας DoH, αναζήτηση A/MX/TXT, και εντολές ρύθμισης λειτουργικού συστήματος.">
+  <meta name="twitter:image" content="https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233730a3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='19' fill='none' stroke='%232dd4bf' stroke-width='3.5'/%3E%3Cpath d='M14 25h36M14 39h36' stroke='%23ffffff' stroke-width='3'/%3E%3Ccircle cx='49' cy='15' r='5.5' fill='%232dd4bf'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismydns.maharashtraboardsolutions.net/#website", "name": "WhatIsMyDNS", "url": "https://whatismydns.maharashtraboardsolutions.net/", "inLanguage": "el"}, {"@type": "ImageObject", "@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismydns.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/el/#webpage", "url": "https://whatismydns.maharashtraboardsolutions.net/el/", "name": "Τι είναι το DNS μου; Έλεγχος Διακομιστή DNS, Έλεγχος Ρύθμισης & Ταχύτητα DoH", "inLanguage": "el", "isPartOf": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismydns.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "Βρείτε ποιον διακομιστή DNS χρησιμοποιείτε αυτήν τη στιγμή. Αμέσος έλεγχος DNS προγράμματος περιήγησης, έλεγχος ρύθμισης DNS και WebRTC, live δοκιμή ταχύτητας DoH, αναζήτηση A/MX/TXT, και εντολές ρύθμισης λειτουργικού συστήματος."}, {"@type": "BreadcrumbList", "@id": "https://whatismydns.maharashtraboardsolutions.net/el/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://whatismydns.maharashtraboardsolutions.net/el/"}]}, {"@type": "WebApplication", "@id": "https://whatismydns.maharashtraboardsolutions.net/el/#app", "name": "Τι είναι το DNS μου; Αμέσος Διακομιστής DNS, Έλεγχος Ρύθμισης & Ταχύτητας", "url": "https://whatismydns.maharashtraboardsolutions.net/el/", "inLanguage": "el", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Βρείτε ποιον διακομιστή DNS χρησιμοποιείτε αυτήν τη στιγμή. Αμέσος έλεγχος DNS προγράμματος περιήγησης, έλεγχος ρύθμισης DNS και WebRTC, live δοκιμή ταχύτητας DoH, αναζήτηση A/MX/TXT, και εντολές ρύθμισης λειτουργικού συστήματος."}, {"@type": "HowTo", "@id": "https://whatismydns.maharashtraboardsolutions.net/el/#howto", "name": "Πώς να Ελέγξετε τον Διακομιστή DNS και να Διωρθώσετε Ροές σε 3 Βήματα", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "Επισκοπή των πλακιδίων «Ο Δικός μου DNS » και «Έλεγχος Ροών» στην κορυφή της σελίδας για επαλήθευση της ενεργής διεύθυνσης IP του διανομέα, του εξωτερικού πάροχου και της κατάστασης EDNS Client Subnet."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "Κάντε κλικ στην επιλογή «Επανεκτέλεση Επεκταμένου Έλεγχου Ροών 3x» αν χρησιμοποιείτε VPN για να επιβεβαιώσετε ότι οι τρεις δοκιμές και οι υποψήφιοι WebRTC ICE ταιριάζουν με τον αναμενόμενο κρυπτογραφημένο σωλήνα."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "Μετάβετε στο «Έλεγχος Ταχύτητας DNS » για να βρείτε τον πιο γρήγορο διακομιστή DoH στην περιοχή σας, στη συνέχεια αντιγράψτε τις ακριβείς εντολές ρύθμισης και καθαρισμού από «Έλεγχος και Αλλαγή DNS »."}]}, {"@type": "FAQPage", "@id": "https://whatismydns.maharashtraboardsolutions.net/el/#faq", "mainEntity": [{"@type": "Question", "name": "Ποιος είναι ο τρέχων διακομιστής DNS μου και πώς ελέγχω αν το DNS μου διαρρέει ή έχει καταχθ een;", "acceptedAnswer": {"@type": "Answer", "text": "Εξετάστε τα πλακίδια Active DNS Resolver IP και DNS Provider στην κορυφή του WhatIsMyDNS αμέσως μετά τη φόρτωση της σελίδας. Εάν έχετε ενεργοποιήσει VPN ή προσαρμοσμένο πάροχο όπως Cloudflare 1.1.1.1 ή Quad9 9.9.9.9, κάντε κλικ στο Re-Run Extended 3x Leak Check: η εμφάνιση του ονόματος του ISP σας ή απροσδόκητων μικτών παρόχων υποδεικνύει διαρροή DNS ή παράκαμψη από τον δρομολογητή."}}, {"@type": "Question", "name": "Το 1.1.1.1 (Cloudflare) ή το 8.8.8.8 (Google) είναι ταχύτερα και ασφαλή για την ιδιωτικότητα;", "acceptedAnswer": {"@type": "Answer", "text": "Και το Cloudflare 1.1.1.1 και το Google 8.8.8.8 είναι ασφαλείς, με anycast δρομολόγηση δημόσιες υπηρεσίες DNS με ισχυρή διαθεσιμότητα και επαλήθευση DNSSEC. Το Cloudflare 1.1.1.1 αφαιρεί δεδομένα EDNS Client Subnet και δεσμεύεται σε καθαρισμό αρχείων καταγραφής σε 24 ώρες για μεγαλύτερη ιδιωτικότητα, ενώ το Google 8.8.8.8 επισημαίνει την τοπικότητα CDN και την παγκόσμια συνέπεια; εκτελέστε το Live DNS Speed Test μας για να μετρήσετε ποιο από τα δύο προσφέρει χαμηλότερη καθυστέρηση από την τοποθεσία σας."}}, {"@type": "Question", "name": "Πώς ελέγχω τις ρυθμίσεις DNS μου στα Windows 11 (cmd), Mac, Linux, Android, και iPhone;", "acceptedAnswer": {"@type": "Answer", "text": "Στο Windows 11 Command Prompt τρέξτε ipconfig /all | findstr /i \"DNS Servers\". Στο macOS Terminal τρέξτε scutil --dns. Στο Linux τρέξτε resolvectl status. Στο Android ελέγξτε Ρυθμίσεις > Δίκτυο & internet > Ιδιωτικό DNS, και στο iPhone πατήστε Ρυθμίσεις > Wi-Fi > (i) > Ρύθμιση DNS, ή φορτώστε το WhatIsMyDNS σε οποιοδήποτε πρόγραμμα περιήγησης κινητού για να εντοπίσετε αμέσως τον ενεργό δια cente υστή σας."}}, {"@type": "Question", "name": "Γιατί ο περιηγητής μου εμφανίζει το DNS του ISP μου ακόμα και όταν το VPN είναι ενεργοποιημένο;", "acceptedAnswer": {"@type": "Answer", "text": "Ένεργη VPN που εμφανίζει τον DNS resolver του ISP σας σημαίνει ότι τα ερωτήματα DNS παρακάμπτουν το κρυπτογραφημένο σωλήνα της VPN, συνήθως λόγω του Windows Smart Multi-Homed Name Resolution, μη διαδρομημένου κίνησης IPv6, DHCP DNS που στέλνει ο δρομολογητής ή substitutions Secure DNS του προγράμματος περιήγησης. Ενεργοποιήστε την προστασία από διαρροές DNS στην εφαρμογή της VPN σας, απενεργοποιήστε το IPv6 εάν δεν υποστηρίζεται από την VPN σας, και εκτελέστε ξανά τον 3x Leak Check."}}, {"@type": "Question", "name": "Μπορεί η αλλαγή του διακομιστή DNS μου να βελτιώσει την ταχύτητα του διαδικτύου ή να μειώσει το ping στα παιχνίδια;", "acceptedAnswer": {"@type": "Answer", "text": "Η αλλαγή σε έναν πιο ταχύ διακομιστή DNS όπως το 1.1.1.1 ή το 8.8.8.8 επιταχύνει τις αρχικές αναζητήσεις ιστοσελίδων και τους χρόνους έναρξης σελίδων με τη μείωση της καθυστέρησης επίλυσης ονόματος πριν από την άνοιγμα μιας σύνδεσης. Δεν αυξάνει το πρωτότυπο ψηφιακό εύρος ζώνης σε Mbps ή μειώνει την σταθερή καθυστέρηση ping σε παιχνίδια αφού ο πελάτης παιχνιδιού είναι ήδη συνδεδεμένος σε μια διεύθυνση IP διακομιστή αντιπαλού."}}, {"@type": "Question", "name": "Πώς προστατεύουν τα ερωτήματα το DNS-over-HTTPS (DoH) και το Android Private DNS (DoT);", "acceptedAnswer": {"@type": "Answer", "text": "Ο παραδοσιακός διακομιστής DNS στην θύρα UDP 53 στέλνει ονόματα τομέων σε απλό κείμενο που μπορούν να διαβάσουν ή να αλλάξουν οι τοπικοί χειριστές Wi-Fi και οι παροχοί υπηρεσιών Internet. Το DNS-over-HTTPS (DoH, θύρα 443) και το Private DNS του Android χρησιμοποιώντας DNS-over-TLS (DoT, θύρα 853) κρυπτογραφούν τα ερωτήματα μεταξύ της συσκευής σας και του επιλυτή, αποτρέποντας την ακρόαση και την παρεμβολή DNS."}}, {"@type": "Question", "name": "Πόσο χρόνο χρειάζεται η διάδοση DNS μετά την αλλαγή εγγραφών A, MX, CNAME, ή TXT;", "acceptedAnswer": {"@type": "Answer", "text": "Οι αλλαγές DNS διαδίδονται παγκοσμίως σύμφωνα με την τιμή Time To Live (TTL) της παλιάς εγγραφής, συνήθως 5 λεπτά (300s) έως 24 ώρες (86400s), αν και η majoria των σύγχρονων δημόσιων resolvers ενημερώνεται εντός 15 έως 60 λεπτών. Χρησιμοποιήστε την καρτέλα Propagation για να ελέγξετε ζωντανή συμφωνία σε έξι ανεξάρτητους παγκόσμιους resolvers DoH."}}, {"@type": "Question", "name": "Πώς καθαρίζω και επαναφέρω την cache DNS μου όταν οι ιστοσελίδες δεν φορτώνουν;", "acceptedAnswer": {"@type": "Answer", "text": "Στα Windows 11/10 ανοίξτε το Command Prompt και εκτελέστε ipconfig /flushdns. Στα macOS εκτελέστε sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder. Στα Linux με systemd-resolved εκτελέστε sudo resolvectl flush-caches. Στο Chrome ή Edge ανοίξτε το chrome://net-internals/#dns και κάντε κλικ στο Clear host cache, και στα τηλέφωνα ενεργοποιήστε τη λειτουργία Αεροπλάνου για πέντε δευτερόλεπτα."}}]}]}</script>
+</head>
+<body data-default-mode="mydns">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/el/" class="brand" aria-label="WhatIsMyDNS Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><ellipse cx="16" cy="16" rx="5.5" ry="12" stroke="#0f766e" stroke-width="1.9"/><path d="M5 12h22M5 20h22" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="8" r="3" fill="#0f766e"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyDNS</strong>
+          <small>Αμέσος DNS Resolver, Έλεγχος Ρύθμισης &amp; Ταχύτητα DoH</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/el/" aria-current="page">Αρχική</a>
+        <a href="/tools/">Εργαλεία DNS</a>
+        <a href="#guide">Οδηγός</a>
+        <a href="/contact/">Επικοινωνία</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el" selected>Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/el/">Αρχική</a>
+      <a href="/tools/">Εργαλεία DNS</a>
+      <a href="#guide">Οδηγός</a>
+      <a href="/contact/">Επικοινωνία</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">Τι είναι το DNS μου; Αμέσος Διακομιστής DNS, Έλεγχος Ρύθμισης &amp; Ταχύτητας</h1>
+      <p class="hero-subtitle">Αυτόματη ανίχνευση της ενεργής διεύθυνσης IP αναδρομικού DNS resolver, ISP vs 1.1.1.1 / 8.8.8.8 πάροχος, ιδιωτικότητα EDNS, ρύθμιση WebRTC, και ζωντανή καθυστέρηση DoH σε δευτερόλεπτα.</p>
+      <div class="hero-pills" aria-label="Dedicated DNS diagnostic tools">
+        <a href="/dns-leak-test/" class="hero-pill">Ο DNS μου &amp; Έλεγχος Ροής</a>
+        <a href="/dns-speed-test/" class="hero-pill">Τεστ Ταχύτητας DNS</a>
+        <a href="/dns-lookup/" class="hero-pill">Αναζήτηση DNS</a>
+        <a href="/dns-propagation-checker/" class="hero-pill">Διαδοχή</a>
+        <a href="/reverse-dns-lookup/" class="hero-pill">Αντίστροφη PTR</a>
+        <a href="/how-to-check-and-change-dns/" class="hero-pill">Έλεγχος &amp; Αλλαγή DNS</a>
+      </div>
+    </div>
+
+    <section id="dnsConsole" class="console-card" data-default-mode="mydns" aria-label="Interactive DNS Resolver, Leak Test, Speed Benchmark and Lookup Console">
+      <div class="mode-tabs" role="tablist" aria-label="DNS diagnostic modes">
+        <button type="button" class="mode-tab active" data-mode="mydns" role="tab" aria-selected="true">Ο DNS μου &amp; Έλεγχος Ροής</button>
+        <button type="button" class="mode-tab" data-mode="speed" role="tab" aria-selected="false">Τεστ Ταχύτητας DNS</button>
+        <button type="button" class="mode-tab" data-mode="lookup" role="tab" aria-selected="false">Αναζήτηση DNS</button>
+        <button type="button" class="mode-tab" data-mode="propagation" role="tab" aria-selected="false">Διαδοχή</button>
+        <button type="button" class="mode-tab" data-mode="reverse" role="tab" aria-selected="false">Αντίστροφη PTR</button>
+        <button type="button" class="mode-tab" data-mode="osguide" role="tab" aria-selected="false">Έλεγχος &amp; Αλλαγή DNS</button>
+      </div>
+
+      <div data-panel="mydns">
+        <div class="panel-head-row">
+          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Ενεργή Διεύθυνση IP Resolver DNS</span>
+            <span id="resolverIpVal" class="metric-value">Detecting...</span>
+            <span id="resolverGeoSub" class="metric-sub">Querying recursive resolver</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Προμηθευτής DNS / ISP</span>
+            <span id="resolverOrgVal" class="metric-value">Detecting...</span>
+            <span class="metric-sub">Detected upstream DNS</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Δημόσια Διεύθυνση IP σας</span>
+            <span id="clientIpVal" class="metric-value">Detecting...</span>
+            <span id="clientLocSub" class="metric-sub">Browser egress IP</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">EDNS Client Subnet</span>
+            <span id="ednsSubnetVal" class="metric-value">Checking...</span>
+            <span id="ednsGeoSub" class="metric-sub">ECS forwarding status</span>
+          </div>
+        </div>
+
+        <div id="leakVerdictBanner" class="verdict-banner" role="status">Querying live recursive DNS resolver and public egress IP...</div>
+
+        <div class="webrtc-box">
+          <div><strong>WebRTC ICE Leak Check:</strong> <span id="webrtcStatusVal" class="status-badge">Ready (Click 3x Check)</span></div>
+          <span id="webrtcIpsVal" class="webrtc-ips">Click 'Re-Run Extended 3x Leak Check' to inspect WebRTC ICE IPv4/IPv6 candidates.</span>
+        </div>
+
+        <div class="action-row">
+          <button id="recheckDnsBtn" type="button" class="btn btn-primary">Επανέλεγχος DNS μου</button>
+          <button id="extendedLeakBtn" type="button" class="btn btn-accent">Επανεκτέλεση επεκταμένου ελέγχου διαρροής 3x</button>
+          <button id="copyDiagJsonBtn" type="button" class="btn btn-secondary">Αντιγραφή διαγνωστικού JSON</button>
+        </div>
+
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Probe</th>
+                <th>Resolver IP</th>
+                <th>Provider</th>
+                <th>Geo / Org</th>
+                <th>EDNS Subnet</th>
+                <th>Latency</th>
+              </tr>
+            </thead>
+            <tbody id="resolverProbeBody">
+              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="speed" hidden>
+        <div class="panel-head-row">
+          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
+        </div>
+        <div class="summary-strip">
+          <button id="runSpeedTestBtn" type="button" class="btn btn-primary">Εκτέλεση ζωντανού δοκιμής ταχύτητας DNS</button>
+          <span id="speedStatusText" style="font-size:0.86rem;color:var(--text-muted);">Measure real HTTPS latency across Cloudflare, Google, Quad9, AdGuard, and Control D from your browser.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>IP</th>
+                <th>Min</th>
+                <th>Avg</th>
+                <th>Latency Bar</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="speedResultsBody">
+              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="lookup" hidden>
+        <div class="panel-head-row">
+          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+        </div>
+        <div class="input-row">
+          <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
+          <button id="runLookupBtn" type="button" class="btn btn-primary">Αναζήτηση εγγραφών</button>
+          <button id="copyLookupJsonBtn" type="button" class="btn btn-secondary">Αντιγραφή JSON</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Samples:</span>
+          <button type="button" class="sample-chip" data-domain="example.com">example.com</button>
+          <button type="button" class="sample-chip" data-domain="cloudflare.com">cloudflare.com</button>
+          <button type="button" class="sample-chip" data-domain="google.com">google.com</button>
+          <button type="button" class="sample-chip" data-domain="github.com">github.com</button>
+        </div>
+        <div class="record-pills">
+          <span class="chip-label">Record Type:</span>
+          <button type="button" class="record-pill active" data-rtype="ALL" aria-pressed="true">ALL</button>
+          <button type="button" class="record-pill" data-rtype="A" aria-pressed="false">A</button>
+          <button type="button" class="record-pill" data-rtype="AAAA" aria-pressed="false">AAAA</button>
+          <button type="button" class="record-pill" data-rtype="MX" aria-pressed="false">MX</button>
+          <button type="button" class="record-pill" data-rtype="TXT" aria-pressed="false">TXT</button>
+          <button type="button" class="record-pill" data-rtype="CNAME" aria-pressed="false">CNAME</button>
+          <button type="button" class="record-pill" data-rtype="NS" aria-pressed="false">NS</button>
+          <button type="button" class="record-pill" data-rtype="SOA" aria-pressed="false">SOA</button>
+          <button type="button" class="record-pill" data-rtype="CAA" aria-pressed="false">CAA</button>
+        </div>
+        <div class="summary-strip">
+          <span id="lookupDnssecBadge" class="status-badge">DNSSEC: Pending</span>
+          <span id="lookupSpfBadge" class="status-badge">SPF: Pending</span>
+          <span id="lookupDmarcBadge" class="status-badge">DMARC: Pending</span>
+          <span id="lookupStatusText" style="font-size:0.85rem;color:var(--text-muted);">Enter a domain above and click Lookup Records.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Record Name</th>
+                <th>Type</th>
+                <th>TTL</th>
+                <th>Priority</th>
+                <th>Answer Value</th>
+              </tr>
+            </thead>
+            <tbody id="lookupResultsBody">
+              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="propagation" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+        </div>
+        <div class="input-row">
+          <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
+          <select id="propTypeSelect" class="select-input" aria-label="DNS record type">
+            <option value="A">A (IPv4)</option>
+            <option value="AAAA">AAAA (IPv6)</option>
+            <option value="MX">MX (Mail)</option>
+            <option value="TXT">TXT (SPF/DMARC)</option>
+            <option value="CNAME">CNAME (Alias)</option>
+            <option value="NS">NS (Nameserver)</option>
+          </select>
+          <button id="runPropBtn" type="button" class="btn btn-primary">Έλεγχος διάδοσης</button>
+        </div>
+        <div class="summary-strip">
+          <span id="propConsensusBadge" class="status-badge">Consensus: Pending</span>
+          <span id="propStatusText" style="font-size:0.85rem;color:var(--text-muted);">Compare answers concurrently across 6 global DoH resolvers.</span>
+        </div>
+        <div class="prop-track" style="margin-bottom:10px;">
+          <div id="propConsensusBar" class="prop-fill"></div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Resolver</th>
+                <th>Location / IP</th>
+                <th>Status</th>
+                <th>Answers</th>
+                <th>TTL</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="propResultsBody">
+              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="reverse" hidden>
+        <div class="panel-head-row">
+          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+        </div>
+        <div class="input-row">
+          <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
+          <button id="useMyIpBtn" type="button" class="btn btn-secondary">Χρήση της IP μου</button>
+          <button id="runReverseBtn" type="button" class="btn btn-primary">Έλεγχος εγγραφής PTR</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">ARPA Pointer:</span>
+          <code id="reverseArpaVal">8.8.8.8.in-addr.arpa</code>
+          <span id="fcrdnsBadge" class="status-badge">FCrDNS: Pending</span>
+          <span id="reverseStatusText" style="font-size:0.85rem;color:var(--text-muted);">Ready for PTR and forward-confirmed reverse DNS check.</span>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IP Address</th>
+                <th>PTR Hostname</th>
+                <th>TTL</th>
+                <th>FCrDNS Status</th>
+              </tr>
+            </thead>
+            <tbody id="reverseResultsBody">
+              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="osguide" hidden>
+        <div class="panel-head-row">
+          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+        </div>
+        <div class="os-controls-grid">
+          <div class="ctrl-box">
+            <label for="osSelect">Συσκευή / Λειτουργικό Σύστημα</label>
+            <select id="osSelect">
+              <option value="windows11">Windows 11 / 10</option>
+              <option value="macos">macOS (MacBook / iMac)</option>
+              <option value="linux">Linux (systemd-resolved)</option>
+              <option value="android">Android (Private DNS / DoT)</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="chrome">Chrome / Edge (Secure DNS)</option>
+              <option value="router">Wi-Fi Router (Whole Network)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="dnsPresetSelect">Προοριστικός Παρόχος DNS</label>
+            <select id="dnsPresetSelect">
+              <option value="cloudflare">Cloudflare (1.1.1.1)</option>
+              <option value="google">Google Public DNS (8.8.8.8)</option>
+              <option value="quad9">Quad9 Security (9.9.9.9)</option>
+              <option value="adguard">AdGuard DNS (94.140.14.14)</option>
+            </select>
+          </div>
+        </div>
+        <div id="osGuideOutput" class="os-guide-output">Select an OS and DNS provider above to generate copy-ready check, setup, and flush commands.</div>
+      </div>
+
+      <p class="privacy-sla">100% DNS-over-HTTPS (RFC 8484) και έλεγχοι WebRTC ICE στην πλευρά του προγράμματος περιήγησης: μηδενική αποθήκευση ιστορικού, μηδενική εγκατάσταση.</p>
+      <script>window.DNS_CONFIG = {"defaultMode": "mydns", "pageSlug": "/el/", "lang": "el"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">Χώρος Σπόνσορ / AdSense (Κάτω από την Κονσόλα DNS, Χωρίς Μεταβολή Διάταξης)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>Η αναζήτηση &#x27;what is my dns&#x27; ή &#x27;what is my dns server&#x27; συνήθως σας οδηγεί σε πίνακες διάδοσης τομέων που παραμένουν κενά μέχρι να πληκτρολογήσετε έναν τομέα, ή σε γυαλινά τερματικά χωρίς καθοδήγηση. Το WhatIsMyDNS ανιχνεύει αμέσως τη διεύθυνση IP του ενεργού αναδρομικού εξυπηρετητή DNS σας, προσδιορίζει αν τα ερωτήματά σας περνούν από τον ΙΣΠ σας ή έναν δημόσιο πάροχο όπως το Cloudflare 1.1.1.1, το Google 8.8.8.8, το Quad9 9.9.9.9, το AdGuard ή το NextDNS, ελέγχει την εκθέση EDNS Client Subnet, και τοποθετεί τον έλεγχο ταχύτητας DoH, την αναζήτηση DNS, την διάδοση και τις εντολές ρύθμισης λειτουργικού συστήματος σε ένα καθαρό χώρο εργασίας με προτεραιότητα στο Light.</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>Ολοκληρωμένος Οδηγός για Έλεγχο Διακομιστή DNS, Ανίχνευση Ρύθμισης &amp; Ταχύτητα DoH</h2>
+        <div class="aeo-capsule">Κατά τη φόρτωση της σελίδας, το WhatIsMyDNS εκτελεί μη αποθηκευμένη αναδρομική δοκιμή και εντοπισμό ακμής Cloudflare από το πρόγραμμα περιήγησής σας για να αποκαλύψει την ζωντανή διεύθυνση IP του προγράμματος επίλυσης DNS, τον εξωτερικό πάροχο, την δημόσια εξερχόμενη διεύθυνση IP και την κατάσταση μεταφοράς EDNS Client Subnet. Συγκρίνετε τον εντοπισμένο επι olut ή με τις ρυθμίσεις VPN ή κρυπτογραφημένου DNS σας για να επιβεβαιώσετε εάν τα ερωτήματά σας είναι ιδιωτικά ή διαβάζουν.</div>
+
+        <h3>1. Πώς ο Άμεσος Έλεγχος DNS μας Ανακτά το Ενεργό Διακομιστή DNS και την Προστασία Προσωπικότητας EDNS</h3>
+        <p>Κάθε φορά που ανοίγετε έναν ιστότοπο, το λειτουργικό σας σύστημα ή το πρόγραμμα περιήγησης παραδίδει το όνομα κεντρικού υπολογιστή σε έναν αναδρομικό εξυπηρετητή DNS που μετατρέπει ονόματα τομέων σε διευθύνσεις IPv4 ή IPv6. Εφόσον οι προγράμματα περιήγησης δεν μπορούν να διαβάσουν απευθεία τους τοπικούς πίνακες socket του λειτουργικού συστήματος για λόγους ασφαλείας, το WhatIsMyDNS επιλύει ένα μοναδικό τυχαίο υποτομέο μέσω HTTPS ώστε ο αρχικός εξακριβωτής να δει την ακριβή δημόσια διεύθυνση IP του εξυπηρετητή DNS που διαχειρίζεται την αναζήτησή σας.</p>
+
+        <h3>2. Πως να Αποκρύψετε Κενά DNS, Έκθεση ΙΠ μέσω WebRTC και Χαπάλωμα Διακομιστή Επαλήθευσης</h3>
+        <p>Η εκτέλεση ενός VPN δεν διαδέχει αυτόματα τα αιτήματα DNS μέσα στο κρυπτογραφημένο σωλήνα. Στα Windows 11, macOS και στα δυ plex δίκτυα IPv6, λανθασμένα ρυθμισμένοι προσαρμογείς δικτύου ή η Smart Multi-Homed Name Resolution μπορούν να στείλουν ερωτήματα DNS απευθείας στον resolver του ISP σας, ενώ η κίνηση ιστού βγαίνει μέσω της πύλης VPN. Το κλικ στο Re-Run Extended 3x Leak Check ελέγχει τρία νέα μη αποθηκευμένα αναζητήσεις μαζί με μια ζωντανή σάρωση WebRTC ICE υποψήφιων διευθύνσεων, ώστε να εντοπίσετε αμέσως διαρροές split-DNS και μη συμβατότητες διευθύνσεων IP του προγράμματος περιήγησης.</p>
+
+        <h3>3. Πως να Ελέγξετε, Να Αλλάξετε και Να Καθαρίσετε το DNS στα Windows 11, Mac, Linux, Android και iPhone</h3>
+        <p>Με την γνώση του ποιο διακομιστή DNS χρησιμοποιείτε, η μετάβαση από την αργή DNS του παρόχου σας σε κρυπτογραφημένη DNS-over-HTTPS (DoH) ή DNS-over-TLS (DoT) γίνεται σε λιγότερο από δύο λεπτά. Χρησιμοποιήστε τον δημιουργό εντολών «Έλεγχος &amp; Αλλαγή DNS » παραπάνω ή ταιριάξτε την πλατφόρμα σας παρακάτω για να ελέγξετε τον ενεργό επι solved με ipconfig, scutil, ή resolvectl, να εφαρμόσετε 1.1.1.1, 8.8.8.8, 9.9.9.9, ή AdGuard DNS, και να καθαρίσετε παλιές καταχωρίσεις τοπικού cache DNS.</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyDNS</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>RFC 8484 DoH &amp; WebRTC ICE Diagnostics</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">Εργαλεία DNS</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>Ενσωματωμένα Εργαλεία Προγράμματος Περιήγησης DNS για Γρηγορότερες Διαγνωστικές Δικτύου</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>Αυτόματος Αναγνώστης Αναδρομικού DNS και EDNS</h3><p>Αποκαλύπτει αυτόματα κατά τη φόρτωση τη διεύθυνση IP του ενεργού διακομιστή επαλήθευσης DNS, το όνομα παροχής, την γεωγραφική άκρη, την δημόσια εξερχόμενη διεύθυνση IP και την προστασία προσωπικότητας EDNS Client Subnet.</p></div>
+          <div class="mini-card"><h3>Έλεγχος Κενών DNS και WebRTC ICE 3x</h3><p>Εκτελεί τρία μη αποθηκευμένα αναδρομικά σκόπιμα έλεγχο και έλεγχο ICE RTCPeerConnection του προγράμματος περιήγησης για να ανιχνεύσει κενά DNS του ISP και έκθεση IP WebRTC.</p></div>
+          <div class="mini-card"><h3>Ζωντανός Κριτής Ταχύτητας DoH Προγράμματος Περιήγησης</h3><p>Χρον ometra τρία ζωντανά ερωτήματα HTTPS DNS ανά παροχή μέσω Cloudflare, Google, Quad9, AdGuard και Control D για να προσδιορίσει τον χαμηλότερο διακομιστή επαλήθευσης με χαμηλή καθυστέρηση.</p></div>
+          <div class="mini-card"><h3>Έλεγχος DNS, Διαδοχή και Αντίστροφη PTR</h3><p>Επισκοπή εγγραφών A, AAAA, MX, TXT, SPF, DMARC, σημαίων DNSSEC AD, συμφώνησης διαδοχής 6-διανομέων και αντίστροφων εγγραφών PTR FCrDNS σε μία κονσόλα.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Πώς να Ελέγξετε τον Διακομιστή DNS και να Διωρθώσετε Ροές σε 3 Βήματα</h2>
+        <ol>
+          <li>Επισκοπή των πλακιδίων «Ο Δικός μου DNS » και «Έλεγχος Ροών» στην κορυφή της σελίδας για επαλήθευση της ενεργής διεύθυνσης IP του διανομέα, του εξωτερικού πάροχου και της κατάστασης EDNS Client Subnet.</li>
+          <li>Κάντε κλικ στην επιλογή «Επανεκτέλεση Επεκταμένου Έλεγχου Ροών 3x» αν χρησιμοποιείτε VPN για να επιβεβαιώσετε ότι οι τρεις δοκιμές και οι υποψήφιοι WebRTC ICE ταιριάζουν με τον αναμενόμενο κρυπτογραφημένο σωλήνα.</li>
+          <li>Μετάβετε στο «Έλεγχος Ταχύτητας DNS » για να βρείτε τον πιο γρήγορο διακομιστή DoH στην περιοχή σας, στη συνέχεια αντιγράψτε τις ακριβείς εντολές ρύθμισης και καθαρισμού από «Έλεγχος και Αλλαγή DNS ».</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>Γιατί Μηχανικοί Δικτύων και Καθημερινοί Χρήστες Πιστεύουν στο WhatIsMyDNS</h2>
+        <ul>
+          <li>Εμφανίζει τον πραγματικό αναδρομικό διανομέα DNS αμέσως στην κορυφή αντί για κενές φόρμες διαδοχής ή απλές εκτυπώσεις σε σταθερό πλάτος.</li>
+          <li>Καθαρή διεπαφή Network Slate με προτεραιότητα στο φως, ενεργοποιητής Ημέρας/Νύχτας, χωρίς διαφημιστικό θόρυ στην αρχική σελίδα, και επαλήθευση RFC 8484 wireformat + JSON DoH.</li>
+          <li>Ενιαίο χώρο εργασίας 6 λειτουργιών και εξειδικευμένα εργαλεία διαχωρισμού για DNS Leak Test, Speed Test, Record Lookup, Propagation, Reverse PTR, και Οδηγούς Λειτουργικών Συστημάτων σε 72 γλώσσες.</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>Συχνές Ερωτήσεις</h2>
+        <details open>
+          <summary>Ποιος είναι ο τρέχων διακομιστής DNS μου και πώς ελέγχω αν το DNS μου διαρρέει ή έχει καταχθ een;</summary>
+          <p>Εξετάστε τα πλακίδια Active DNS Resolver IP και DNS Provider στην κορυφή του WhatIsMyDNS αμέσως μετά τη φόρτωση της σελίδας. Εάν έχετε ενεργοποιήσει VPN ή προσαρμοσμένο πάροχο όπως Cloudflare 1.1.1.1 ή Quad9 9.9.9.9, κάντε κλικ στο Re-Run Extended 3x Leak Check: η εμφάνιση του ονόματος του ISP σας ή απροσδόκητων μικτών παρόχων υποδεικνύει διαρροή DNS ή παράκαμψη από τον δρομολογητή.</p>
+        </details>
+        <details>
+          <summary>Το 1.1.1.1 (Cloudflare) ή το 8.8.8.8 (Google) είναι ταχύτερα και ασφαλή για την ιδιωτικότητα;</summary>
+          <p>Και το Cloudflare 1.1.1.1 και το Google 8.8.8.8 είναι ασφαλείς, με anycast δρομολόγηση δημόσιες υπηρεσίες DNS με ισχυρή διαθεσιμότητα και επαλήθευση DNSSEC. Το Cloudflare 1.1.1.1 αφαιρεί δεδομένα EDNS Client Subnet και δεσμεύεται σε καθαρισμό αρχείων καταγραφής σε 24 ώρες για μεγαλύτερη ιδιωτικότητα, ενώ το Google 8.8.8.8 επισημαίνει την τοπικότητα CDN και την παγκόσμια συνέπεια; εκτελέστε το Live DNS Speed Test μας για να μετρήσετε ποιο από τα δύο προσφέρει χαμηλότερη καθυστέρηση από την τοποθεσία σας.</p>
+        </details>
+        <details>
+          <summary>Πώς ελέγχω τις ρυθμίσεις DNS μου στα Windows 11 (cmd), Mac, Linux, Android, και iPhone;</summary>
+          <p>Στο Windows 11 Command Prompt τρέξτε ipconfig /all | findstr /i &quot;DNS Servers&quot;. Στο macOS Terminal τρέξτε scutil --dns. Στο Linux τρέξτε resolvectl status. Στο Android ελέγξτε Ρυθμίσεις &gt; Δίκτυο &amp; internet &gt; Ιδιωτικό DNS, και στο iPhone πατήστε Ρυθμίσεις &gt; Wi-Fi &gt; (i) &gt; Ρύθμιση DNS, ή φορτώστε το WhatIsMyDNS σε οποιοδήποτε πρόγραμμα περιήγησης κινητού για να εντοπίσετε αμέσως τον ενεργό δια cente υστή σας.</p>
+        </details>
+        <details>
+          <summary>Γιατί ο περιηγητής μου εμφανίζει το DNS του ISP μου ακόμα και όταν το VPN είναι ενεργοποιημένο;</summary>
+          <p>Ένεργη VPN που εμφανίζει τον DNS resolver του ISP σας σημαίνει ότι τα ερωτήματα DNS παρακάμπτουν το κρυπτογραφημένο σωλήνα της VPN, συνήθως λόγω του Windows Smart Multi-Homed Name Resolution, μη διαδρομημένου κίνησης IPv6, DHCP DNS που στέλνει ο δρομολογητής ή substitutions Secure DNS του προγράμματος περιήγησης. Ενεργοποιήστε την προστασία από διαρροές DNS στην εφαρμογή της VPN σας, απενεργοποιήστε το IPv6 εάν δεν υποστηρίζεται από την VPN σας, και εκτελέστε ξανά τον 3x Leak Check.</p>
+        </details>
+        <details>
+          <summary>Μπορεί η αλλαγή του διακομιστή DNS μου να βελτιώσει την ταχύτητα του διαδικτύου ή να μειώσει το ping στα παιχνίδια;</summary>
+          <p>Η αλλαγή σε έναν πιο ταχύ διακομιστή DNS όπως το 1.1.1.1 ή το 8.8.8.8 επιταχύνει τις αρχικές αναζητήσεις ιστοσελίδων και τους χρόνους έναρξης σελίδων με τη μείωση της καθυστέρησης επίλυσης ονόματος πριν από την άνοιγμα μιας σύνδεσης. Δεν αυξάνει το πρωτότυπο ψηφιακό εύρος ζώνης σε Mbps ή μειώνει την σταθερή καθυστέρηση ping σε παιχνίδια αφού ο πελάτης παιχνιδιού είναι ήδη συνδεδεμένος σε μια διεύθυνση IP διακομιστή αντιπαλού.</p>
+        </details>
+        <details>
+          <summary>Πώς προστατεύουν τα ερωτήματα το DNS-over-HTTPS (DoH) και το Android Private DNS (DoT);</summary>
+          <p>Ο παραδοσιακός διακομιστής DNS στην θύρα UDP 53 στέλνει ονόματα τομέων σε απλό κείμενο που μπορούν να διαβάσουν ή να αλλάξουν οι τοπικοί χειριστές Wi-Fi και οι παροχοί υπηρεσιών Internet. Το DNS-over-HTTPS (DoH, θύρα 443) και το Private DNS του Android χρησιμοποιώντας DNS-over-TLS (DoT, θύρα 853) κρυπτογραφούν τα ερωτήματα μεταξύ της συσκευής σας και του επιλυτή, αποτρέποντας την ακρόαση και την παρεμβολή DNS.</p>
+        </details>
+        <details>
+          <summary>Πόσο χρόνο χρειάζεται η διάδοση DNS μετά την αλλαγή εγγραφών A, MX, CNAME, ή TXT;</summary>
+          <p>Οι αλλαγές DNS διαδίδονται παγκοσμίως σύμφωνα με την τιμή Time To Live (TTL) της παλιάς εγγραφής, συνήθως 5 λεπτά (300s) έως 24 ώρες (86400s), αν και η majoria των σύγχρονων δημόσιων resolvers ενημερώνεται εντός 15 έως 60 λεπτών. Χρησιμοποιήστε την καρτέλα Propagation για να ελέγξετε ζωντανή συμφωνία σε έξι ανεξάρτητους παγκόσμιους resolvers DoH.</p>
+        </details>
+        <details>
+          <summary>Πώς καθαρίζω και επαναφέρω την cache DNS μου όταν οι ιστοσελίδες δεν φορτώνουν;</summary>
+          <p>Στα Windows 11/10 ανοίξτε το Command Prompt και εκτελέστε ipconfig /flushdns. Στα macOS εκτελέστε sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder. Στα Linux με systemd-resolved εκτελέστε sudo resolvectl flush-caches. Στο Chrome ή Edge ανοίξτε το chrome://net-internals/#dns και κάντε κλικ στο Clear host cache, και στα τηλέφωνα ενεργοποιήστε τη λειτουργία Αεροπλάνου για πέντε δευτερόλεπτα.</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% DNS-over-HTTPS (RFC 8484) και έλεγχοι WebRTC ICE στην πλευρά του προγράμματος περιήγησης: μηδενική αποθήκευση ιστορικού, μηδενική εγκατάσταση.</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyDNS</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser DNS Resolver, Leak Test &amp; DoH Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/dns-modes.js" defer></script>
+  <script src="/assets/js/dns-engine.js" defer></script>
+</body>
+</html>
