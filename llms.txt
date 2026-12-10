@@ -1,0 +1,17 @@
+# WhatIsMyDNS
+> Free 100% browser-based DNS diagnostic suite for instant recursive DNS resolver detection, DNS and WebRTC IP leak testing, live DoH speed benchmarking, DNS record lookup, multi-resolver propagation checks, reverse PTR/FCrDNS lookup, and OS DNS configuration guides.
+
+## Core Diagnostic Tools
+- [What Is My DNS? Live Resolver & Leak Check (72 Languages)](https://whatismydns.maharashtraboardsolutions.net/): Auto-detects active recursive DNS resolver IP, provider/ISP organization, client IP, EDNS subnet, and plain-English leak or hijack status on load.
+- [DNS Leak Test & WebRTC IP Audit](https://whatismydns.maharashtraboardsolutions.net/dns-leak-test/): Runs extended 3x EDNS resolver probes alongside browser WebRTC ICE local and public IPv4/IPv6 candidate leak checks.
+- [DNS Speed Test (Live DoH Benchmark)](https://whatismydns.maharashtraboardsolutions.net/dns-speed-test/): Measures real browser DNS-over-HTTPS latency (min, average, ms) across Cloudflare, Google, Quad9, AdGuard, and Control D.
+- [DNS Lookup & Record Inspector](https://whatismydns.maharashtraboardsolutions.net/dns-lookup/): Queries A, AAAA, MX, TXT, CNAME, NS, SOA, and CAA records with TTL, MX priority, DNSSEC AD flag, and SPF/DMARC detection.
+- [DNS Propagation Checker](https://whatismydns.maharashtraboardsolutions.net/dns-propagation-checker/): Compares live responses concurrently across multiple public DoH resolvers and calculates propagation consensus percentage.
+- [Reverse DNS Lookup (PTR & FCrDNS)](https://whatismydns.maharashtraboardsolutions.net/reverse-dns-lookup/): Converts IPv4 (in-addr.arpa) and IPv6 (ip6.arpa) addresses to query live PTR records and verify forward-confirmed reverse DNS.
+- [How to Check and Change DNS Guide](https://whatismydns.maharashtraboardsolutions.net/how-to-check-and-change-dns/): Interactive command and setup builder for Windows 11 CMD, macOS, Linux, Android Private DNS, iPhone, Chrome DoH, and routers.
+- [All DNS Tools Hub](https://whatismydns.maharashtraboardsolutions.net/tools/): Directory of all browser-based DNS diagnostic and network verification tools.
+
+## Architecture & Policies
+- Static zero-backend HTML5, CSS3, and Vanilla JavaScript architecture using public CORS-enabled EDNS, DoH JSON, and browser WebRTC ICE APIs.
+- Contact and feedback: marathijosh143@gmail.com
+- Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/

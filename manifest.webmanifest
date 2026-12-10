@@ -1,0 +1,17 @@
+{
+  "name": "WhatIsMyDNS | Live DNS Resolver, Leak Test & DoH Speed Check",
+  "short_name": "WhatIsMyDNS",
+  "description": "Free instant browser DNS resolver detector, DNS and WebRTC leak test, live DoH speed benchmark, DNS record lookup, propagation checker, reverse PTR lookup, and OS DNS setup commands.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#3730a3",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233730a3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23f9fafb' stroke-width='3'/%3E%3Cellipse cx='32' cy='32' rx='9' ry='19' fill='none' stroke='%2399f6e4' stroke-width='2.5'/%3E%3Cline x1='13' y1='32' x2='51' y2='32' stroke='%23f9fafb' stroke-width='2.5'/%3E%3Ccircle cx='47' cy='17' r='6' fill='%230f766e' stroke='%23f9fafb' stroke-width='2'/%3E%3C/svg%3E",
+      "sizes": "64x64 192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
