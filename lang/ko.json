@@ -73,5 +73,18 @@
   "lbl_os": "기기 / 운영 체제",
   "lbl_preset": "대상 DNS 제공자",
   "privacy_sla": "100% 브라우저 측 DNS-over-HTTPS (RFC 8484) 및 WebRTC ICE 확인: 기록 로깅 없음, 설치 필요 없음.",
-  "ad_reserve": "스폰서 / AdSense 준비 슬롯 (DNS 콘솔 아래, 레이아웃 이동 없음)"
+  "ad_reserve": "스폰서 / AdSense 준비 슬롯 (DNS 콘솔 아래, 레이아웃 이동 없음)",
+  "h2_mydns": "활성 재귀 DNS 확인자 및 누수 상태",
+  "th_geo_org": "지역 / 조직",
+  "msg_probe_running": "실시간 재귀 DNS 프로브 실행 중...",
+  "h2_speed": "실시간 브라우저 DoH 속도 테스트 (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "실시간 DNS 속도 테스트 실행을 클릭하여 5개 DoH 확인자를 벤치마크하세요.",
+  "h2_lookup": "실시간 DNS 레코드 조회 (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "위에서 도메인을 입력하고 레코드 조회를 클릭하세요.",
+  "h2_prop": "다중 확인자 전역 DNS 전파 확인기",
+  "th_loc_ip": "위치 / IP",
+  "msg_prop_empty": "전파 확인을 클릭하여 6개 전역 DoH 확인자를 쿼리하세요.",
+  "h2_reverse": "역방향 DNS (PTR) 및 순방향 확인 (FCrDNS) 조회",
+  "msg_reverse_empty": "IPv4 또는 IPv6 주소를 입력하고 PTR 레코드 확인을 클릭하세요.",
+  "h2_osguide": "OS 및 라우터 DNS 확인, 변경 및 캐시 플러시 명령어 빌더"
 }

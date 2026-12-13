@@ -73,5 +73,18 @@
   "lbl_os": "Peranti / Sistem Operasi",
   "lbl_preset": "Penyedia DNS Sasaran",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) dan pemeriksaan WebRTC ICE di sisi pelayar: tiada pencatatan sejarah, tiada pemasangan diperlukan.",
-  "ad_reserve": "Slot Sedia Iklan / AdSense (Di bawah Konsol DNS, Perpindahan Tata Letak Sifar)"
+  "ad_reserve": "Slot Sedia Iklan / AdSense (Di bawah Konsol DNS, Perpindahan Tata Letak Sifar)",
+  "h2_mydns": "Penyemak Imbas DNS Rekursif Aktif & Status Kebocoran Anda",
+  "th_geo_org": "Geo / Organisasi",
+  "msg_probe_running": "Sedang menjalankan ujian rekursif DNS langsung...",
+  "h2_speed": "Ujian Kelajuan DoH Pelayar Langsung (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klik Jalankan Ujian Kelajuan DNS Langsung untuk menilai 5 pemecah DoH.",
+  "h2_lookup": "Pencarian Rekod DNS Langsung (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Masukkan domain di atas dan klik Cari Rekod.",
+  "h2_prop": "Pemeriksa Penyebaran DNS Global Multi-Pemecah",
+  "th_loc_ip": "Lokasi / IP",
+  "msg_prop_empty": "Klik Semak Penyebaran untuk meminta 6 pemecah DoH global.",
+  "h2_reverse": "DNS Terbalik (PTR) & Pencarian FCrDNS (Forward-Confirmed)",
+  "msg_reverse_empty": "Masukkan alamat IPv4 atau IPv6 dan klik Semak Rekod PTR.",
+  "h2_osguide": "Pembina Perintah Semak, Tukar & Buang Cache DNS OS & Router"
 }

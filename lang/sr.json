@@ -73,5 +73,18 @@
   "lbl_os": "Uređaj / Operativni sistem",
   "lbl_preset": "Ciljni DNS pružalac",
   "privacy_sla": "100% DNS-over-HTTPS na strani pretraživača (RFC 8484) i WebRTC ICE provera: nula beleženja istorije, nula instalacija.",
-  "ad_reserve": "Mesto za sponzora / AdSense (Ispod DNS konzole, bez pomeranja rasporeda)"
+  "ad_reserve": "Mesto za sponzora / AdSense (Ispod DNS konzole, bez pomeranja rasporeda)",
+  "h2_mydns": "Ваш активни рекурзивни DNS резолвер и статус утеке",
+  "th_geo_org": "Гео / Орг",
+  "msg_probe_running": "Траје лайв рекурзивни DNS проучавање...",
+  "h2_speed": "Лайв тест брзине прегледача DoH (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Кликните на Pokreni лайв тест брзине DNS-а да бисте тестирали 5 DoH резолвера.",
+  "h2_lookup": "Лайв претрага DNS записа (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Унесите домен изнад и кликните на Претражи записи.",
+  "h2_prop": "Провера прошетања DNS-а преко више резолвера у свету",
+  "th_loc_ip": "Локација / ИП",
+  "msg_prop_empty": "Кликните на Провери прошетање да бисте упитали 6 глобалних DoH резолвера.",
+  "h2_reverse": "Обратни DNS (PTR) и потврђени претрага FCrDNS",
+  "msg_reverse_empty": "Унесите IPv4 или IPv6 адресу и кликните на Провери PTR запис.",
+  "h2_osguide": "Провера, промена и креирање команди за чишћење кеша DNS-а за ОС и рутер"
 }

@@ -73,5 +73,18 @@
   "lbl_os": "Enhet / Operativsystem",
   "lbl_preset": "Mål-DNS-leverantör",
   "privacy_sla": "100 % webbläsarbaserad DNS-over-HTTPS (RFC 8484) och WebRTC ICE-kontroller: noll historikloggning, noll installationer krävs.",
-  "ad_reserve": "Sponsor / AdSense-klart utrymme (Under DNS-konsolen, noll layoutförskjutning)"
+  "ad_reserve": "Sponsor / AdSense-klart utrymme (Under DNS-konsolen, noll layoutförskjutning)",
+  "h2_mydns": "Din aktiva rekursiva DNS-lösare och läckstatus",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Kör live rekursiv DNS-provning...",
+  "h2_speed": "Live webbläsar-DoH-hastighetstest (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klicka på Kör live DNS-hastighetstest för att mäta 5 DoH-lösare.",
+  "h2_lookup": "Live DNS-postuppslagning (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Ange en domän ovan och klicka på Uppslag poster.",
+  "h2_prop": "Multi-lösare global DNS-spridningskontroll",
+  "th_loc_ip": "Plats / IP",
+  "msg_prop_empty": "Klicka på Kontrollera spridning för att fråga 6 globala DoH-lösare.",
+  "h2_reverse": "Omvänd DNS (PTR) och framåtbekräftad (FCrDNS) uppslagning",
+  "msg_reverse_empty": "Ange en IPv4- eller IPv6-adress och klicka på Kontrollera PTR-post.",
+  "h2_osguide": "OS- och routerkontroll, ändring och cachetömning för DNS-kommandobygge"
 }

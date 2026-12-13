@@ -73,5 +73,18 @@
   "lbl_os": "Kinyamakara / Isisteme y’Operesheni",
   "lbl_preset": "DNS Provider y’Intego",
   "privacy_sla": "DNS-over-HTTPS (RFC 8484) y’ikinyamakara n’WebRTC ICE checks: ubuzima bw’uburyo buno bujya, nta program y’ikoresho.",
-  "ad_reserve": "Slot ya Sponsor / AdSense (Inyuma ya DNS Console, Nta Kubikoresha Indwara)"
+  "ad_reserve": "Slot ya Sponsor / AdSense (Inyuma ya DNS Console, Nta Kubikoresha Indwara)",
+  "h2_mydns": "Urugero rwewe rwose gukora DNS rwose kugirango & Icyaha ya Leak",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Gukora mu isanzure yitegereye DNS ya recursive...",
+  "h2_speed": "Test ya Vuga ya DoH mu Browser (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Nyamuneka kanda Run Live DNS Speed Test ku bategura 5 DoH resolvers.",
+  "h2_lookup": "Kubona Impapuro zya DNS mu gihe (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Injiza domein muri hejuru ugerageze Lookup Records.",
+  "h2_prop": "Kubona Ubuziranenge bwa DNS mu Isoko",
+  "th_loc_ip": "Aho / IP",
+  "msg_prop_empty": "Nyamuneka kanda Check Propagation ku bategura 6 DoH resolvers mu isoko.",
+  "msg_reverse_empty": "Injiza IPv4 cyangwa IPv6 ugerageze Check PTR Record.",
+  "h2_reverse": "DNS ya Kureba Icyerekezo (PTR) & Kureba Icyemezo (FCrDNS)",
+  "h2_osguide": "Kureba DNS ya OS & Router, Guhindura & Gukuramo Amategeko yo Gushyiraho Cache"
 }

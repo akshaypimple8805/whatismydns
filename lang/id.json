@@ -73,5 +73,18 @@
   "lbl_os": "Perangkat / Sistem Operasi",
   "lbl_preset": "Penyedia DNS Target",
   "privacy_sla": "100% DNS-over-HTTPS sisi browser (RFC 8484) dan pemeriksaan WebRTC ICE: pencatatan nol riwayat, tidak memerlukan instalasi.",
-  "ad_reserve": "Slot Siap Sponsor / AdSense (Di Bawah Konsol DNS, Tanpa Perubahan Tata Letak)"
+  "ad_reserve": "Slot Siap Sponsor / AdSense (Di Bawah Konsol DNS, Tanpa Perubahan Tata Letak)",
+  "h2_mydns": "Pengresolver DNS Rekursif Aktif & Status Kebocoran Anda",
+  "th_geo_org": "Geo / Organisasi",
+  "msg_probe_running": "Sedang menjalankan tes DNS rekursif langsung...",
+  "h2_speed": "Tes Kecepatan DoH Langsung Browser (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klik Tes Kecepatan DNS Langsung untuk menguji 5 resolver DoH.",
+  "h2_lookup": "Pencarian Rekaman DNS Langsung (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Masukkan domain di atas dan klik Cari Rekaman.",
+  "h2_prop": "Pemeriksa Propagasi DNS Global Multi-Resolver",
+  "th_loc_ip": "Lokasi / IP",
+  "msg_prop_empty": "Klik Periksa Propagasi untuk mengkueri 6 resolver DoH global.",
+  "h2_reverse": "Pencarian DNS Terbalik (PTR) & Forward-Confirmed (FCrDNS)",
+  "msg_reverse_empty": "Masukkan alamat IPv4 atau IPv6 dan klik Periksa Rekaman PTR.",
+  "h2_osguide": "Pembangun Perintah Pemeriksaan, Pengubahan & Pengosongan Cache DNS OS & Router"
 }

@@ -73,5 +73,18 @@
   "lbl_os": "Ụgwọ / Ọrụ Ọrụ",
   "lbl_preset": "Ọrụ DNS bụghị ọrụ",
   "privacy_sla": "100% browser-side DNS-over-HTTPS (RFC 8484) na WebRTC ICE checks: zero history logging, zero installs required.",
-  "ad_reserve": "Ọrụ Sponsor / AdSense (N'ebe a na-eme DNS Console, Ọrụ Layout Ọrụ 0)"
+  "ad_reserve": "Ọrụ Sponsor / AdSense (N'ebe a na-eme DNS Console, Ọrụ Layout Ọrụ 0)",
+  "h2_mydns": "Ọrụ Nwereike Nke DNS Recursive & Statusi Nzuzo",
+  "th_geo_org": "Geo / Ọrụ",
+  "msg_probe_running": "Na-eme live recursive DNS probe...",
+  "h2_speed": "Nweta DoH Nkọwa Nkịta Browser Live (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Kpọpụ Run Live DNS Speed Test maka nweta 5 DoH resolvers.",
+  "h2_lookup": "Nweta Live DNS Record (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Tinye domain n'elu na kpọpụ Lookup Records.",
+  "th_loc_ip": "Ebe / IP",
+  "msg_prop_empty": "Kpọpụ Check Propagation maka iju 6 global DoH resolvers.",
+  "msg_reverse_empty": "Tinye IPv4 ma ọ bụ IPv6 address na kpọpụ Check PTR Record.",
+  "h2_prop": "Nwere ike iche DNS Na-obido Na-obido Dike",
+  "h2_reverse": "Nsacha DNS (PTR) & Nsacha Nke Ajuju (FCrDNS)",
+  "h2_osguide": "OS & Router DNS Nyocha, Nwepụta & Command Builder Nke Cache Flush"
 }

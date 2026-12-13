@@ -73,5 +73,18 @@
   "lbl_os": "Pajisje / Sistem Operativ",
   "lbl_preset": "Furnizuesi i caktuar i DNS",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) dhe WebRTC ICE në anën e shfletuesit: zero regjistrim historik, zero instalime të nevojshme.",
-  "ad_reserve": "Sllot i gatshëm për Sponsor / AdSense (Nën Konsolën e DNS, Zero Layout Shift)"
+  "ad_reserve": "Sllot i gatshëm për Sponsor / AdSense (Nën Konsolën e DNS, Zero Layout Shift)",
+  "h2_mydns": "Resolveti Aktiv i DNS-së Rekursiv & Statusi i Leak-it",
+  "th_geo_org": "Gjeqi / Organizata",
+  "msg_probe_running": "Duke ekzekutuar sondim të jetë i DNS-së rekursive...",
+  "h2_speed": "Testi i Shpejtës së Jetë i Browser-it DoH (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klikoni 'Run Live DNS Speed Test' për të benchmarkuar 5 resolverë DoH.",
+  "h2_lookup": "Kërkim i Jetë i Rekordeve DNS (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Shkruani një domen më sipër dhe klikoni 'Lookup Records'.",
+  "h2_prop": "Kontrollues i Propagimit Global i DNS-së me Përshkrues Të Përbërë",
+  "th_loc_ip": "Vendndodhja / IP",
+  "msg_prop_empty": "Klikoni 'Check Propagation' për të pyetur 6 resolverë DoH globale.",
+  "h2_reverse": "DNS i Reversë (PTR) & Kërkim i Konfirmuar Paraardhës (FCrDNS)",
+  "msg_reverse_empty": "Shkruani një adresë IPv4 ose IPv6 dhe klikoni 'Check PTR Record'.",
+  "h2_osguide": "Ndërtues i Komandave për Kontroll, Ndryshim & Flush të Cache-it të DNS-së në OS & Ruter"
 }

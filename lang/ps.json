@@ -73,5 +73,18 @@
   "lbl_os": "د دېوائس / آپریټينغ سسٹم",
   "lbl_preset": "د DNS پرووایډر هدف",
   "privacy_sla": "۱۰۰٪ براوزر په لارې DNS-over-HTTPS (RFC 8484) او WebRTC ICE چکونه: د تاریخ لېږدنه صفر، د نصب لازمه صفر۔",
-  "ad_reserve": "س ponsor / AdSense Ready Slot (Below DNS Console, Zero Layout Shift)"
+  "ad_reserve": "س ponsor / AdSense Ready Slot (Below DNS Console, Zero Layout Shift)",
+  "h2_mydns": "تاسو فعال ریکرسیو DNS ریزولور و لیک وضعیت",
+  "th_geo_org": "جغرافیا / سازمان",
+  "msg_probe_running": "زنده ریکرسیو DNS پروب چلېږي...",
+  "h2_speed": "زنده براوزر DoH سپیټ ٹیسټ (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "زنده DNS سپیټ ٹیسټ چلائو کولئو وکړئ تا 5 DoH ریزولورونه بنچمارک کړئ.",
+  "h2_lookup": "زنده DNS ریکارڈ لک اپ (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "دومین اوپر تایپ کړئ او ریکارډ لک اپ کولئو کولئو.",
+  "h2_prop": "مulti-رېزولور گلوبال DNS پراپاگیشن چیکر",
+  "th_loc_ip": "مکان / IP",
+  "msg_prop_empty": "چیک پراپاگیشن کولئو کولئو تا 6 گلوبال DoH ریزولورونه کوئری کړئ.",
+  "h2_reverse": "رېورس DNS (PTR) او فورورڈ-کانفرمد (FCrDNS) لک اپ",
+  "msg_reverse_empty": "IPv4 او IPv6 آدرس تایپ کړئ او PTR ریکارډ چیک کولئو کولئو.",
+  "h2_osguide": "اوږې او روټر DNS چیک، دېږدې او کیش فلش کمانډ بیلڈر"
 }

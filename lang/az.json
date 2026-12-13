@@ -73,5 +73,18 @@
   "lbl_os": "Cihaz / Operasiya Sistemi",
   "lbl_preset": "Hədəf DNS Təminatçısı",
   "privacy_sla": "100% brauzer tərəfli DNS-over-HTTPS (RFC 8484) və WebRTC ICE yoxlamaları: tarixə dair heç bir qeyd saxlanılmır, heç bir quraşdırma tələb olunmur.",
-  "ad_reserve": "Sponsor / AdSense Hazır Yeri (DNS Konsolu Altında, Yerləşmə Dəyişikliyi Yox)"
+  "ad_reserve": "Sponsor / AdSense Hazır Yeri (DNS Konsolu Altında, Yerləşmə Dəyişikliyi Yox)",
+  "h2_mydns": "Faol rekursiv DNS rezonatorunuz ve sızıntı statusu",
+  "th_geo_org": "Coğrafi / Təşkilət",
+  "msg_probe_running": "Canlı rekursiv DNS sınaması işləyir...",
+  "h2_speed": "Canlı brauzer DoH sürət testi (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "5 DoH rezonatorunu bənzəmək üçün Canlı DNS Sürət Testini İşlət düyməsini klikləyin.",
+  "h2_lookup": "Canlı DNS qeyd axtarışı (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Yuxarıda bir domen daxil edin və Qeydləri Axtar düyməsini klikləyin.",
+  "h2_prop": "Çoklu rezonatorlu global DNS yayılma yoxlayıcısı",
+  "th_loc_ip": "Yer / IP",
+  "msg_prop_empty": "6 global DoH rezonatorunu sorğu etmək üçün Yayılmayı Yoxla düyməsini klikləyin.",
+  "h2_reverse": "Tərs DNS (PTR) və İlə Təsdiqlənmiş (FCrDNS) axtarış",
+  "msg_reverse_empty": "IPv4 və ya IPv6 ünvanı daxil edin və PTR Qeydini Yoxla düyməsini klikləyin.",
+  "h2_osguide": "İS və yoluqtor DNS yoxlama, dəyişikliyi və önbelleği təmizləmə emr qurucusu"
 }

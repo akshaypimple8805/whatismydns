@@ -73,5 +73,18 @@
   "lbl_os": "Isixhobo / Inkqubo ye-OS",
   "lbl_preset": "Umphathi we-DNS ekhethiweyo",
   "privacy_sla": "100% ye-DNS-over-HTTPS (RFC 8484) esebrowsera kwaye ne-WebRTC ICE ukhontroli: akukho maphistori wokugcina, akukho kufuneka ukufaka.",
-  "ad_reserve": "Isib sponsorship / Isithubuli se-AdSense esilungileyo (Ngezantsi ye-DNS Console, Akukho Shift Layout)"
+  "ad_reserve": "Isib sponsorship / Isithubuli se-AdSense esilungileyo (Ngezantsi ye-DNS Console, Akukho Shift Layout)",
+  "h2_mydns": "Ukwazi lwe-Recursive DNS Resolver & i-Status ye-Leak",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "I-probe ye-recursive DNS iyaqala ngoku...",
+  "h2_speed": "I-Test ye-Web Browser DoH ye-Speed (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Clicka Run Live DNS Speed Test ukuze u-benchmark i-5 i-DoH resolvers.",
+  "h2_lookup": "I-Lookup ye-DNS Record (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Yibhala idayini phezulu uya clicka Lookup Records.",
+  "h2_prop": "I-Checker ye-DNS Propagation ye-Multi-Resolver Global",
+  "msg_prop_empty": "Clicka Check Propagation ukuze ubuze i-6 i-DoH resolvers ezidlulileyo ezidlulileyo.",
+  "msg_reverse_empty": "Yibhala i-IPv4 noma i-IPv6 address uya clicka Check PTR Record.",
+  "th_loc_ip": "Indawo / IP",
+  "h2_reverse": "Ukwazi i-DNS (PTR) kunye no-FCrDNS",
+  "h2_osguide": "Ukwazi, Ukushintsa kunye noKufushwa i-Cache ye-DNS ye-OS kunye ye-Router"
 }

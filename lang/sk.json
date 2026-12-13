@@ -73,5 +73,18 @@
   "lbl_os": "Zariadenie / Operačný systém",
   "lbl_preset": "Cieľový poskytovateľ DNS",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) na strane prehliadača a kontroly WebRTC ICE: nulové zaznamenávanie histórie, žiadna inštalácia nie je potrebná.",
-  "ad_reserve": "Pripravené miesto pre sponzora / AdSense (pod konzolu DNS, bez posunutia rozloženia)"
+  "ad_reserve": "Pripravené miesto pre sponzora / AdSense (pod konzolu DNS, bez posunutia rozloženia)",
+  "h2_mydns": "Váš aktívny rekurzívny DNS resolver a stav úniku",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Prebieha živý rekurzívny test DNS...",
+  "h2_speed": "Živý test rýchlosti DoH v prehliadači (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Kliknite na Spustiť žívy test rýchlosti DNS na porovnanie 5 resolverov DoH.",
+  "h2_lookup": "Živé vyhľadávanie záznamov DNS (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Zadajte doménu vyššie a kliknite na Vyhľadať záznamy.",
+  "h2_prop": "Kontrola šírenia DNS medzi viacerými resolvermi na celom svete",
+  "th_loc_ip": "Poloha / IP",
+  "msg_prop_empty": "Kliknite na Skontrolovať šírenie na dotazovanie 6 globálnych resolverov DoH.",
+  "h2_reverse": "Spätné DNS (PTR) a overené dopredu (FCrDNS) vyhľadávanie",
+  "msg_reverse_empty": "Zadajte adresu IPv4 alebo IPv6 a kliknite na Skontrolovať záznam PTR.",
+  "h2_osguide": "Kontrola, zmena a vyčistenie mezipamäte DNS pre operačný systém a router – tvorba príkazov"
 }

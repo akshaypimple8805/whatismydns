@@ -73,5 +73,18 @@
   "lbl_os": "Cihaz / İşletim Sistemi",
   "lbl_preset": "Hedef DNS Sağlayıcısı",
   "privacy_sla": "%100 tarayıcı tarafında DNS-over-HTTPS (RFC 8484) ve WebRTC ICE kontrolleri: geçmiş kaydı yok, kurulum gerekmez.",
-  "ad_reserve": "Sponsor / AdSense Hazır Yeri (DNS Konsolu Altında, Sıfır Düzen Kayması)"
+  "ad_reserve": "Sponsor / AdSense Hazır Yeri (DNS Konsolu Altında, Sıfır Düzen Kayması)",
+  "h2_mydns": "Etkin Özyinelemeli DNS Çözümleyici ve Sızıntı Durumu",
+  "th_geo_org": "Coğrafya / Kuruluş",
+  "msg_probe_running": "Canlı özyinelemeli DNS testi çalışıyor...",
+  "h2_speed": "Canlı Tarayıcı DoH Hız Testi (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "5 DoH çözümleyiciyi karşılaştırmak için Canlı DNS Hız Testini Çalıştır düğmesine tıklayın.",
+  "h2_lookup": "Canlı DNS Kayıt Sorgusu (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Yukarıya bir alan adı girin ve Kayıtları Sorgula düğmesine tıklayın.",
+  "h2_prop": "Çoklu Çözümleyici Küresel DNS Yayılım Denetleyicisi",
+  "th_loc_ip": "Konum / IP",
+  "msg_prop_empty": "6 küresel DoH çözümleyicisini sorgulamak için Yayılımı Denetle düğmesine tıklayın.",
+  "h2_reverse": "Ters DNS (PTR) ve İleri-Onaylanmış (FCrDNS) Sorgusu",
+  "msg_reverse_empty": "Bir IPv4 veya IPv6 adresi girin ve PTR Kaydını Denetle düğmesine tıklayın.",
+  "h2_osguide": "İşletim Sistemi ve Yönlendirici DNS Denetimi, Değişikliği ve Önbelleği Temizleme Komut Oluşturucu"
 }

@@ -73,5 +73,18 @@
   "lbl_os": "Feidhmchlár / Trealamh",
   "lbl_preset": "Príomhsholáthraí DNS",
   "privacy_sla": "100% DNS-umar-https ar an bhrabhsálaí (RFC 8484) agus seoladh ICE WebRTC: gan leagan staire, gan instáiláil riachtanach.",
-  "ad_reserve": "Spás réidh don tairseoir / don AdSense (Íos an Chonsail DNS, Athrú Leagan gan é)"
+  "ad_reserve": "Spás réidh don tairseoir / don AdSense (Íos an Chonsail DNS, Athrú Leagan gan é)",
+  "h2_mydns": "Do Ríomhchlár DNS Foilsitheoir & Stádhach Leic",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Ag rith probáil beo DNS foilsitheora...",
+  "h2_speed": "Tástáil Tosaigh Beo DoH Bhrabhsálaí (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Cliceáil Tástáil Tosaigh Beo DNS chun 5 fhoilsitheoir DoH a bhairmneachadh.",
+  "h2_lookup": "Cuardaigh Récord DNS Beo (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Briathraigh dómhain thíos agus cliceáil Cuardaigh Récord.",
+  "h2_prop": "Seoladh DNS Idirnáisiúnta Marthanach",
+  "th_loc_ip": "Áit / IP",
+  "msg_prop_empty": "Cliceáil Seoladh a Sheiceáil chun 6 fhoilsitheoir DoH domhanda a chur i gcuideachta.",
+  "h2_reverse": "DNS Ina Dhiaidh (PTR) & Cuardach FCrDNS",
+  "msg_reverse_empty": "Briathraigh seoladóir IPv4 nó IPv6 agus cliceáil Seiceáil Récord PTR.",
+  "h2_osguide": "Seiceáil, Athraigh & Tógáil amach Cachlann DNS OS & Rútaire"
 }

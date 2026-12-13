@@ -73,5 +73,18 @@
   "lbl_os": "Toerusting / Bedryfstelsel",
   "lbl_preset": "Doel-DNS-diensverskaffer",
   "privacy_sla": "100% blaserkant DNS-deur-HTTPS (RFC 8484) en WebRTC ICE-toetse: nul geskiedenislogboek, nul installasies benodig.",
-  "ad_reserve": "Sponsor / AdSense-gerekte spasie (Onder DNS-konsol, Nul-layuitskuifing)"
+  "ad_reserve": "Sponsor / AdSense-gerekte spasie (Onder DNS-konsol, Nul-layuitskuifing)",
+  "h2_mydns": "Jou Aktiewe Rekursiewe DNS-omsetter & Leegstatus",
+  "th_geo_org": "Geo / Organisasie",
+  "msg_probe_running": "Lewendige rekursiewe DNS-probe word uitgevoer...",
+  "h2_speed": "Lewendige Browser DoH-spoettoets (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klik op 'Lewendige DNS-spoettoets uitvoer' om 5 DoH-omsetters te toets.",
+  "h2_lookup": "Lewendige DNS-rekordopzoek (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Voer 'n domein hierbo in en klik op 'Rekorde opzoek'.",
+  "h2_prop": "Multi-omsetter globale DNS-verbreidingskontroleerder",
+  "th_loc_ip": "Plek / IP",
+  "msg_prop_empty": "Klik op 'Verbreiding kontroleer' om 6 globale DoH-omsetters te bevraag.",
+  "h2_reverse": "Omgekeerde DNS (PTR) & Voor-bevestigde (FCrDNS) opzoek",
+  "msg_reverse_empty": "Voer 'n IPv4- of IPv6-adres in en klik op 'PTR-rekord kontroleer'.",
+  "h2_osguide": "OS & Router DNS-ontdekking, verander & cache-flus-opdrachtbouer"
 }

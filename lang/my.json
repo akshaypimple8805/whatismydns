@@ -73,5 +73,18 @@
   "lbl_os": "စက်လ aptop / စက်လ aptop စနစ်အချက်အလက်",
   "lbl_preset": "DNS ပေးပို့သူ",
   "privacy_sla": "၁၀၀% browser-side DNS-over-HTTPS (RFC 8484) နှင့် WebRTC ICE စစ်ဆေးမှုများ။ မှတ်တမ်းမသွင်းခြင်း၊ တပ်ဆင်မလိုအပ်ခြင်း။",
-  "ad_reserve": "ပံ့ပိုးသူ / AdSense အသင့်လျော်သော နေရာ (DNS Console အောက်တွင်၊ Layout Shift မရှိစေရ)"
+  "ad_reserve": "ပံ့ပိုးသူ / AdSense အသင့်လျော်သော နေရာ (DNS Console အောက်တွင်၊ Layout Shift မရှိစေရ)",
+  "th_geo_org": "ဘူမိဘက်နှင့် အဖွဲ့အစည်း",
+  "h2_speed": "လိုက် ဘရောဇာ DoH အားကောင်းစမ်းသပ်မှု (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_lookup_empty": "မြန်ဆန်လျက်ပေါ်တွင် ဒိုမိန်းကို ရိုက်ထည့်ပြီး \"ရက်စ်တင်ရှာဖွေမှု\" ကလစ်လုပ်ပါ။",
+  "h2_prop": "အများစုရီဇော်လှာ (Resolver) ကမ္မလိုက် DNS ပရိုပာဂေးရှင်းစစ်မှု",
+  "th_loc_ip": "နေရာနှင့် IP",
+  "msg_prop_empty": "6 ကမ္မလိုက် DoH ရီဇော်လှာများကို ရှာဖွေရန် \"ပရိုပာဂေးရှင်းစစ်မှု\" ကလစ်လုပ်ပါ။",
+  "h2_reverse": "ရီဗာစ် DNS (PTR) နှင့် အစီအစဉ်ထုတ်လုပ်သော (FCrDNS) ရှာဖွေမှု",
+  "h2_mydns": "လက်ယူစွာ ရိုက်ကူးနေသော Recursive DNS Resolver နှင့် Leak Status",
+  "msg_probe_running": "လိုက် ရက်တစ်ခု ရက်တစ်ခု DNS စစ်ဆေးမှုကို ဆက်လက်လုပ်နေပါသည်...",
+  "msg_speed_empty": "5 DoH ရည်ညွှန်းများကို စီမံခန့်ခွဲဖို့ Live DNS Speed Test ကို Run လုပ်ပါ။",
+  "msg_reverse_empty": "IPv4 သို့မဟုတ် IPv6 လိပ်စာထည့်ပြီး Check PTR Record ကိုနှိပ်ပါ။",
+  "h2_osguide": "OS နှင့် Router DNS စစ်ဆေးမှု၊ ပြောင်းလဲမှု နှင့် Cache Flush အမိန့်တည်ဆောက်သူ",
+  "h2_lookup": "Live DNS ရက်ကွက်ရှာဖွေမှု (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)"
 }

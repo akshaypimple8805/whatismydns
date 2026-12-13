@@ -73,5 +73,18 @@
   "lbl_os": "Thiết bị / Hệ điều hành",
   "lbl_preset": "Nhà cung cấp DNS mục tiêu",
   "privacy_sla": "100% trình duyệt DNS-over-HTTPS (RFC 8484) và kiểm tra WebRTC ICE: không lưu lịch sử, không cần cài đặt.",
-  "ad_reserve": "Vị trí quảng cáo / AdSense (Dưới bảng điều khiển DNS, không dịch chuyển bố cục)"
+  "ad_reserve": "Vị trí quảng cáo / AdSense (Dưới bảng điều khiển DNS, không dịch chuyển bố cục)",
+  "h2_mydns": "Trình giải quyết DNS đệ quy đang hoạt động & trạng thái rò rỉ",
+  "th_geo_org": "Vị trí / Tổ chức",
+  "msg_probe_running": "Đang chạy kiểm tra DNS đệ quy trực tiếp...",
+  "h2_speed": "Kiểm tra tốc độ DoH trực tiếp trên trình duyệt (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Nhấn Chạy kiểm tra tốc độ DNS trực tiếp để so sánh 5 trình giải quyết DoH.",
+  "h2_lookup": "Tra cứu bản ghi DNS trực tiếp (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Nhập tên miền ở trên và nhấn Tra cứu bản ghi.",
+  "h2_prop": "Kiểm tra lan truyền DNS toàn cầu đa trình giải quyết",
+  "th_loc_ip": "Vị trí / Địa chỉ IP",
+  "msg_prop_empty": "Nhấn Kiểm tra lan truyền để truy vấn 6 trình giải quyết DoH toàn cầu.",
+  "h2_reverse": "Tra cứu DNS ngược (PTR) & FCrDNS",
+  "msg_reverse_empty": "Nhập địa chỉ IPv4 hoặc IPv6 và nhấn Kiểm tra bản ghi PTR.",
+  "h2_osguide": "Công cụ tạo lệnh kiểm tra, thay đổi và xóa bộ nhớ đệm DNS cho hệ điều hành và bộ định tuyến"
 }

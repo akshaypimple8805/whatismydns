@@ -73,5 +73,18 @@
   "lbl_os": "Eszköz / Operációs rendszer",
   "lbl_preset": "Cél DNS-szolgáltató",
   "privacy_sla": "100% böngészőoldali DNS-over-HTTPS (RFC 8484) és WebRTC ICE ellenőrzés: nincsen előzmény naplózás, nincs telepítés szükséges.",
-  "ad_reserve": "Sponsor / AdSense készkész hely (a DNS konzol alatt, null elrendezési eltolás)"
+  "ad_reserve": "Sponsor / AdSense készkész hely (a DNS konzol alatt, null elrendezési eltolás)",
+  "h2_mydns": "Aktív rekurzív DNS feloldó és szivárgási állapot",
+  "th_geo_org": "Hely / Szervezet",
+  "msg_probe_running": "Élő rekurzív DNS teszt fut...",
+  "h2_speed": "Élő böngésző DoH sebesség teszt (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Kattintson az Élő DNS sebesség teszt futtatása gombra 5 DoH feloldó méréséhez.",
+  "h2_lookup": "Élő DNS rekord keresés (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Adja meg a domain nevet fent, majd kattintson a Rekordok keresése gombra.",
+  "h2_prop": "Többfeloldós globális DNS terjesztési ellenőrző",
+  "th_loc_ip": "Hely / IP",
+  "msg_prop_empty": "Kattintson a Terjesztés ellenőrzése gombra 6 globális DoH feloldó lekérdezéséhez.",
+  "h2_reverse": "Fordított DNS (PTR) és előre megerősített (FCrDNS) keresés",
+  "msg_reverse_empty": "Adjon meg egy IPv4 vagy IPv6 címet, majd kattintson a PTR rekord ellenőrzése gombra.",
+  "h2_osguide": "Operációs rendszer és útválasztó DNS ellenőrzése, módosítása és gyorsítótár ürítése parancsépítő"
 }

@@ -73,5 +73,18 @@
   "lbl_os": "Dispositiu / Sistema operatiu",
   "lbl_preset": "Proveïdor DNS de destí",
   "privacy_sla": "100 % DNS-over-HTTPS (RFC 8484) i comprovacions WebRTC ICE del costat del navegador: zero registre d'historial, zero instal·lacions necessàries.",
-  "ad_reserve": "Espai patrocinat / AdSense (sota la consola DNS, sense desplaçament de disseny)"
+  "ad_reserve": "Espai patrocinat / AdSense (sota la consola DNS, sense desplaçament de disseny)",
+  "h2_mydns": "Resolutor recursiu DNS actiu i estat de filtració",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "S'està executant la sonda recursiva DNS en directe...",
+  "h2_speed": "Prova de velocitat DoH en directe del navegador (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Feu clic a Executar prova de velocitat DNS en directe per comparar 5 resoladors DoH.",
+  "h2_lookup": "Cerca de registres DNS en directe (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Introduiu un domini i feu clic a Cercar registres.",
+  "h2_prop": "Comprovador de propagació DNS global amb múltiples resoladors",
+  "th_loc_ip": "Ubicació / IP",
+  "msg_prop_empty": "Feu clic a Comprovar propagació per consultar 6 resoladors DoH globals.",
+  "h2_reverse": "Cerca inversa DNS (PTR) i confirmada endavant (FCrDNS)",
+  "msg_reverse_empty": "Introduiu una adreça IPv4 o IPv6 i feu clic a Comprovar registre PTR.",
+  "h2_osguide": "Constructor de comandes per comprovar, canviar i bufar la memòria cau del DNS del sistema operatiu i el router"
 }

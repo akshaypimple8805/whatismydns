@@ -73,5 +73,18 @@
   "lbl_os": "ອຸປະກອນ / ລະບົບປະຕິບັດການ",
   "lbl_preset": "ຜູ້ໃຫ້ບໍລິການ DNS ທີ່ເປັນເປົາ",
   "privacy_sla": "100% browser-side DNS-over-HTTPS (RFC 8484) ແລະ WebRTC ICE checks: zero history logging, zero installs required.",
-  "ad_reserve": "ຊ່ອງສະປະສະປະນາລະບາລ / AdSense ພ້ອມພ້ອມ (ຢູ່ໃຕ່ DNS Console, ບໍ່ມີການປັບຜົນລາຍດ້ານເຄາະຫວັນ)"
+  "ad_reserve": "ຊ່ອງສະປະສະປະນາລະບາລ / AdSense ພ້ອມພ້ອມ (ຢູ່ໃຕ່ DNS Console, ບໍ່ມີການປັບຜົນລາຍດ້ານເຄາະຫວັນ)",
+  "h2_mydns": "ການແກ້ໄຂ DNS ແບບເດີມທີ່ກໍ່ວ່າງແລະສະຫວັດການລົບແຮກ",
+  "th_geo_org": "ສະຖານທີ່ / ອົງກອນ",
+  "msg_probe_running": "ກຳລັງດຳເນີດການຕຮວງ DNS ແບບເດີມທີ່...",
+  "h2_speed": "ການສອບຄວາມໄວຂອງເບລາວໃນເບລາວ DoH (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "ຄລິກ Run Live DNS Speed Test ເພື່ອສອບຄວາມໄວຂອງ 5 DoH resolvers.",
+  "h2_lookup": "ການຄົນຫາບັນທຶກ DNS ແບບເດີມທີ່ (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "ປ້ອນໂດເມນດ້ວຍແລ້ວຄລິກ Lookup Records.",
+  "h2_prop": "ການກວດສອບການກະທົບການ DNS ໃນໂລກທັງໝົດ",
+  "th_loc_ip": "ສະຖານທີ່ / IP",
+  "msg_prop_empty": "ຄລິກ Check Propagation ເພື່ອສອບຄວາມກວ່າງຂອງ 6 global DoH resolvers.",
+  "h2_reverse": "ການຄົນຫາ DNS ເປັນຂອງຫລັງ (PTR) ແລະ ການຄົນຫາໃນທິດທີ່ການຍັງຍືນຢືນ (FCrDNS)",
+  "msg_reverse_empty": "ປ້ອນເອີ້ນ IPv4 ຫຼື IPv6 ແລ້ວຄລິກ Check PTR Record.",
+  "h2_osguide": "ການກວດສອບ, ປ່ຽນແປງ ແລະ ຄຳສັ່ງລ້າງຄາດເຄືອກມີຂອງ DNS ຂອງ OS ແລະ Router"
 }

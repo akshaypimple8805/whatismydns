@@ -73,5 +73,18 @@
   "lbl_os": "Ierīce / Operētājsistēma",
   "lbl_preset": "Mērķa DNS pakalpojumu sniedzējs",
   "privacy_sla": "100% pārlūka puse DNS-over-HTTPS (RFC 8484) un WebRTC ICE pārbaudes: nulle vēstures ierakstīšana, nulle nepieciešami instalācijas.",
-  "ad_reserve": "Sponsora / AdSense vieta ( zem DNS konsoles, nulles izmaiņas izkārtojuma )"
+  "ad_reserve": "Sponsora / AdSense vieta ( zem DNS konsoles, nulles izmaiņas izkārtojuma )",
+  "h2_mydns": "Aktīvais rekursīvs DNS risinātājs un bojājuma statuss",
+  "th_geo_org": "Ģeogrāfija / organizācija",
+  "msg_probe_running": "Notiek tiesrajā rekursīvā DNS pārbaude...",
+  "h2_speed": "Tīmekļa pārlūka DoH ātruma tests (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Noklikšķiniet uz Run Live DNS Speed Test, lai pārbaudītu 5 DoH risinātājus.",
+  "h2_lookup": "Tiesrajā DNS ierakstu meklēšana (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Ievadiet domēnu augšā un noklikšķiniet uz Lookup Records.",
+  "h2_prop": "Vielresolveru globālā DNS paplašināšanas pārbaude",
+  "th_loc_ip": "Atrašanās vieta / IP",
+  "msg_prop_empty": "Noklikšķiniet uz Check Propagation, lai vaicātu 6 globālajiem DoH risinātājiem.",
+  "h2_reverse": "Apgriezts DNS (PTR) un Forward-Confirmed (FCrDNS) meklēšana",
+  "msg_reverse_empty": "Ievadīt IPv4 vai IPv6 adresi un noklikšķiniet uz Check PTR Record.",
+  "h2_osguide": "OS un maršrutētāja DNS pārbaude, maiņa un keša iztukšošanas komandu būvētājs"
 }

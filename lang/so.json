@@ -73,5 +73,18 @@
   "lbl_os": "Duqa / Isbitaalka",
   "lbl_preset": "Mashaarka DNS-ka",
   "privacy_sla": "100% browser-side DNS-over-HTTPS (RFC 8484) iyo WebRTC ICE checks: logging-aar ma jiro, installaashaan ma garta.",
-  "ad_reserve": "Sarax / AdSense Slot (Hoosta Console-ka DNS, Shift La Mid Ah Layout)"
+  "ad_reserve": "Sarax / AdSense Slot (Hoosta Console-ka DNS, Shift La Mid Ah Layout)",
+  "h2_mydns": "Waxaad ka helayaan Resolverka DNS Recursive ka Horehaysa & Durka Leak-ka",
+  "th_geo_org": "Jogga / Shirka",
+  "msg_probe_running": "Waa la qeyb-galaya probe-ka DNS Recursive oo ka socda...",
+  "h2_speed": "Imtixaadka DoH ka Midabka Webka (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Bixi Run Live DNS Speed Test si aad u imtixaanalato 5 ka mid ah resolvers-ka DoH.",
+  "msg_lookup_empty": "Gal domain-ka u dhexeeya iyo bixi Lookup Records.",
+  "th_loc_ip": "Jogga / IP",
+  "msg_prop_empty": "Bixi Check Propagation si aad soo gudato 6 ka mid ah resolvers-ka DoH oo ka mid ah dunida.",
+  "msg_reverse_empty": "Gal IP-ka IPv4 ama IPv6 iyo bixi Check PTR Record.",
+  "h2_lookup": "Raadi DNS Live ah (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "h2_prop": "Ilaalaha DNS Propagation ee Badda oo Dhammaanti ah",
+  "h2_reverse": "Raadi DNS ee Geeska (PTR) & Raadi FCrDNS ee Wadajirka ah",
+  "h2_osguide": "Hubinta DNS ee OS & Router, Bedelka & Qaybta Cache Flush Command Builder"
 }

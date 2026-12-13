@@ -73,5 +73,18 @@
   "lbl_os": "መስመር / ስስተማሪያ",
   "lbl_preset": "የመስመር DNS አገልግሎት",
   "privacy_sla": "100% በብራውዘር የሚያስችል DNS-over-HTTPS (RFC 8484) እና WebRTC ICE ማረጋገጫ: ታሪክ የሚሰማርበት አይደለም, የሚያስቀምጥ አይደለም፣",
-  "ad_reserve": "የስፖንሰር / AdSense የሚቀረብ ስፖት (በ-DNS ኮንሶል በታች, የሚያስቀምጥ የሚያስችል ዲዛዞን ስትር)"
+  "ad_reserve": "የስፖንሰር / AdSense የሚቀረብ ስፖት (በ-DNS ኮንሶል በታች, የሚያስቀምጥ የሚያስችል ዲዛዞን ስትር)",
+  "h2_mydns": "የእርስዎ ንቁ የተጠቃሚ የ DNS ፈለግ አሳሳቢ እና የማወጣት ሁኔታ",
+  "th_geo_org": "ጂኦ / ድርጅት",
+  "msg_probe_running": "የሕይወት የ DNS ፈለግ ሙከራ እየተካሄደ ነው...",
+  "h2_speed": "የሕይወት የባውዝር DoH ፍጥነት ሙከራ (1.1.1.1 በፊት 8.8.8.8 በፊት 9.9.9.9)",
+  "msg_speed_empty": "5 የ DoH ፈለግ አሳሳቢዎችን ለማስተዳደር Run Live DNS Speed Test ይጫኑ።",
+  "h2_lookup": "የሕይወት የ DNS ዝርዝር ፈለግ (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "የላይ ዶሜን ያስገቡ እና Lookup Records ይጫኑ።",
+  "h2_prop": "ብዙ ፈለግ አሳሳቢ ዓለም አቀፍ DNS ማሳየት ማረጋገጫ",
+  "th_loc_ip": "አካባቢ / IP",
+  "msg_prop_empty": "6 ዓለም አቀፍ የ DoH ፈለግ አሳሳቢዎችን ለማጠያት Check Propagation ይጫኑ።",
+  "h2_reverse": "የተመለሰ DNS (PTR) እና የተረጋገጠ ፎወርድ-ተረጋገጠ (FCrDNS) ፈለግ",
+  "msg_reverse_empty": "IPv4 ወይም IPv6 አድራሻ ያስገቡ እና Check PTR Record ይጫኑ።",
+  "h2_osguide": "OS እና ሩተር DNS ማረጋገጫ, ለውጥ እና የክሽ ማጥፋት የትእዛዝ ማጠቃለያ"
 }

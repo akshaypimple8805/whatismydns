@@ -73,5 +73,18 @@
   "lbl_os": "Gerät / Betriebssystem",
   "lbl_preset": "Ziel-DNS-Anbieter",
   "privacy_sla": "100% browserseitiges DNS-over-HTTPS (RFC 8484) und WebRTC ICE-Prüfungen: keine Verlaufsprotokollierung, keine Installation erforderlich.",
-  "ad_reserve": "Sponsor-/AdSense-Bereitstellungsplatz (unter der DNS-Konsole, keine Layoutverschiebung)"
+  "ad_reserve": "Sponsor-/AdSense-Bereitstellungsplatz (unter der DNS-Konsole, keine Layoutverschiebung)",
+  "h2_mydns": "Ihr aktiver rekursiver DNS-Resolver und Leak-Status",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Live rekursiver DNS-Test wird ausgefuhrt...",
+  "h2_speed": "Live-Browser-DoH-Geschwindigkeitstest (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klicken Sie auf Live-DNS-Geschwindigkeitstest ausfuhren, um 5 DoH-Resolver zu benchmarken.",
+  "h2_lookup": "Live-DNS-Record-Abfrage (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Geben Sie oben eine Domain ein und klicken Sie auf Records abfragen.",
+  "h2_prop": "Multi-Resolver-Globale-DNS-Verbreitungsprufer",
+  "th_loc_ip": "Standort / IP",
+  "msg_prop_empty": "Klicken Sie auf Verbreitung prufen, um 6 globale DoH-Resolver abzufragen.",
+  "h2_reverse": "Reverse-DNS (PTR) und Forward-Confirmed (FCrDNS)-Abfrage",
+  "msg_reverse_empty": "Geben Sie eine IPv4- oder IPv6-Adresse ein und klicken Sie auf PTR-Record prufen.",
+  "h2_osguide": "OS-und-Router-DNS-Prufung, -Anderung und -Cache-Leerungsbefehls-Generator"
 }

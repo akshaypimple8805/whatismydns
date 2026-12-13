@@ -73,5 +73,18 @@
   "lbl_os": "Appareil / Système d'exploitation",
   "lbl_preset": "Fournisseur DNS cible",
   "privacy_sla": "100 % DNS-over-HTTPS côté navigateur (RFC 8484) et vérifications WebRTC ICE : zéro journalisation de l'historique, aucune installation requise.",
-  "ad_reserve": "Emplacement prêt pour sponsor / AdSense (Sous la console DNS, aucun décalage de mise en page)"
+  "ad_reserve": "Emplacement prêt pour sponsor / AdSense (Sous la console DNS, aucun décalage de mise en page)",
+  "h2_mydns": "Votre résolveur DNS récursif actif et statut des fuites",
+  "th_geo_org": "Géo / Organisation",
+  "msg_probe_running": "Exécution de la sonde DNS récursive en direct...",
+  "h2_speed": "Test de vitesse DoH en direct dans le navigateur (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Cliquez sur Exécuter le test de vitesse DNS en direct pour comparer 5 résolveurs DoH.",
+  "h2_lookup": "Recherche d'enregistrements DNS en direct (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Entrez un domaine ci-dessus et cliquez sur Rechercher les enregistrements.",
+  "h2_prop": "Vérificateur de propagation DNS mondial multi-résolveurs",
+  "th_loc_ip": "Emplacement / IP",
+  "msg_prop_empty": "Cliquez sur Vérifier la propagation pour interroger 6 résolveurs DoH mondiaux.",
+  "h2_reverse": "Recherche DNS inverse (PTR) et confirmée en avant (FCrDNS)",
+  "msg_reverse_empty": "Entrez une adresse IPv4 ou IPv6 et cliquez sur Vérifier l'enregistrement PTR.",
+  "h2_osguide": "Constructeur de commandes de vérification, modification et vidage du cache DNS pour OS et routeur"
 }

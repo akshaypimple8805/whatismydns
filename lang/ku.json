@@ -73,5 +73,18 @@
   "lbl_os": "Cihaz / Sistemê Perwerdeyê",
   "lbl_preset": "Pêkhatê DNS",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) û WebRTC ICE checks ji bo browserê: loggingê hêjê ne, hêjê kirinê ne.",
-  "ad_reserve": "Slotê Sponsor / AdSense (Nîşanê DNS Console, Shiftê Layoutê Zero)"
+  "ad_reserve": "Slotê Sponsor / AdSense (Nîşanê DNS Console, Shiftê Layoutê Zero)",
+  "h2_mydns": "Çareserxweşekî DNS-ê Recursive û Durîstekari Leak-ê Te",
+  "th_geo_org": "Cîhê / Navkar",
+  "msg_probe_running": "Probekî DNS-ê Recursive-ê jî dikare...",
+  "h2_speed": "Testê Têkşûnê ya Jî ya DoH (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Bixwîne Testê Têkşûnê ya Jî ya DNS-ê bixwîne bê 5 çareserxweşekî DoH.",
+  "h2_lookup": "Têkşûnê ya Jî ya Navên DNS (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Navê domenê binivîse û bixwîne Têkşûnê ya Navên.",
+  "h2_prop": "Têkşûnê ya Ji Alîyê ya DNS-ê",
+  "th_loc_ip": "Cîhê / IP",
+  "msg_prop_empty": "Bixwîne Têkşûnê ya Ji Alîyê bê 6 çareserxweşekî DoH.",
+  "h2_reverse": "Navê Dîtinê (PTR) û Têkşûnê ya FCrDNS",
+  "msg_reverse_empty": "Navê IPv4 ya IPv6 binivîse û bixwîne Têkşûnê ya PTR Record.",
+  "h2_osguide": "Bêdan û Rûterê DNS-ê, Têkşûnê, Girêdan û Komandekî Flush Cache"
 }

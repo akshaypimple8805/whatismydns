@@ -158,7 +158,7 @@
 
       <div data-panel="mydns">
         <div class="panel-head-row">
-          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <h2>ඔබගේ ක්‍රියාත්මක පුනර්ජනන ඩී.එන්.එස් ප්‍රවාහකය සහ ලීක් ස්ථානය</h2>
           <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
         </div>
 
@@ -205,13 +205,13 @@
                 <th>Probe</th>
                 <th>Resolver IP</th>
                 <th>Provider</th>
-                <th>Geo / Org</th>
+                <th>ප්‍රදේශ / සංවිධාන</th>
                 <th>EDNS Subnet</th>
                 <th>Latency</th>
               </tr>
             </thead>
             <tbody id="resolverProbeBody">
-              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+              <tr><td colspan="6">ප්‍රතිගමන DNS පරීක්ෂණය දිගුණු වෙමින් ක්‍රියාත්මක වෙමින්...</td></tr>
             </tbody>
           </table>
         </div>
@@ -219,7 +219,7 @@
 
       <div data-panel="speed" hidden>
         <div class="panel-head-row">
-          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <h2>ප්‍රවාහන බ්‍රව්සර් DoH වේග පරීක්ෂාව (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
           <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
         </div>
         <div class="summary-strip">
@@ -239,7 +239,7 @@
               </tr>
             </thead>
             <tbody id="speedResultsBody">
-              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+              <tr><td colspan="6">5 DoH විරේගු මාධ්‍යයේ වේගය ප්‍රමාණවත් කිරීමට ජීවිතවත් DNS වේග පරීත්‍රණය කිරීමට Run කිරීමට ක්‍ලික් කරන්න.</td></tr>
             </tbody>
           </table>
         </div>
@@ -247,7 +247,7 @@
 
       <div data-panel="lookup" hidden>
         <div class="panel-head-row">
-          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+          <h2>ප්‍රවර්තන DNS ලියාපදිංචි සේවාව (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
         </div>
         <div class="input-row">
           <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
@@ -291,7 +291,7 @@
               </tr>
             </thead>
             <tbody id="lookupResultsBody">
-              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+              <tr><td colspan="5">උපරිම දොමන් එකක් ඇතුළත් කරන්න එකෙන් Lookup Records බටන් එක ක්ලික් කරන්න.</td></tr>
             </tbody>
           </table>
         </div>
@@ -299,7 +299,7 @@
 
       <div data-panel="propagation" hidden>
         <div class="panel-head-row">
-          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+          <h2>බහු-ප්‍රතිකාරක ලෝකවෙන් ඩීඑඑස් ප්‍රකාශන තර්ජුව</h2>
         </div>
         <div class="input-row">
           <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
@@ -325,7 +325,7 @@
             <thead>
               <tr>
                 <th>Resolver</th>
-                <th>Location / IP</th>
+                <th>ස්ථානය / IP</th>
                 <th>Status</th>
                 <th>Answers</th>
                 <th>TTL</th>
@@ -333,7 +333,7 @@
               </tr>
             </thead>
             <tbody id="propResultsBody">
-              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+              <tr><td colspan="6">6 ජාලවිස්තාර ප්‍රවේශකයන් සඳහා අන්වේශණය කිරීමට පරීක්ෂා ප්‍රවර්ධනය ක්‍රික්ක් කරන්න.</td></tr>
             </tbody>
           </table>
         </div>
@@ -341,7 +341,7 @@
 
       <div data-panel="reverse" hidden>
         <div class="panel-head-row">
-          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+          <h2>අඩුමිනියුතු DNS (PTR) සහ ප්‍රතිස්ථාපිත පෙරළුම් (FCrDNS) සොයන්න</h2>
         </div>
         <div class="input-row">
           <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
@@ -365,7 +365,7 @@
               </tr>
             </thead>
             <tbody id="reverseResultsBody">
-              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+              <tr><td colspan="4">IPv4 කියන මාරුගේ ලිපියක් කියන්න සහ Check PTR Record ක්‍රියාත්මක කරන්න.</td></tr>
             </tbody>
           </table>
         </div>
@@ -373,7 +373,7 @@
 
       <div data-panel="osguide" hidden>
         <div class="panel-head-row">
-          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+          <h2>OS සහ Router DNS කොටස් පරීක්ෂා කිරීම, වෙනත් කිරීම සහ Cache Flush කිරීමේ ආධාර කරන ලද ආකෘති නිර්මාණය</h2>
         </div>
         <div class="os-controls-grid">
           <div class="ctrl-box">

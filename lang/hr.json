@@ -73,5 +73,18 @@
   "lbl_os": "Uređaj / Operativni sustav",
   "lbl_preset": "Određeni DNS pružatelj usluga",
   "privacy_sla": "100% DNS preko HTTPS-a na strani preglednika (RFC 8484) i WebRTC ICE provjere: nijedna zapisana povijest, nijedna instalacija nije potrebna.",
-  "ad_reserve": "Mjesto za sponzora / AdSense (ispod DNS konzole, bez pomicanja rasporeda)"
+  "ad_reserve": "Mjesto za sponzora / AdSense (ispod DNS konzole, bez pomicanja rasporeda)",
+  "h2_mydns": "Vaš aktivni rekurzivni DNS rješitelj i status otpora",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Pokretanje uživo rekurzivnog DNS testa...",
+  "h2_speed": "Uživo testiranje brzine preglednika DoH (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Kliknite Pokreni uživo test brzine DNS-a za usporedbu 5 DoH rješitelja.",
+  "h2_lookup": "Uživo pretraživanje DNS zapisa (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Unesite domenu gore i kliknite Pretraži zapise.",
+  "h2_prop": "Provjera širenja DNS-a putem više rješitelja u cijelom svijetu",
+  "th_loc_ip": "Lokacija / IP",
+  "msg_prop_empty": "Kliknite Provjeri širenje za upit 6 globalnih DoH rješitelja.",
+  "h2_reverse": "Obrnuti DNS (PTR) i pretraga potvrđenog unaprijed (FCrDNS)",
+  "msg_reverse_empty": "Unesite IPv4 ili IPv6 adresu i kliknite Provjeri PTR zapis.",
+  "h2_osguide": "Provjera, promjena i alat za izgradnju naredbi za brisanje keša DNS-a za OS i ruter"
 }

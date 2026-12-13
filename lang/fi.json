@@ -73,5 +73,18 @@
   "lbl_os": "Laite / Käyttöjärjestelmä",
   "lbl_preset": "Kohde DNS-palveluntarjoaja",
   "privacy_sla": "100 % selainpohjainen DNS-over-HTTPS (RFC 8484) ja WebRTC ICE -tarkistukset: nolla historiaa tallennetaan, nolla asennuksia vaaditaan.",
-  "ad_reserve": "Sponsori- / AdSense-valmis paikka (DNS-konsolin alapuolella, nolla asettelun siirtymää)"
+  "ad_reserve": "Sponsori- / AdSense-valmis paikka (DNS-konsolin alapuolella, nolla asettelun siirtymää)",
+  "h2_mydns": "Aktiivinen Rekursiivinen DNS-resolvleri & Vuototila",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Suoritetaan live rekursiivinen DNS-probe...",
+  "h2_speed": "Live Selaimen DoH Nopeustesti (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klikkaa Suorita Live DNS Nopeustesti vertaileaksesi 5 DoH-resolvleria.",
+  "h2_lookup": "Live DNS-tietueiden Haku (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Anna domain yllä ja klikkaa Hae Tietueet.",
+  "h2_prop": "Moniresolvlerin Globaali DNS-propagaation Tarkistaja",
+  "th_loc_ip": "Sijainti / IP",
+  "msg_prop_empty": "Klikkaa Tarkista Propagaatio kysyäksesi 6 globaalia DoH-resolvleria.",
+  "h2_reverse": "Reverse DNS (PTR) & Etuuntunut (FCrDNS) Haku",
+  "msg_reverse_empty": "Anna IPv4- tai IPv6-osoite ja klikkaa Tarkista PTR-tietue.",
+  "h2_osguide": "OS- ja Reitittimen DNS-tarkistus, Muutos & Välimuistin Tyhjennys Komentorakentaja"
 }

@@ -73,5 +73,18 @@
   "lbl_os": "Enhed / Operativsystem",
   "lbl_preset": "Mål-DNS-udbyder",
   "privacy_sla": "100 % browser-side DNS-over-HTTPS (RFC 8484) og WebRTC ICE-tjek: nul historiklogning, nul installationer påkrævet.",
-  "ad_reserve": "Sponsor / AdSense-klar plads (Under DNS-konsol, nul layoutforskydning)"
+  "ad_reserve": "Sponsor / AdSense-klar plads (Under DNS-konsol, nul layoutforskydning)",
+  "h2_mydns": "Dit aktive rekursive DNS-resolver og lækstatus",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Kører live rekursiv DNS-prøve...",
+  "h2_speed": "Live browser DoH-hastighedstest (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klik på Kør live DNS-hastighedstest for at benchmarkere 5 DoH-resolver.",
+  "h2_lookup": "Live DNS-postopslag (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Indtast et domæne ovenfor og klik på Opslag poster.",
+  "h2_prop": "Multi-resolver global DNS-spredningstjekker",
+  "th_loc_ip": "Placering / IP",
+  "msg_prop_empty": "Klik på Tjek spredning for at forespørge 6 globale DoH-resolver.",
+  "h2_reverse": "Omvendt DNS (PTR) og fremadbekræftet (FCrDNS) opslag",
+  "msg_reverse_empty": "Indtast en IPv4- eller IPv6-adresse og klik på Tjek PTR-post.",
+  "h2_osguide": "OS- og router-DNS-tjek, ændring og cache-tømningskommando-bygger"
 }

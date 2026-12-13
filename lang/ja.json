@@ -73,5 +73,18 @@
   "lbl_os": "デバイス / オペレーティングシステム",
   "lbl_preset": "ターゲット DNS プロバイダ",
   "privacy_sla": "100% ブラウザサイド DNS-over-HTTPS (RFC 8484) と WebRTC ICE チェック: 履歴ログなし、インストール不要。",
-  "ad_reserve": "スポンサー / AdSense 対応スロット (DNS コンソール下、レイアウトシフトゼロ)"
+  "ad_reserve": "スポンサー / AdSense 対応スロット (DNS コンソール下、レイアウトシフトゼロ)",
+  "h2_mydns": "アクティブな再帰DNSリゾルバとリーク状態",
+  "th_geo_org": "地域／組織",
+  "msg_probe_running": "ライブ再帰DNSプローブを実行中...",
+  "h2_speed": "ライブブラウザDoH速度テスト（1.1.1.1対8.8.8.8対9.9.9.9）",
+  "msg_speed_empty": "ライブDNS速度テスト実行をクリックして5つのDoHリゾルバをベンチマークしてください。",
+  "h2_lookup": "ライブDNSレコード検索（A、AAAA、MX、TXT、SPF、DMARC、NS、SOA）",
+  "msg_lookup_empty": "上記にドメインを入力し、レコード検索をクリックしてください。",
+  "h2_prop": "マルチリゾルバグローバルDNS伝播チェッカー",
+  "th_loc_ip": "場所／IPアドレス",
+  "msg_prop_empty": "伝播チェックをクリックして6つのグローバルDoHリゾルバに問い合わせてください。",
+  "h2_reverse": "逆DNS（PTR）および順方向確認済み（FCrDNS）検索",
+  "msg_reverse_empty": "IPv4またはIPv6アドレスを入力し、PTRレコードチェックをクリックしてください。",
+  "h2_osguide": "OSおよびルーターのDNSチェック、変更、キャッシュフラッシュコマンドビルダー"
 }

@@ -73,5 +73,18 @@
   "lbl_os": "Apparaat / Besturingssysteem",
   "lbl_preset": "Doel-DNS-provider",
   "privacy_sla": "100% browser-side DNS-over-HTTPS (RFC 8484) en WebRTC ICE-controles: nul geschiedenislogboek, nul installaties vereist.",
-  "ad_reserve": "Sponsor / AdSense-gereed slot (onder DNS-console, geen lay-outverschuiving)"
+  "ad_reserve": "Sponsor / AdSense-gereed slot (onder DNS-console, geen lay-outverschuiving)",
+  "h2_mydns": "Uw actieve recursieve DNS-resolver & lekkagestatus",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Live recursieve DNS-probe wordt uitgevoerd...",
+  "h2_speed": "Live Browser DoH-snelheidstest (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klik op Live DNS-snelheidstest uitvoeren om 5 DoH-resolvers te benchmarken.",
+  "h2_lookup": "Live DNS-recordopzoeking (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Voer een domein hierboven in en klik op Records opzoeken.",
+  "h2_prop": "Multi-resolver globale DNS-propagatiechecker",
+  "th_loc_ip": "Locatie / IP",
+  "msg_prop_empty": "Klik op Propagatie controleren om 6 globale DoH-resolvers op te vragen.",
+  "h2_reverse": "Reverse DNS (PTR) & Forward-bevestigde (FCrDNS) opzoeking",
+  "msg_reverse_empty": "Voer een IPv4- of IPv6-adres in en klik op PTR-record controleren.",
+  "h2_osguide": "OS- en router-DNS-controle, wijzigen & cache-flush-opdrachtbouwer"
 }

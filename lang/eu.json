@@ -73,5 +73,18 @@
   "lbl_os": "Gailura / Sistemak eragilea",
   "lbl_preset": "DNS erantzatako proveedorea",
   "privacy_sla": "100% arakarriaren barruan DNS-over-HTTPS (RFC 8484) eta WebRTC ICE eguntzak: erregistro bat ere ez gorde, instalatu gabe.",
-  "ad_reserve": "Sponsor / AdSense slot (DNS konsoilaren behera, zero layout shift)"
+  "ad_reserve": "Sponsor / AdSense slot (DNS konsoilaren behera, zero layout shift)",
+  "h2_mydns": "Zure Aktiboa den Recursive DNS Resolver eta Leak Status",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Recursive DNS probakorra exekutatzen da orain...",
+  "msg_speed_empty": "DoH 5 resolveren benchmark egiteko klikatu Live DNS Speed Test botoia.",
+  "msg_lookup_empty": "Sartu domeinu bat gainean eta klikatu Lookup Records botoia.",
+  "msg_prop_empty": "6 global DoH resolverra kontsulta egiteko klikatu Check Propagation botoia.",
+  "msg_reverse_empty": "Sartu IPv4 edo IPv6 helbidea eta klikatu Check PTR Record botoia.",
+  "h2_speed": "Nabigatzaile Biziaren DoH Abiadura Proba (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "h2_lookup": "DNS Erregistro Bilaketa Bizia (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "h2_prop": "Multi-Erresolbatzailearen DNS Propagazio Globalaren Egiaztzailea",
+  "th_loc_ip": "Kokapena / IP",
+  "h2_reverse": "Reverse DNS (PTR) & Aurrera-Baieztatua (FCrDNS) Bilaketa",
+  "h2_osguide": "OS & Router DNS Egiaztatzea, Aldaketa & Cache Garbiketa Komando Sortzailea"
 }

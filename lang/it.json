@@ -73,5 +73,18 @@
   "lbl_os": "Dispositivo / Sistema operativo",
   "lbl_preset": "Provider DNS di destinazione",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) e controlli WebRTC ICE lato browser: zero cronologia registrata, zero installazioni richieste.",
-  "ad_reserve": "Slot pronto per sponsor / AdSense (sotto la console DNS, senza spostamento di layout)"
+  "ad_reserve": "Slot pronto per sponsor / AdSense (sotto la console DNS, senza spostamento di layout)",
+  "h2_mydns": "Il tuo risolutore DNS ricorsivo attivo e stato delle perdite",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Esecuzione della sonda DNS ricorsiva in tempo reale...",
+  "h2_speed": "Test di velocità DoH del browser in tempo reale (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Fai clic su Esegui test di velocità DNS in tempo reale per confrontare 5 risolutori DoH.",
+  "h2_lookup": "Ricerca record DNS in tempo reale (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Inserisci un dominio sopra e fai clic su Cerca record.",
+  "h2_prop": "Controllo di propagazione DNS globale multi-risolutore",
+  "th_loc_ip": "Posizione / IP",
+  "msg_prop_empty": "Fai clic su Controlla propagazione per interrogare 6 risolutori DoH globali.",
+  "h2_reverse": "Ricerca inversa DNS (PTR) e confermata in avanti (FCrDNS)",
+  "msg_reverse_empty": "Inserisci un indirizzo IPv4 o IPv6 e fai clic su Controlla record PTR.",
+  "h2_osguide": "Generatore di comandi per verifica, modifica e svuotamento della cache DNS di OS e router"
 }

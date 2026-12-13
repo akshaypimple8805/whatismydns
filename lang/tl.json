@@ -73,5 +73,18 @@
   "lbl_os": "Ikatlong Bahagi",
   "lbl_preset": "Ikatlong Bahagi",
   "privacy_sla": "Ikatlong Bahagi",
-  "ad_reserve": "Ikatlong Bahagi"
+  "ad_reserve": "Ikatlong Bahagi",
+  "h2_mydns": "Iyong Aktibong Recursive DNS Resolver at Leak Status",
+  "th_geo_org": "Lokasyon / Organisasyon",
+  "msg_probe_running": "Nagpapatakbo ng buhay na recursive DNS probe...",
+  "msg_speed_empty": "I-click ang Run Live DNS Speed Test upang i-benchmark ang 5 DoH resolvers.",
+  "msg_lookup_empty": "I-enter ang domain sa itaas at i-click ang Lookup Records.",
+  "th_loc_ip": "Lokasyon / IP",
+  "msg_prop_empty": "I-click ang Check Propagation upang mag-query sa 6 global na DoH resolvers.",
+  "h2_reverse": "Reverse DNS (PTR) at Forward-Confirmed (FCrDNS) Lookup",
+  "msg_reverse_empty": "I-enter ang IPv4 o IPv6 na address at i-click ang Check PTR Record.",
+  "h2_osguide": "OS at Router DNS Check, Change at Cache Flush Command Builder",
+  "h2_speed": "Pagsubok sa Bilis ng Browser DoH (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "h2_lookup": "Paghanap ng Record ng DNS sa Pamamagitan ng Buhay (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "h2_prop": "Tagasuri ng Propagasyon ng DNS sa Buong Mundo sa pamamagitan ng Maraming Resolver"
 }

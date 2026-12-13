@@ -73,5 +73,18 @@
   "lbl_os": "Urządzenie / System operacyjny",
   "lbl_preset": "Dostawca DNS docelowy",
   "privacy_sla": "100% DNS-over-HTTPS po stronie przeglądarki (RFC 8484) i sprawdzenia WebRTC ICE: zerowe rejestrowanie historii, żadnych instalacji nie wymagane.",
-  "ad_reserve": "Gotowy slot sponsorów / AdSense (poniżej konsoli DNS, bez przesunięcia układu)"
+  "ad_reserve": "Gotowy slot sponsorów / AdSense (poniżej konsoli DNS, bez przesunięcia układu)",
+  "h2_mydns": "Aktywny rekurencyjny resolver DNS i status wycieku",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Trwa aktywne sondowanie rekurencyjne DNS...",
+  "h2_speed": "Na żywo test prędkości przeglądarki DoH (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Kliknij Uruchom na żywo test prędkości DNS, aby przetestować 5 resolverów DoH.",
+  "h2_lookup": "Na żywo wyszukiwanie rekordów DNS (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Wpisz domenę powyżej i kliknij Wyszukaj rekordy.",
+  "h2_prop": "Wielorozwiązaniowy globalny sprawdzacz propagacji DNS",
+  "th_loc_ip": "Lokalizacja / IP",
+  "msg_prop_empty": "Kliknij Sprawdź propagację, aby wysłać zapytanie do 6 globalnych resolverów DoH.",
+  "h2_reverse": "Odwrotne DNS (PTR) i wyszukiwanie potwierdzone w przód (FCrDNS)",
+  "msg_reverse_empty": "Wpisz adres IPv4 lub IPv6 i kliknij Sprawdź rekord PTR.",
+  "h2_osguide": "Kreator poleceń do sprawdzania, zmiany i opróżniania pamięci podręcznej DNS w systemie operacyjnym i routerze"
 }

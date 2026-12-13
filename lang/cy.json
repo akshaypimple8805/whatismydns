@@ -73,5 +73,18 @@
   "lbl_os": "Sydd / System Gweithredu",
   "lbl_preset": "Darparwr DNS Targed",
   "privacy_sla": "Gwirio DNS-over-HTTPS (RFC 8484) a WebRTC ICE 100% ar ochr y porwr: cofnodion byd ar gyfer hanes, dim angen osod.",
-  "ad_reserve": "Swyddd Paratoi Sponsor / AdSense (Isod y Consol DNS, Camsiwch Llinellau Nol)"
+  "ad_reserve": "Swyddd Paratoi Sponsor / AdSense (Isod y Consol DNS, Camsiwch Llinellau Nol)",
+  "h2_mydns": "Eich Resolydd DNS Recursiw Gweithredol a Statws Llwyth",
+  "th_geo_org": "Ardal / Sefydliad",
+  "msg_probe_running": "Yn rhan arbrofi DNS recursiw byw...",
+  "h2_speed": "Prawf Flynt DoH Porwr Byw (1.1.1.1 yn erbyn 8.8.8.8 yn erbyn 9.9.9.9)",
+  "msg_speed_empty": "Cliciwch Rhan Prawf Flynt DNS Byw i benrhwyntio 5 resolydd DoH.",
+  "h2_lookup": "Chwilio Cof DNS Byw (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Nodwch domen uchod a chliciwch Chwilio Cofion.",
+  "h2_prop": "Gwirio Cyflwyniad DNS Rhyng-Resolydd Rhyngwladol",
+  "th_loc_ip": "Lleoliad / IP",
+  "msg_prop_empty": "Cliciwch Gwiriwch Cyflwyniad i ymholi 6 resolydd DoH rhyngwladol.",
+  "h2_reverse": "Chwilio DNS Atgyweiniol (PTR) a Chadarnhad Ymlaen (FCrDNS)",
+  "msg_reverse_empty": "Nodwch cyfeiriad IPv4 neu IPv6 a chliciwch Gwiriwch Cof PTR.",
+  "h2_osguide": "Adeiladwr Gorchymyn Gwiriwch, Newid a Flusio Cache DNS OS a Rhwthyr"
 }

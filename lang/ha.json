@@ -73,5 +73,18 @@
   "lbl_os": "Device / Operating System",
   "lbl_preset": "Target DNS Provider",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) a kayan browser da WebRTC ICE checks: logging tare da tare da 0, 0 install na buƙata.",
-  "ad_reserve": "Slot Sponsor / AdSense (A gobe DNS Console, Zero Layout Shift)"
+  "ad_reserve": "Slot Sponsor / AdSense (A gobe DNS Console, Zero Layout Shift)",
+  "h2_mydns": "DNS Resolver Recursive Mai Tsawon da Status Leak",
+  "th_geo_org": "Jiha / Shirkar",
+  "msg_probe_running": "Yi tsawon DNS recursive mai tsawon a cikin waɗannan...",
+  "h2_speed": "Tsarin Koyon DoH Aikiwa Browser (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Kira Run Live DNS Speed Test don tsarin 5 resolvers DoH.",
+  "h2_lookup": "Koyon Record DNS Aikiwa (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Shigar domain a dukka da kira Lookup Records.",
+  "h2_prop": "Checker Tsarin DNS Duniya da Resolvers Masu Duniya",
+  "th_loc_ip": "Jiha / IP",
+  "msg_prop_empty": "Kira Check Propagation don taya 6 resolvers DoH duniya.",
+  "h2_reverse": "DNS Daga Gobe (PTR) da Koyon Forward-Confirmed (FCrDNS)",
+  "msg_reverse_empty": "Shigar adukan IPv4 ko IPv6 da kira Check PTR Record.",
+  "h2_osguide": "Builder Amfani da DNS, Rubutu da Cache Flush OS da Router"
 }

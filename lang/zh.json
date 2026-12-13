@@ -73,5 +73,18 @@
   "lbl_os": "设备 / 操作系统",
   "lbl_preset": "目标 DNS 提供商",
   "privacy_sla": "100% 浏览器端 DNS-over-HTTPS (RFC 8484) 和 WebRTC ICE 检查：零历史记录日志，零安装要求。",
-  "ad_reserve": "赞助商 / AdSense 就绪插槽（ DNS 控制台下方，零布局偏移）"
+  "ad_reserve": "赞助商 / AdSense 就绪插槽（ DNS 控制台下方，零布局偏移）",
+  "h2_mydns": "您的活动递归 DNS 解析器与泄漏状态",
+  "th_geo_org": "地理位置 / 组织",
+  "msg_probe_running": "正在运行实时递归 DNS 探测...",
+  "h2_speed": "实时浏览器 DoH 速度测试 (1.1.1.1 对比 8.8.8.8 对比 9.9.9.9)",
+  "msg_speed_empty": "点击运行实时 DNS 速度测试以对比 5 个 DoH 解析器。",
+  "h2_lookup": "实时 DNS 记录查询 (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "在上方输入域名并点击查询记录。",
+  "h2_prop": "多解析器全球 DNS 传播检查器",
+  "th_loc_ip": "位置 / IP",
+  "msg_prop_empty": "点击检查传播以查询 6 个全球 DoH 解析器。",
+  "h2_reverse": "反向 DNS (PTR) 与正向确认 (FCrDNS) 查询",
+  "msg_reverse_empty": "输入 IPv4 或 IPv6 地址并点击检查 PTR 记录。",
+  "h2_osguide": "操作系统与路由器 DNS 检查、更改与缓存刷新命令生成器"
 }

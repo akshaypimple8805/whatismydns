@@ -73,5 +73,18 @@
   "lbl_os": "Qurilma / Operatsion tizim",
   "lbl_preset": "Maqsadli DNS provayderi",
   "privacy_sla": "100% brauzer tomoni DNS-over-HTTPS (RFC 8484) va WebRTC ICE tekshiruvlari: nol tarix yozuvi, nol o'rnatish kerak.",
-  "ad_reserve": "Sponsor / AdSense tayyor joy (DNS konsoli ostida, nol layout shift)"
+  "ad_reserve": "Sponsor / AdSense tayyor joy (DNS konsoli ostida, nol layout shift)",
+  "h2_mydns": "Faol rekursiv DNS rezolver va sizning yotish holatingiz",
+  "th_geo_org": "Hudud / Tashkilot",
+  "msg_probe_running": "Joriy rekursiv DNS tekshiruvi yurilmoqda...",
+  "h2_speed": "Brauzer DoH tezligi sinovi (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "5 ta DoH rezolverni baholash uchun \"Joriy DNS tezligini sinovni ishga tushirish\" tugmasini bosing.",
+  "h2_lookup": "Joriy DNS yozuvlarini qidirish (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Yuqorida domenni kiriting va \"Yozuvlarni qidirish\" tugmasini bosing.",
+  "h2_prop": "Ko‘p rezolverli global DNS tarqalish tekshiruvchisi",
+  "th_loc_ip": "Joylashuv / IP",
+  "msg_prop_empty": "6 ta global DoH rezolverga so‘rov yuborish uchun \"Tarqalishni tekshirish\" tugmasini bosing.",
+  "h2_reverse": "Teskari DNS (PTR) va oldindan tasdiqlangan (FCrDNS) qidiruv",
+  "msg_reverse_empty": "IPv4 yoki IPv6 manzilini kiriting va \"PTR yozuvini tekshirish\" tugmasini bosing.",
+  "h2_osguide": "OS va routerni DNS tekshirish, o‘zgartirish va keshni tozalash buyruqlarini yaratuvchi"
 }

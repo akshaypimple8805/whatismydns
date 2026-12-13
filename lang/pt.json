@@ -73,5 +73,18 @@
   "lbl_os": "Dispositivo / Sistema Operativo",
   "lbl_preset": "Fornecedor DNS de Destino",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) e verificações WebRTC ICE do lado do navegador: zero registo de histórico, zero instalações necessárias.",
-  "ad_reserve": "Espaço Patrocinado / AdSense Pronto (Abaixo da Consola DNS, Sem Deslocamento de Layout)"
+  "ad_reserve": "Espaço Patrocinado / AdSense Pronto (Abaixo da Consola DNS, Sem Deslocamento de Layout)",
+  "h2_mydns": "Seu Resolvedor DNS Recursivo Ativo e Status de Vazamento",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Executando sonda DNS recursiva ao vivo...",
+  "h2_speed": "Teste de Velocidade DoH ao Vivo no Navegador (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Clique em Executar Teste de Velocidade DNS ao Vivo para comparar 5 resolvedores DoH.",
+  "h2_lookup": "Consulta ao Vivo de Registros DNS (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Insira um domínio acima e clique em Consultar Registros.",
+  "h2_prop": "Verificador Global de Propagação DNS Multi-Resolvedor",
+  "th_loc_ip": "Localização / IP",
+  "msg_prop_empty": "Clique em Verificar Propagação para consultar 6 resolvedores DoH globais.",
+  "h2_reverse": "Consulta de DNS Reverso (PTR) e Confirmação Direta (FCrDNS)",
+  "msg_reverse_empty": "Insira um endereço IPv4 ou IPv6 e clique em Verificar Registro PTR.",
+  "h2_osguide": "Construtor de Comandos para Verificação, Alteração e Limpeza de Cache de DNS de SO e Roteador"
 }

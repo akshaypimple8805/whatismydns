@@ -73,5 +73,18 @@
   "lbl_os": "Dispozitiv / Sistem de operare",
   "lbl_preset": "Furnizor DNS țintă",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) și verificări WebRTC ICE de la browser: zero istoric înregistrat, zero instalări necesare.",
-  "ad_reserve": "Slot sponsor / AdSense (sub consolă DNS, fără deplasare a paginii)"
+  "ad_reserve": "Slot sponsor / AdSense (sub consolă DNS, fără deplasare a paginii)",
+  "h2_mydns": "Resolverul DNS recursiv activ și statusul de scurgere",
+  "th_geo_org": "Geo / Organizație",
+  "msg_probe_running": "Se execută sonda recursivă DNS live...",
+  "h2_speed": "Test live de viteză DoH în browser (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Faceți clic pe Rulare test live de viteză DNS pentru a compara 5 rezolvătoare DoH.",
+  "h2_lookup": "Căutare live înregistrări DNS (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Introduceți un domeniu de mai sus și faceți clic pe Căutare înregistrări.",
+  "h2_prop": "Verificator global de propagare DNS multi-rezolvătoare",
+  "th_loc_ip": "Locație / IP",
+  "msg_prop_empty": "Faceți clic pe Verificare propagare pentru a interoga 6 rezolvătoare DoH globale.",
+  "h2_reverse": "Căutare DNS invers (PTR) și FCrDNS confirmat în direct",
+  "msg_reverse_empty": "Introduceți o adresă IPv4 sau IPv6 și faceți clic pe Verificare înregistrare PTR.",
+  "h2_osguide": "Constructor de comenzi de verificare, modificare și ștergere a cache-ului DNS pentru sistemul de operare și router"
 }

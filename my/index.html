@@ -158,7 +158,7 @@
 
       <div data-panel="mydns">
         <div class="panel-head-row">
-          <h2>Your Active Recursive DNS Resolver &amp; Leak Status</h2>
+          <h2>လက်ယူစွာ ရိုက်ကူးနေသော Recursive DNS Resolver နှင့် Leak Status</h2>
           <span id="leakVerdictBadge" class="status-badge">Detecting Resolver...</span>
         </div>
 
@@ -205,13 +205,13 @@
                 <th>Probe</th>
                 <th>Resolver IP</th>
                 <th>Provider</th>
-                <th>Geo / Org</th>
+                <th>ဘူမိဘက်နှင့် အဖွဲ့အစည်း</th>
                 <th>EDNS Subnet</th>
                 <th>Latency</th>
               </tr>
             </thead>
             <tbody id="resolverProbeBody">
-              <tr><td colspan="6">Running live recursive DNS probe...</td></tr>
+              <tr><td colspan="6">လိုက် ရက်တစ်ခု ရက်တစ်ခု DNS စစ်ဆေးမှုကို ဆက်လက်လုပ်နေပါသည်...</td></tr>
             </tbody>
           </table>
         </div>
@@ -219,7 +219,7 @@
 
       <div data-panel="speed" hidden>
         <div class="panel-head-row">
-          <h2>Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
+          <h2>လိုက် ဘရောဇာ DoH အားကောင်းစမ်းသပ်မှု (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)</h2>
           <span id="speedWinnerBadge" class="status-badge">Ready to Benchmark</span>
         </div>
         <div class="summary-strip">
@@ -239,7 +239,7 @@
               </tr>
             </thead>
             <tbody id="speedResultsBody">
-              <tr><td colspan="6">Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.</td></tr>
+              <tr><td colspan="6">5 DoH ရည်ညွှန်းများကို စီမံခန့်ခွဲဖို့ Live DNS Speed Test ကို Run လုပ်ပါ။</td></tr>
             </tbody>
           </table>
         </div>
@@ -247,7 +247,7 @@
 
       <div data-panel="lookup" hidden>
         <div class="panel-head-row">
-          <h2>Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
+          <h2>Live DNS ရက်ကွက်ရှာဖွေမှု (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)</h2>
         </div>
         <div class="input-row">
           <input id="lookupDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS lookup">
@@ -291,7 +291,7 @@
               </tr>
             </thead>
             <tbody id="lookupResultsBody">
-              <tr><td colspan="5">Enter a domain above and click Lookup Records.</td></tr>
+              <tr><td colspan="5">မြန်ဆန်လျက်ပေါ်တွင် ဒိုမိန်းကို ရိုက်ထည့်ပြီး &quot;ရက်စ်တင်ရှာဖွေမှု&quot; ကလစ်လုပ်ပါ။</td></tr>
             </tbody>
           </table>
         </div>
@@ -299,7 +299,7 @@
 
       <div data-panel="propagation" hidden>
         <div class="panel-head-row">
-          <h2>Multi-Resolver Global DNS Propagation Checker</h2>
+          <h2>အများစုရီဇော်လှာ (Resolver) ကမ္မလိုက် DNS ပရိုပာဂေးရှင်းစစ်မှု</h2>
         </div>
         <div class="input-row">
           <input id="propDomainInput" class="text-input" type="text" value="example.com" placeholder="Enter domain (e.g. example.com)" aria-label="Domain name for DNS propagation check">
@@ -325,7 +325,7 @@
             <thead>
               <tr>
                 <th>Resolver</th>
-                <th>Location / IP</th>
+                <th>နေရာနှင့် IP</th>
                 <th>Status</th>
                 <th>Answers</th>
                 <th>TTL</th>
@@ -333,7 +333,7 @@
               </tr>
             </thead>
             <tbody id="propResultsBody">
-              <tr><td colspan="6">Click Check Propagation to query 6 global DoH resolvers.</td></tr>
+              <tr><td colspan="6">6 ကမ္မလိုက် DoH ရီဇော်လှာများကို ရှာဖွေရန် &quot;ပရိုပာဂေးရှင်းစစ်မှု&quot; ကလစ်လုပ်ပါ။</td></tr>
             </tbody>
           </table>
         </div>
@@ -341,7 +341,7 @@
 
       <div data-panel="reverse" hidden>
         <div class="panel-head-row">
-          <h2>Reverse DNS (PTR) &amp; Forward-Confirmed (FCrDNS) Lookup</h2>
+          <h2>ရီဗာစ် DNS (PTR) နှင့် အစီအစဉ်ထုတ်လုပ်သော (FCrDNS) ရှာဖွေမှု</h2>
         </div>
         <div class="input-row">
           <input id="reverseIpInput" class="text-input" type="text" value="8.8.8.8" placeholder="Enter IPv4 or IPv6 (e.g. 8.8.8.8)" aria-label="IP address for reverse DNS PTR lookup">
@@ -365,7 +365,7 @@
               </tr>
             </thead>
             <tbody id="reverseResultsBody">
-              <tr><td colspan="4">Enter an IPv4 or IPv6 address and click Check PTR Record.</td></tr>
+              <tr><td colspan="4">IPv4 သို့မဟုတ် IPv6 လိပ်စာထည့်ပြီး Check PTR Record ကိုနှိပ်ပါ။</td></tr>
             </tbody>
           </table>
         </div>
@@ -373,7 +373,7 @@
 
       <div data-panel="osguide" hidden>
         <div class="panel-head-row">
-          <h2>OS &amp; Router DNS Check, Change &amp; Cache Flush Command Builder</h2>
+          <h2>OS နှင့် Router DNS စစ်ဆေးမှု၊ ပြောင်းလဲမှု နှင့် Cache Flush အမိန့်တည်ဆောက်သူ</h2>
         </div>
         <div class="os-controls-grid">
           <div class="ctrl-box">

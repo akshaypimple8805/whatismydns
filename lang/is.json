@@ -73,5 +73,18 @@
   "lbl_os": "Tæki / Vinnutölvakerfi",
   "lbl_preset": "Markmið DNS þjónustuveitandi",
   "privacy_sla": "100% vafra-í-hlið DNS-over-HTTPS (RFC 8484) og WebRTC ICE athuganir: engin skráning á sögu, engir uppsetningar nauðsynlegir.",
-  "ad_reserve": "Sponsor / AdSense tómpláss (neðan við DNS konsolu, engin breyting á hönnun)"
+  "ad_reserve": "Sponsor / AdSense tómpláss (neðan við DNS konsolu, engin breyting á hönnun)",
+  "h2_mydns": "Þú ert virkur endurtekinn DNS leysir & lekkastöðu",
+  "th_geo_org": "Svæði / Fyrirtæki",
+  "msg_probe_running": "Keyrir lífandi endurtekinni DNS prófu...",
+  "h2_speed": "Lífsandi vafra DoH hraðapróf (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Smelltu á Keyra lífsandi DNS hraðapróf til að mæla 5 DoH leysara.",
+  "h2_lookup": "Lífsandi DNS skráarskoðun (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Sláðu inn dæmi ofan og smelltu á Skoða skráar.",
+  "h2_prop": "Margleysi heimsviðski DNS dreifingarlykil",
+  "th_loc_ip": "Staður / IP",
+  "msg_prop_empty": "Smelltu á Skoða dreifingu til að spyrja 6 heimsviðski DoH leysara.",
+  "h2_reverse": "Umhverfis DNS (PTR) & áframhaldsstaðfest (FCrDNS) skoðun",
+  "msg_reverse_empty": "Sláðu inn IPv4 eða IPv6 stigveldi og smelltu á Skoða PTR skrá.",
+  "h2_osguide": "OS & vélbúnaður DNS athugun, breyting & minnisþrýstunarskipanarhönnuður"
 }

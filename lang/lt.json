@@ -73,5 +73,18 @@
   "lbl_os": "Įrenginys / Operacinė sistema",
   "lbl_preset": "Tikslinis DNS teikėjas",
   "privacy_sla": "100% naršyšinio DNS-over-HTTPS (RFC 8484) ir WebRTC ICE tikrinimas: nėra istorijos įrašymo, nėra reikalingų įdiegimų.",
-  "ad_reserve": "Rėmėjo / AdSense vieta (po DNS konsolės, be išdėstymo judrimų)"
+  "ad_reserve": "Rėmėjo / AdSense vieta (po DNS konsolės, be išdėstymo judrimų)",
+  "h2_mydns": "Jūsų aktyvus rekursyvus DNS risinimo įrankis ir sutrikimo būsenos būklė",
+  "th_geo_org": "Geografija / Organizacija",
+  "msg_probe_running": "Vykdomas tiesioginis rekursyvus DNS tyrimas...",
+  "h2_speed": "Tiesioginio naršyklės DoH greitumo testas (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Spustelėkite Vykdyti tiesioginį DNS greitumo testą, kad palygintumėte 5 DoH risintojų.",
+  "h2_lookup": "Tiesioginio DNS įrašų paieška (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Įveskite domeną viršuje ir spustelėkite Paieška įrašams.",
+  "h2_prop": "Daugiarezolvių globalio DNS platinimo tikrinimas",
+  "th_loc_ip": "Vieta / IP",
+  "msg_prop_empty": "Spustelėkite Tikrinti platinimą, kad užklausotumėte 6 globalių DoH risintojų.",
+  "h2_reverse": "Atvirkštinis DNS (PTR) ir įprastai patvirtintas (FCrDNS) paieška",
+  "msg_reverse_empty": "Įveskite IPv4 arba IPv6 adresą ir spustelėkite Tikrinti PTR įrašą.",
+  "h2_osguide": "OS ir maršrutizatoriaus DNS tikrinimas, keitimas ir kešo išvalymo komandų kūrėjas"
 }

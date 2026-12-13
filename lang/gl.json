@@ -73,5 +73,18 @@
   "lbl_os": "Dispositivo / Sistema operativo",
   "lbl_preset": "Proveedor DNS de destino",
   "privacy_sla": "100% DNS-over-HTTPS (RFC 8484) e comprobacións WebRTC ICE do lado do navegador: sen rexistro de historial, sen instalacións necesarias.",
-  "ad_reserve": "Espazo patrocinado / AdSense (Abaixo da consola DNS, sen desplazamento de deseño)"
+  "ad_reserve": "Espazo patrocinado / AdSense (Abaixo da consola DNS, sen desplazamento de deseño)",
+  "h2_mydns": "O teu Resolvedor DNS Recursivo Activo e Estado de Filtración",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Executando sonda DNS recursiva en directo...",
+  "h2_speed": "Proba de Velocidade DoH en Directo no Navegador (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Clica en Executar Proba de Velocidade DNS en Directo para comparar 5 resolvedores DoH.",
+  "h2_lookup": "Consulta en Directo de Rexistros DNS (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Escribe un dominio arriba e clica en Consultar Rexistros.",
+  "h2_prop": "Comprobador de Propagación DNS Global con Múltiplos Resolvedores",
+  "th_loc_ip": "Localización / IP",
+  "msg_prop_empty": "Clica en Comprobar Propagación para consultar 6 resolvedores DoH globais.",
+  "h2_reverse": "Consulta DNS Inversa (PTR) e (FCrDNS) Confirmada en Dirección",
+  "msg_reverse_empty": "Escribe unha dirección IPv4 ou IPv6 e clica en Comprobar Rexistro PTR.",
+  "h2_osguide": "Constructor de Comandos para Comprobar, Cambiar e Vaciar a Caché DNS do SO e Router"
 }

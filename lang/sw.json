@@ -73,5 +73,18 @@
   "lbl_os": "Kifaa / Mfumo wa Matumizi",
   "lbl_preset": "Mtoa DNS ya Mahali",
   "privacy_sla": "Uhakika 100% ya upande wa kivinjari wa DNS-over-HTTPS (RFC 8484) na majaribio ya WebRTC ICE: kuandika historia sifuri, kuendeswa vifaa sifuri.",
-  "ad_reserve": "Njia ya Mwakilishi / AdSense (Chini ya Konsoli ya DNS, Mabadiliko Sifuri ya Mpango wa Mfumo)"
+  "ad_reserve": "Njia ya Mwakilishi / AdSense (Chini ya Konsoli ya DNS, Mabadiliko Sifuri ya Mpango wa Mfumo)",
+  "h2_mydns": "Kusanyika DNS Recursively Yako & Hali ya Unyeshi",
+  "th_geo_org": "Geo / Jumuia",
+  "msg_probe_running": "Inasogeza utafiti wa DNS recursive wa sasa...",
+  "h2_speed": "Jaribio la Kasi la DoH ya Browser wa Sasa (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Bonyeza Jaribio la Kasi la DNS wa Sasa ili kipimishwe 5 vipengele vya DoH.",
+  "h2_lookup": "Utafiti wa Rekodi za DNS wa Sasa (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Ingiza eneo hapa juu na bonyeza Utafiti Rekodi.",
+  "h2_prop": "Uangazi wa DNS wa Kutoka kwa Vipengee vya Dunia",
+  "th_loc_ip": "Eneo / IP",
+  "msg_prop_empty": "Bonyeza Anga Uangazi ili kutafuta vipengee vya DoH vya 6 vya dunia.",
+  "h2_reverse": "Utafiti wa DNS wa Nyuma (PTR) & wa Kusababisha (FCrDNS)",
+  "msg_reverse_empty": "Ingiza anwani ya IPv4 au IPv6 na bonyeza Anga Rekodi PTR.",
+  "h2_osguide": "Kusanya, Badilisha & Futa Hifadhi ya DNS ya OS & Router"
 }

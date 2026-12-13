@@ -73,5 +73,18 @@
   "lbl_os": "Seade / operatsioonisüsteem",
   "lbl_preset": "Siht-DNS pakkuja",
   "privacy_sla": "100% brauseripoolne DNS-over-HTTPS (RFC 8484) ja WebRTC ICE kontrollid: null ajalugu salvestatakse, null paigaldusi vajatav.",
-  "ad_reserve": "Sponsori / AdSense valmis ruum (DNS konsooli all, null paigutusmuutus)"
+  "ad_reserve": "Sponsori / AdSense valmis ruum (DNS konsooli all, null paigutusmuutus)",
+  "h2_mydns": "Teie aktiivne rekursiivne DNS-lahendaja ja lekkimise staatus",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Käivitatakse otsene rekursiivne DNS-päring...",
+  "h2_speed": "Otsene brauseri DoH kiirustesti (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Klõpsake \"Käivita otsene DNS-kiirustesti\", et võrrelda 5 DoH-lahendajat.",
+  "h2_lookup": "Otsene DNS-kirjete otsing (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Sisestage domeen ülaltoodud väljale ja klõpsake \"Otsi kirjed\".",
+  "h2_prop": "Mitme-lahendaja globaalne DNS-leviku kontrollija",
+  "th_loc_ip": "Asukoht / IP",
+  "msg_prop_empty": "Klõpsake \"Kontrolli levikut\", et pärida 6 globaalset DoH-lahendajat.",
+  "h2_reverse": "Pöörde-DNS (PTR) ja edasi-kinnitatud (FCrDNS) otsing",
+  "msg_reverse_empty": "Sisestage IPv4 või IPv6 aadress ja klõpsake \"Kontrolli PTR-kirjet\".",
+  "h2_osguide": "OS ja marsruuteri DNS-kontroll, muutmine ja vahemälu tühjendamise käsu ehitaja"
 }

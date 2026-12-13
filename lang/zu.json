@@ -73,5 +73,18 @@
   "lbl_os": "Iqinisi / Isistimisi sezakhono",
   "lbl_preset": "Umsebenzisi we-DNS othandwa",
   "privacy_sla": "100% i-DNS-over-HTTPS (RFC 8484) yesi-browser ngezansi nokuchazwa kwe-WebRTC ICE: akukho i-inqaba yokufaka, akukho i-inqaba yokufaka.",
-  "ad_reserve": "Isikhungo seSponsor / AdSense (Phansi kwe-DNS Console, Shift ye-Layout engaphansi)"
+  "ad_reserve": "Isikhungo seSponsor / AdSense (Phansi kwe-DNS Console, Shift ye-Layout engaphansi)",
+  "h2_mydns": "Umsebenzisi weDNS yezokugcina okuyenzayo & Izimo zokuLwa",
+  "th_geo_org": "Izwe / Iqhaza",
+  "msg_probe_running": "Iqoqo leDNS yezokugcina okuyenzayo liyasebenza...",
+  "h2_speed": "UkuCinga okunengqondo lweBrowser DoH (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Clicka Run Live DNS Speed Test ukuqinisekisa 5 i-resolvers yeDoH.",
+  "h2_lookup": "UkuQonda i-Record yeDNS okuyenzayo (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Yenza isikhathi esiphezulu nge-domain uya Clicka Lookup Records.",
+  "h2_prop": "Ukuqinisekisa i-DNS Propagation yezinye i-resolvers ezidlulile",
+  "th_loc_ip": "Indawo / IP",
+  "msg_prop_empty": "Clicka Check Propagation ubuze 6 i-resolvers zeDoH ezidlulile.",
+  "msg_reverse_empty": "Yenza IPv4 noma IPv6 address uya Clicka Check PTR Record.",
+  "h2_reverse": "Ukuphinda DNS (PTR) & Ukuqinisekiswa Okungaphambili (FCrDNS) Ukuphinda",
+  "h2_osguide": "OS & Router DNS Ukuhlola, Ushintsho & Ukuphosa I-Cache Command Builder"
 }

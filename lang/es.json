@@ -73,5 +73,18 @@
   "lbl_os": "Dispositivo / Sistema operativo",
   "lbl_preset": "Proveedor DNS de destino",
   "privacy_sla": "100 % DNS-over-HTTPS (RFC 8484) y comprobaciones WebRTC ICE del lado del navegador: sin registro de historial, sin instalaciones necesarias.",
-  "ad_reserve": "Espacio listo para patrocinador / AdSense (debajo de la consola DNS, sin desplazamiento de diseño)"
+  "ad_reserve": "Espacio listo para patrocinador / AdSense (debajo de la consola DNS, sin desplazamiento de diseño)",
+  "h2_mydns": "Su Resolvedor DNS Recursivo Activo y Estado de Fugas",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Ejecutando sonda DNS recursiva en vivo...",
+  "h2_speed": "Prueba de Velocidad DoH en Vivo del Navegador (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Haga clic en Ejecutar Prueba de Velocidad DNS en Vivo para comparar 5 resolutores DoH.",
+  "h2_lookup": "Búsqueda de Registros DNS en Vivo (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Ingrese un dominio arriba y haga clic en Buscar Registros.",
+  "h2_prop": "Comprobador de Propagación DNS Global Multi-Resolvedor",
+  "th_loc_ip": "Ubicación / IP",
+  "msg_prop_empty": "Haga clic en Comprobar Propagación para consultar 6 resolutores DoH globales.",
+  "h2_reverse": "Búsqueda de DNS Inverso (PTR) y Confirmado hacia Adelante (FCrDNS)",
+  "msg_reverse_empty": "Ingrese una dirección IPv4 o IPv6 y haga clic en Comprobar Registro PTR.",
+  "h2_osguide": "Constructor de Comandos para Verificar, Cambiar y Vaciar la Caché de DNS del Sistema Operativo y el Enrutador"
 }

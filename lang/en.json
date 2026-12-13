@@ -73,5 +73,18 @@
   "lbl_os": "Device / Operating System",
   "lbl_preset": "Target DNS Provider",
   "privacy_sla": "100% browser-side DNS-over-HTTPS (RFC 8484) and WebRTC ICE checks: zero history logging, zero installs required.",
-  "ad_reserve": "Sponsor / AdSense Ready Slot (Below DNS Console, Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Ready Slot (Below DNS Console, Zero Layout Shift)",
+  "h2_mydns": "Your Active Recursive DNS Resolver & Leak Status",
+  "th_geo_org": "Geo / Org",
+  "msg_probe_running": "Running live recursive DNS probe...",
+  "h2_speed": "Live Browser DoH Speed Test (1.1.1.1 vs 8.8.8.8 vs 9.9.9.9)",
+  "msg_speed_empty": "Click Run Live DNS Speed Test to benchmark 5 DoH resolvers.",
+  "h2_lookup": "Live DNS Record Lookup (A, AAAA, MX, TXT, SPF, DMARC, NS, SOA)",
+  "msg_lookup_empty": "Enter a domain above and click Lookup Records.",
+  "h2_prop": "Multi-Resolver Global DNS Propagation Checker",
+  "th_loc_ip": "Location / IP",
+  "msg_prop_empty": "Click Check Propagation to query 6 global DoH resolvers.",
+  "h2_reverse": "Reverse DNS (PTR) & Forward-Confirmed (FCrDNS) Lookup",
+  "msg_reverse_empty": "Enter an IPv4 or IPv6 address and click Check PTR Record.",
+  "h2_osguide": "OS & Router DNS Check, Change & Cache Flush Command Builder"
 }
