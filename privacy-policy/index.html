@@ -60,27 +60,23 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Privacy Policy</h1>
-      <p><em>Effective Date: December 10, 2026 &bull; Last updated: December 10, 2026</em></p>
-      <p>Your network privacy comes first on <strong>WhatIsMyDNS</strong> (<code>https://whatismydns.maharashtraboardsolutions.net/</code>). This policy explains what happens strictly inside your browser, how external public DNS resolvers respond to client-side checks, and how Google advertising cookies operate.</p>
-
-      <h2>1. Client-Side DNS Queries, Local Storage &amp; Zero Server Logs</h2>
-      <p>WhatIsMyDNS is a static browser application with no user accounts and no server-side query database. When you load the diagnostic console or run a lookup, your browser sends requests directly to public CORS-capable diagnostic endpoints (such as <code>edns.ip-api.com</code>, <code>one.one.one.one</code>, <code>dns.google</code>, <code>cloudflare-dns.com</code>, <code>freedns.controld.com</code>, <code>doh.cleanbrowsing.org</code>, <code>dns.sb</code>, <code>dns.alidns.com</code>, and Google STUN for WebRTC ICE testing). Each third-party service handles requests under its own privacy policy. Your Light/Night display setting (<code>dns_theme_v1</code>) is saved solely in your browser's local <code>localStorage</code>.</p>
-
-      <h2>2. Google AdSense &amp; Third-Party Cookies</h2>
-      <ul>
-        <li>Third-party vendors, including Google, use cookies (including the DoubleClick DART cookie) to serve ads based on a visitor's prior visits to this website or other websites.</li>
-        <li>Learn how Google uses information from sites or apps that use our services here: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a>.</li>
-        <li>You may opt out of personalized advertising anytime via <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
-      </ul>
-
-      <h2>3. GDPR / EEA / UK &amp; CCPA / CPRA Rights</h2>
-      <p>Visitors in the European Economic Area, United Kingdom, or California may request access, correction, or deletion of any direct email communication sent to us, and may opt out of personalized advertising cookies through browser privacy controls or Google Ads Settings. We never sell personal information.</p>
-
-      <h2>4. Children's Privacy (COPPA)</h2>
-      <p>WhatIsMyDNS collects no registration data or personal profiles from children under 13. For any privacy inquiry, contact <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
-    </section>
+<style>
+.dns-leg{padding-block:8px 18px}
+.dns-pill{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#eef2ff);color:var(--primary,#3730a3);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.dns-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.dns-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.dns-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.dns-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.dns-field input,.dns-field select,.dns-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.dns-grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card dns-leg">
+  <span class="dns-pill">Stateless DNS Queries</span>
+  <h1>Privacy Policy</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>Domain names you check traverse your browser directly to public DoH endpoints; <strong>WhatIsMyDNS</strong> stores zero zone history logs or user query databases.</p>
+  <p><strong>Google AdSense &amp; Global Rights:</strong> Google and ad partners use cookies across visits (<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Partner Sites</a>; opt out via <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>). Under GDPR, CCPA/CPRA, and COPPA (&lt; 13), we sell no data, do not target minors under 13, and delete emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> on request.</p>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

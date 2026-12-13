@@ -60,20 +60,22 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Disclaimer</h1>
-      <p><em>Effective Date: December 10, 2026 &bull; Last updated: December 10, 2026</em></p>
-      <p><strong>WhatIsMyDNS</strong> (<code>https://whatismydns.maharashtraboardsolutions.net/</code>) is provided free as an informational browser utility for inspecting recursive DNS resolvers, potential DNS/WebRTC leaks, DoH speed, domain records, propagation, and reverse PTR entries.</p>
-
-      <h2>1. Diagnostic Scope &amp; Network Variance</h2>
-      <p>Observed resolver IPs, latency numbers, and propagation answers depend on your ISP routing, VPN split-tunnel rules, browser Secure DNS settings, local firewall rules, and third-party CORS API availability. Results are live client-side indicators and do not constitute certified enterprise network audits or security guarantees.</p>
-
-      <h2>2. Non-Affiliation Statement</h2>
-      <p>WhatIsMyDNS is an independent utility developed by Akshay Pimple and is <strong>not affiliated with, endorsed by, or sponsored by</strong> Cloudflare, Google, Quad9, AdGuard, Control D, NextDNS, OpenDNS / Cisco, CleanBrowsing, Mullvad, Microsoft, Apple, or any VPN or internet service provider.</p>
-
-      <h2>3. Limitation of Liability</h2>
-      <p>You apply any DNS settings, router configurations, or terminal commands at your own discretion. Always record your existing router or adapter settings before making network changes.</p>
-    </section>
+<style>
+.dns-leg{padding-block:8px 18px}
+.dns-pill{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#eef2ff);color:var(--primary,#3730a3);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.dns-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.dns-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.dns-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.dns-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.dns-field input,.dns-field select,.dns-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.dns-grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card dns-leg">
+  <span class="dns-pill">Propagation &amp; TTL Notice</span>
+  <h1>Disclaimer</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>Global DNS propagation depends on upstream registrar changes and cached TTL expiry across regional ISPs. Independently developed by Akshay Pimple; <strong>not affiliated with Cloudflare, Google Public DNS, Quad9, OpenDNS, ICANN, or VeriSign</strong>.</p>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

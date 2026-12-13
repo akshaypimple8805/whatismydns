@@ -60,20 +60,22 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Terms &amp; Conditions</h1>
-      <p><em>Effective Date: December 10, 2026 &bull; Last updated: December 10, 2026</em></p>
-      <p>By accessing <strong>WhatIsMyDNS</strong> (<code>https://whatismydns.maharashtraboardsolutions.net/</code>), you agree to these Terms alongside our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/disclaimer/">Disclaimer</a>.</p>
-
-      <h2>1. Acceptable Diagnostic Use</h2>
-      <p>WhatIsMyDNS is built for interactive human troubleshooting, domain record verification, and educational testing. Automated bulk scraping, abusive request flooding against third-party DoH resolvers, or cloning site source assets without permission is prohibited.</p>
-
-      <h2>2. "As-Is" Availability</h2>
-      <p>All tools and guides on WhatIsMyDNS are provided strictly <strong>"as is"</strong> and <strong>"as available"</strong> without continuous uptime or third-party API availability guarantees.</p>
-
-      <h2>3. Governing Law &amp; Worldwide Remote Support</h2>
-      <p>These Terms are governed by the <strong>laws of India</strong>, with worldwide remote support provided electronically via <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
-    </section>
+<style>
+.dns-leg{padding-block:8px 18px}
+.dns-pill{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#eef2ff);color:var(--primary,#3730a3);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.dns-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.dns-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.dns-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.dns-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.dns-field input,.dns-field select,.dns-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.dns-grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card dns-leg">
+  <span class="dns-pill">DNS Tool Terms</span>
+  <h1>Terms &amp; Conditions</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>Intended for manual domain diagnostics and network engineering verification. Automated flooding scripts against upstream DoH relays are forbidden. Supplied <strong>"as is"</strong> under the <strong>laws of India</strong>; worldwide support at <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

@@ -60,23 +60,26 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>About Us | WhatIsMyDNS</h1>
-      <p><em>Last updated: December 10, 2026</em></p>
-      <p><strong>WhatIsMyDNS</strong> (<code>https://whatismydns.maharashtraboardsolutions.net/</code>) is built and maintained by <strong>Akshay Pimple</strong>, an independent web developer and network utility maker. I created WhatIsMyDNS after reviewing legacy DNS tools that failed to detect a visitor's own DNS server at all, buried basic buttons beneath heavy ad overlays, or showed raw terminal output with zero plain-English explanation.</p>
-
-      <h2>1. Browser DNS Diagnostics &amp; Engineering Methodology</h2>
-      <p>Every diagnostic module runs directly inside your browser using open web standards and CORS-enabled public DNS endpoints: randomized uncached recursive probes via <code>edns.ip-api.com</code>, Cloudflare edge trace for public egress IP verification, RFC 8484 DNS-over-HTTPS (both JSON and binary wireformat) across Cloudflare, Google, Quad9, AdGuard, Control D, CleanBrowsing, DNS.SB, and AliDNS, plus W3C <code>RTCPeerConnection</code> ICE candidate inspection for WebRTC IP leak detection.</p>
-
-      <h2>2. Measurement Scope &amp; Technical Transparency</h2>
-      <p>Browser DoH latency timing measures full HTTPS round-trip resolution from your browser rather than raw UDP port 53 packets, which helps reflect real web-browsing and encrypted DoH responsiveness. Because corporate firewalls or privacy extensions can block individual third-party endpoints, our engine reports reachable versus timed-out resolvers transparently instead of fabricating numbers.</p>
-
-      <h2>3. Zero-Log Privacy &amp; Clean Advertising Policy</h2>
-      <p>WhatIsMyDNS maintains no backend database, user accounts, or domain query logs. Your Light/Night display preference (<code>dns_theme_v1</code>) stays strictly in browser <code>localStorage</code>. To keep the 72-language diagnostic suite free worldwide, standard display ads (Google AdSense) occupy a fixed-height container strictly below the interactive console so above-the-fold usability never shifts.</p>
-
-      <h2>4. Worldwide Remote Support &amp; Developer Contact</h2>
-      <p>We provide worldwide remote support for bug reports, resolver signature updates, and translation refinements. Reach me directly at <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> or via our <a href="/contact/">Contact Page</a> (24-48 hour response target). Connect on <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>
-    </section>
+<style>
+.dns-leg{padding-block:8px 18px}
+.dns-pill{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#eef2ff);color:var(--primary,#3730a3);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.dns-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.dns-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.dns-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.dns-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.dns-field input,.dns-field select,.dns-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.dns-grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card dns-leg">
+  <span class="dns-pill">DoH Resolver &amp; Propagation Lab</span>
+  <h1>How WhatIsMyDNS Queries Public DNS-over-HTTPS Resolvers</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>Site migrations fail when stale ISP recursive caches cling to old A records or SPF/DKIM TXT entries break mail delivery. Built by <strong>Akshay Pimple</strong>, <strong>WhatIsMyDNS</strong> (<code>https://whatismydns.maharashtraboardsolutions.net/</code>) dispatches live DNS-over-HTTPS JSON queries straight from your browser to major independent resolvers (Cloudflare, Google Public DNS, Quad9) for clean, command-free inspection.</p>
+  <div class="dns-grid2">
+    <div class="dns-card"><h3>Record Coverage</h3><p>Inspects A, AAAA, CNAME, MX, TXT, NS, and SOA records plus active resolver reachability timing cleanly in seconds.</p></div>
+    <div class="dns-card"><h3>Maintainer &amp; Transparency</h3><p>Free globally via Google AdSense. Questions or bug reports: <a href="/contact/">Contact Us</a>, <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (24 to 48h Worldwide SLA), <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a>, <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a>, <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a>, <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p></div>
+  </div>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

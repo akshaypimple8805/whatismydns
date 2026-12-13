@@ -60,21 +60,48 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Contact Us &amp; Bug / Feature Feedback</h1>
-      <p>Spotted an unrecognized public DNS resolver, a DoH endpoint timeout in your region, or a translation improvement? Email <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> directly or prepare your message using the interactive feedback form below. Developed by <strong>Akshay Pimple</strong>.</p>
+<style>
+.dns-leg{padding-block:8px 18px}
+.dns-pill{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#eef2ff);color:var(--primary,#3730a3);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.dns-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.dns-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.dns-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.dns-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.dns-field input,.dns-field select,.dns-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.dns-grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card dns-leg">
+  <span class="dns-pill">Resolver Support Desk</span>
+  <h1>Report a DoH Timeout or Resolver Recognition Bug</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <div class="dns-grid2">
+    <div class="dns-card">
       <form id="contactFeedbackForm" class="contact-form">
-        <div class="form-field"><label for="fbName">Your Name</label><input id="fbName" name="name" type="text" required placeholder="Enter your name"></div>
-        <div class="form-field"><label for="fbTopic">Topic</label><select id="fbTopic" name="topic"><option value="Bug Report">Bug Report</option><option value="Resolver Signature">Missing DNS Provider Signature</option><option value="OS / Router Guide">OS / Router DNS Guide Tip</option><option value="Translation Feedback">Translation Feedback</option><option value="General Inquiry">General Inquiry</option></select></div>
-        <div class="form-field"><label for="fbMsg">Message</label><textarea id="fbMsg" name="message" rows="4" required placeholder="Describe your browser, OS, ISP/VPN resolver, or feedback..."></textarea></div>
-        <button type="submit" class="btn btn-primary">Prepare Feedback Email</button>
+        <div class="dns-field"><label for="fbName">Name</label><input id="fbName" type="text" required placeholder="Your name"></div>
+        <div class="dns-field"><label for="fbTopic">Topic</label><select id="fbTopic"><option>DoH Endpoint Timeout</option><option>Unrecognized Public DNS Provider</option><option>Record Parsing / Language Fix</option></select></div>
+        <div class="dns-field"><label for="fbMsg">Details</label><textarea id="fbMsg" rows="4" required placeholder="Describe DNS record type, public domain, and browser..."></textarea></div>
+        <button type="submit" class="btn-primary">Prepare Email Locally</button>
+        <div id="contactFormStatus" hidden style="margin-top:10px;font-weight:700"></div>
       </form>
-      <div id="formResult" class="safety-box" hidden role="status"></div>
-      <div class="cards-grid-2" style="margin-top:20px;">
-        <div class="mini-card"><h3>Direct Email &amp; Worldwide Support</h3><p><strong>Maintainer:</strong> Developed by Akshay Pimple<br><strong>Email:</strong> <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a><br><strong>Reply SLA:</strong> Within <code>24-48 hours</code><br><strong>Support:</strong> Worldwide remote support</p></div>
-        <div class="mini-card"><h3>Developer Profiles</h3><p><a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio Website</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a></p></div>
-      </div>
-    </section>
+    </div>
+    <aside class="dns-card"><h3>Before Submitting</h3><p>Private intranet hostnames (<code>.local</code> / internal LAN) cannot resolve on public DoH nodes. Direct desk: <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (24 to 48h Worldwide SLA).</p></aside>
+  </div>
+</section><script>
+(function(){
+  var f=document.getElementById("contactFeedbackForm");
+  if(!f||f.dataset.legalBound)return;
+  f.dataset.legalBound="1";
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var st=document.getElementById("contactFormStatus");
+    var n=(document.getElementById("fbName")||document.querySelector("#contactFeedbackForm input[type=text]")||{}).value||"";
+    var tp=(document.getElementById("fbTopic")||document.querySelector("#contactFeedbackForm select")||{}).value||"Feedback";
+    var ms=(document.getElementById("fbMsg")||document.querySelector("#contactFeedbackForm textarea")||{}).value||"";
+    var href="mailto:marathijosh143@gmail.com?subject="+encodeURIComponent("["+document.title.split("|")[0].trim()+"] "+tp)+"&body="+encodeURIComponent("Name: "+n+"\n\n"+ms);
+    if(st){st.hidden=false;st.innerHTML='Prepared locally with zero server upload. <a href="'+href+'">Open in your email app</a> or write to marathijosh143@gmail.com.';}
+  });
+})();
+</script>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">
