@@ -94,7 +94,7 @@
       const body = encodeURIComponent(`${message}\n\nSubmitted from: ${window.location.href}`);
       formResult.textContent = `Thank you, ${name}. Your message is ready: `;
       const link = document.createElement("a");
-      link.href = `mailto:kpimple234+dns@gmail.com?subject=${subject}&body=${body}`;
+      link.href = `mailto:marathijosh143@gmail.com?subject=${subject}&body=${body}`;
       link.textContent = "Send via your email app";
       formResult.appendChild(link);
       formResult.appendChild(document.createTextNode("."));
